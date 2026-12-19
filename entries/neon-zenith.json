@@ -1,0 +1,20 @@
+{
+  "name": "Neon Zenith",
+  "url": "https://github.com/billpwchan/neon-zenith",
+  "description": "霓虹天頂 — a rain-soaked vertical cyberpunk city you can fly through in the browser. three.js WebGPU + TSL, a Blender-baked Hong Kong night market, procedural megacity, time trials.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "3d",
+    "ai-generated",
+    "blender",
+    "browser-game"
+  ],
+  "github": "https://github.com/billpwchan/neon-zenith",
+  "stars": 87,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

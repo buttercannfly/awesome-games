@@ -1,0 +1,20 @@
+{
+  "name": "Dead Valley",
+  "url": "https://github.com/dmcinnes/dead-valley",
+  "description": "HTML5 Grand Theft Auto style Zombie Survival Game",
+  "category": "terminal-cli-games",
+  "tags": [
+    "dead-valley",
+    "game",
+    "grand-theft-auto",
+    "html5"
+  ],
+  "github": "https://github.com/dmcinnes/dead-valley",
+  "stars": 67,
+  "language": "JavaScript",
+  "pushed_at": "2023-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

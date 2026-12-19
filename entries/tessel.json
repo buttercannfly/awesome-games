@@ -1,0 +1,21 @@
+{
+  "name": "tessel",
+  "url": "https://github.com/gvtulder/tessel",
+  "description": "A colorful open source tile game. Place tiles with matching colors to make shapes and fill the board. Play online or install the app!",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "game",
+    "html5-game",
+    "puzzle-game",
+    "tesselations"
+  ],
+  "github": "https://github.com/gvtulder/tessel",
+  "license": "GPL-3.0",
+  "stars": 87,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

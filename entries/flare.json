@@ -1,0 +1,21 @@
+{
+  "name": "flare",
+  "url": "https://github.com/AdamKyle/flare",
+  "description": "A Simple Browser Based Game.",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "fight-monsters",
+    "games",
+    "kingdoms"
+  ],
+  "github": "https://github.com/AdamKyle/flare",
+  "license": "MIT",
+  "stars": 163,
+  "language": "PHP",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

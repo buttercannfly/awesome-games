@@ -1,0 +1,20 @@
+{
+  "name": "OpenGuessr",
+  "url": "https://github.com/therealPaulPlay/OpenGuessr",
+  "description": "The free geo-guessing game.",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "educational-game",
+    "game",
+    "geography"
+  ],
+  "github": "https://github.com/therealPaulPlay/OpenGuessr",
+  "stars": 64,
+  "language": "Svelte",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

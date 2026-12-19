@@ -1,0 +1,21 @@
+{
+  "name": "k8sgames",
+  "url": "https://github.com/rohitg00/k8sgames",
+  "description": "Learn Kubernetes by playing. Deploy pods, fix CrashLoopBackOff, type real kubectl commands: 3D browser game, no install needed.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "cka",
+    "cloud-native",
+    "containers"
+  ],
+  "github": "https://github.com/rohitg00/k8sgames",
+  "license": "Apache-2.0",
+  "stars": 1531,
+  "language": "JavaScript",
+  "pushed_at": "2026-04-28",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

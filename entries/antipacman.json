@@ -1,0 +1,21 @@
+{
+  "name": "AntiPacMan",
+  "url": "https://github.com/vmikhav/AntiPacMan",
+  "description": "HTML5 Pac-Man game with gesture recognition",
+  "category": "browser-web-games",
+  "tags": [
+    "arcade",
+    "arcade-game",
+    "game",
+    "game-2d"
+  ],
+  "github": "https://github.com/vmikhav/AntiPacMan",
+  "license": "MIT",
+  "stars": 86,
+  "language": "JavaScript",
+  "pushed_at": "2020-05-22",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

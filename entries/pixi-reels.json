@@ -1,0 +1,20 @@
+{
+  "name": "Pixi Reels",
+  "url": "https://github.com/schmooky/pixi-reels",
+  "description": "An open-source slot reel engine for PixiJS v8",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "game-engine",
+    "gamedev",
+    "html5-game",
+    "igaming"
+  ],
+  "github": "https://github.com/schmooky/pixi-reels",
+  "stars": 47,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Js Minecraft",
+  "url": "https://github.com/LabyStudio/js-minecraft",
+  "description": "A browser sandbox that provides all basic features to understand the render and physics engine of Minecraft.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "3d-game",
+    "browser",
+    "browser-game",
+    "game"
+  ],
+  "github": "https://github.com/LabyStudio/js-minecraft",
+  "stars": 112,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-07",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

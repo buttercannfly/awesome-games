@@ -1,0 +1,21 @@
+{
+  "name": "Javascript Roulette",
+  "url": "https://github.com/milsaware/javascript-roulette",
+  "description": "Fully functioning roulette game made in Javascript and CSS",
+  "category": "browser-web-games",
+  "tags": [
+    "css",
+    "dev",
+    "developer",
+    "game"
+  ],
+  "github": "https://github.com/milsaware/javascript-roulette",
+  "license": "GPL-3.0",
+  "stars": 124,
+  "language": "JavaScript",
+  "pushed_at": "2023-10-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

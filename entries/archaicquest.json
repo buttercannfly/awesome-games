@@ -1,0 +1,21 @@
+{
+  "name": "ArchaicQuest",
+  "url": "https://github.com/LiamKenneth/ArchaicQuest",
+  "description": "ArchaicQuest a Multi User Dungeon (MUD) - Text based MMORPG in C# :dragon:",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "adventure-game",
+    "browser-game",
+    "c-sharp",
+    "csharp"
+  ],
+  "github": "https://github.com/LiamKenneth/ArchaicQuest",
+  "license": "MIT",
+  "stars": 144,
+  "language": "C#",
+  "pushed_at": "2018-02-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

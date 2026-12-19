@@ -1,0 +1,20 @@
+{
+  "name": "caveexpress",
+  "url": "https://github.com/mgerhardy/caveexpress",
+  "description": "CaveExpress is a classic 2D platformer with physics-based gameplay and dozens of levels. CavePacker is a Sokoban game.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "android",
+    "arcade",
+    "arcade-game",
+    "cmake"
+  ],
+  "github": "https://github.com/mgerhardy/caveexpress",
+  "stars": 165,
+  "language": "C++",
+  "pushed_at": "2026-11-09",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "rpg",
+  "url": "https://github.com/mchekin/rpg",
+  "description": "Online Role Playing Game (based on Laravel)",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "application",
+    "browser",
+    "browser-game",
+    "composer"
+  ],
+  "github": "https://github.com/mchekin/rpg",
+  "license": "MIT",
+  "stars": 208,
+  "language": "PHP",
+  "pushed_at": "2022-11-04",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

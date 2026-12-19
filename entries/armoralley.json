@@ -1,0 +1,20 @@
+{
+  "name": "ArmorAlley",
+  "url": "https://github.com/scottschiller/ArmorAlley",
+  "description": "A browser-based interpretation of Armor Alley, a combat strategy game originally released in 1990 for the Macintosh and MS-DOS PCs.",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "css3",
+    "game",
+    "html5",
+    "html5-game"
+  ],
+  "github": "https://github.com/scottschiller/ArmorAlley",
+  "stars": 133,
+  "language": "JavaScript",
+  "pushed_at": "2026-06-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Dot World Maker",
+  "url": "https://github.com/bertrand-alain/Dot-World-Maker",
+  "description": "Online web role playing game (RPG) engine let you build your own game directly from your browser.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "2d",
+    "2d-game",
+    "2d-game-engine",
+    "engine"
+  ],
+  "github": "https://github.com/bertrand-alain/Dot-World-Maker",
+  "license": "GPL-3.0",
+  "stars": 44,
+  "language": "JavaScript",
+  "pushed_at": "2022-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Biomes Game",
+  "url": "https://github.com/ill-inc/biomes-game",
+  "description": "Biomes is an open source sandbox MMORPG built for the web using web technologies such as Next.js, Typescript, React and WebAssembly.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser",
+    "browser-game",
+    "engine",
+    "games"
+  ],
+  "github": "https://github.com/ill-inc/biomes-game",
+  "license": "MIT",
+  "stars": 2689,
+  "language": "TypeScript",
+  "pushed_at": "2026-05-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

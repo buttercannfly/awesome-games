@@ -1,0 +1,21 @@
+{
+  "name": "SYNTHBLAST Threejs Game",
+  "url": "https://github.com/brianrisk/SYNTHBLAST-threejs-game",
+  "description": "Retro-futuristic tank game. Pure JavaScript with ThreeJS. Open Source",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "3d",
+    "browser-game",
+    "game",
+    "javascript"
+  ],
+  "github": "https://github.com/brianrisk/SYNTHBLAST-threejs-game",
+  "license": "Apache-2.0",
+  "stars": 142,
+  "language": "JavaScript",
+  "pushed_at": "2026-11-30",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

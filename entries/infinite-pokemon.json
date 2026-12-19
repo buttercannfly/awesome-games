@@ -1,0 +1,21 @@
+{
+  "name": "Infinite Pokemon",
+  "url": "https://github.com/Shellishack/infinite-pokemon",
+  "description": "A Pokémon-style adventure built with Codex, featuring AI-generated maps, NPCs, branching saves, and multiplayer. The adventure never ends.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "agent-skills",
+    "browser-game",
+    "creature-collector",
+    "electron"
+  ],
+  "github": "https://github.com/Shellishack/infinite-pokemon",
+  "license": "MIT",
+  "stars": 146,
+  "language": "TypeScript",
+  "pushed_at": "2026-09-20",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

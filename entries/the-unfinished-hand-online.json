@@ -1,0 +1,21 @@
+{
+  "name": "The Unfinished Hand Online",
+  "url": "https://github.com/dongnguyenvie/the-unfinished-hand-online",
+  "description": "The Unfinished Hand: a hand-drawn, pencil-sketch 3D MMO-lite RPG in the browser. Rust sim compiled to WASM, three.js, Rust game server. Vietnamese and English.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "game-server",
+    "html5-game",
+    "mmo"
+  ],
+  "github": "https://github.com/dongnguyenvie/the-unfinished-hand-online",
+  "license": "MIT",
+  "stars": 45,
+  "language": "Rust",
+  "pushed_at": "2026-12-06",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

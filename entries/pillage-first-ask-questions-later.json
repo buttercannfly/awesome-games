@@ -1,0 +1,21 @@
+{
+  "name": "Pillage First Ask Questions Later",
+  "url": "https://github.com/jurerotar/Pillage-First-Ask-Questions-Later",
+  "description": "Open-source, single-player Travian alternative inspired by Travian T4 and Travian Kingdoms",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "game",
+    "game-development",
+    "javascript"
+  ],
+  "github": "https://github.com/jurerotar/Pillage-First-Ask-Questions-Later",
+  "license": "AGPL-3.0",
+  "stars": 208,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

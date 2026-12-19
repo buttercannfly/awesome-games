@@ -1,0 +1,21 @@
+{
+  "name": "Kinema",
+  "url": "https://github.com/2600th/Kinema",
+  "description": "Browser 3D platformer framework: a tuned third-person controller, creatures, portals, vehicles, game feel and an in-browser level editor. Three.js (WebGPU) + Rapier + TypeScript. Play the demo, then reuse the parts.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "3d-platformer",
+    "browser-game",
+    "character-controller",
+    "game-development"
+  ],
+  "github": "https://github.com/2600th/Kinema",
+  "license": "MIT",
+  "stars": 68,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-03",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

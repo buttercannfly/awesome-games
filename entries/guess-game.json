@@ -1,0 +1,20 @@
+{
+  "name": "Guess Game",
+  "url": "https://github.com/prateekkalra/guess-game",
+  "description": "The classic guess the number game with some extra features.Try it",
+  "category": "browser-web-games",
+  "tags": [
+    "guess-the-number",
+    "guessing-game",
+    "guessing-number-game",
+    "html5-game"
+  ],
+  "github": "https://github.com/prateekkalra/guess-game",
+  "stars": 45,
+  "language": "JavaScript",
+  "pushed_at": "2024-07-23",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Cube Composer",
+  "url": "https://github.com/sharkdp/cube-composer",
+  "description": "A puzzle game inspired by functional programming",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "functional-programming",
+    "game",
+    "programming-exercise"
+  ],
+  "github": "https://github.com/sharkdp/cube-composer",
+  "license": "MIT",
+  "stars": 2059,
+  "language": "PureScript",
+  "pushed_at": "2026-10-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

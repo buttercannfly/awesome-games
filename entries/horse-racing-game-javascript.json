@@ -1,0 +1,21 @@
+{
+  "name": "Horse Racing Game JavaScript",
+  "url": "https://github.com/fkitsantas/Horse-Racing-Game-JavaScript",
+  "description": "An engaging and interactive Horse Racing Game, created using JavaScript.",
+  "category": "browser-web-games",
+  "tags": [
+    "css3",
+    "css3-animations",
+    "gambling",
+    "gambling-game"
+  ],
+  "github": "https://github.com/fkitsantas/Horse-Racing-Game-JavaScript",
+  "license": "GPL-3.0",
+  "stars": 68,
+  "language": "CSS",
+  "pushed_at": "2023-10-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

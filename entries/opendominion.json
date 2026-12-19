@@ -1,0 +1,21 @@
+{
+  "name": "OpenDominion",
+  "url": "https://github.com/OpenDominion/OpenDominion",
+  "description": "A text-based, persistent browser-based strategy game (PBBG) in a fantasy war setting",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "dominion",
+    "espionage",
+    "fantasy"
+  ],
+  "github": "https://github.com/OpenDominion/OpenDominion",
+  "license": "AGPL-3.0",
+  "stars": 269,
+  "language": "PHP",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

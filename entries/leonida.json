@@ -1,0 +1,21 @@
+{
+  "name": "leonida",
+  "url": "https://github.com/bridge-mind/leonida",
+  "description": "LEONIDA — a GTA VI-style open-world crime sandbox that runs in the browser (Three.js + Rapier). Non-commercial fan project.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "fan-project",
+    "game",
+    "open-world"
+  ],
+  "github": "https://github.com/bridge-mind/leonida",
+  "license": "MIT",
+  "stars": 744,
+  "language": "TypeScript",
+  "pushed_at": "2026-09-02",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "sandboxels",
+  "url": "https://github.com/R74nCom/sandboxels",
+  "description": "In-browser falling-sand simulation game with over 500 elements and thousands of reactions.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "canvas",
+    "cellular-automata",
+    "cellular-automaton"
+  ],
+  "github": "https://github.com/R74nCom/sandboxels",
+  "stars": 500,
+  "language": "JavaScript",
+  "pushed_at": "2026-06-03",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

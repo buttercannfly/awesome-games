@@ -1,0 +1,20 @@
+{
+  "name": "openpanzer",
+  "url": "https://github.com/nicupavel/openpanzer",
+  "description": "Javascript/HTML5 rewrite of Panzer General 2 game",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "cross-platform",
+    "game",
+    "html5"
+  ],
+  "github": "https://github.com/nicupavel/openpanzer",
+  "stars": 196,
+  "language": "JavaScript",
+  "pushed_at": "2021-02-27",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

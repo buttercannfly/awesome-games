@@ -1,0 +1,20 @@
+{
+  "name": "Qwasm",
+  "url": "https://github.com/GMH-Code/Qwasm",
+  "description": "Play the Quake engine in your browser! True to the original. Supports WebGL, software-rendered mode, mods, and mission packs.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "3d-game",
+    "3d-game-engine",
+    "browser-fps",
+    "browser-game"
+  ],
+  "github": "https://github.com/GMH-Code/Qwasm",
+  "stars": 66,
+  "language": "C",
+  "pushed_at": "2024-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

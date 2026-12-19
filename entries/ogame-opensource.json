@@ -1,0 +1,20 @@
+{
+  "name": "Ogame Opensource",
+  "url": "https://github.com/ogamespec/ogame-opensource",
+  "description": "This is revived OGame v 0.84 with old design.",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "ogame",
+    "source-code"
+  ],
+  "github": "https://github.com/ogamespec/ogame-opensource",
+  "license": "CC0-1.0",
+  "stars": 135,
+  "language": "HTML",
+  "pushed_at": "2026-11-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "PhaserEditor2D V3",
+  "url": "https://github.com/PhaserEditor2D/PhaserEditor2D-v3",
+  "description": "A web-based IDE for HTML5 game development. Powered by Phaser.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "html5",
+    "ide",
+    "phaser"
+  ],
+  "github": "https://github.com/PhaserEditor2D/PhaserEditor2D-v3",
+  "license": "MIT",
+  "stars": 506,
+  "language": "JavaScript",
+  "pushed_at": "2024-04-25",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

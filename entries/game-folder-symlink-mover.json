@@ -1,0 +1,19 @@
+{
+  "name": "Game Folder Symlink Mover",
+  "url": "https://github.com/LawmakerList/Game-Folder-Symlink-Mover",
+  "description": "Right-click utility creating NTFS symlinks to move installed games between drives",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "2d-game",
+    "board-game",
+    "browser-game",
+    "defragment-game-folders"
+  ],
+  "github": "https://github.com/LawmakerList/Game-Folder-Symlink-Mover",
+  "stars": 102,
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

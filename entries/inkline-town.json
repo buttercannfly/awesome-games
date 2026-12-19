@@ -1,0 +1,21 @@
+{
+  "name": "Inkline Town",
+  "url": "https://github.com/SandroMaglione/inkline-town",
+  "description": "A town simulation in pale isometric line art, implemented with Ritmo ECS and PixiJs 3D",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "city-builder",
+    "ecs",
+    "entity-component-system"
+  ],
+  "github": "https://github.com/SandroMaglione/inkline-town",
+  "license": "Apache-2.0",
+  "stars": 469,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

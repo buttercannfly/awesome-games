@@ -1,0 +1,21 @@
+{
+  "name": "mk48",
+  "url": "https://github.com/SoftbearStudios/mk48",
+  "description": "Mk48.io ship combat game (repository commits may lag behind game updates)",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "boat",
+    "browser-game",
+    "combat",
+    "game"
+  ],
+  "github": "https://github.com/SoftbearStudios/mk48",
+  "license": "AGPL-3.0",
+  "stars": 456,
+  "language": "Rust",
+  "pushed_at": "2025-08-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

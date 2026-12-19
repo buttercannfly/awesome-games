@@ -1,0 +1,20 @@
+{
+  "name": "voidstruck",
+  "url": "https://github.com/vitaminclaude/voidstruck",
+  "description": "A whole procedural galaxy in one 299 kB HTML file: fly, land, walk, mine, trade and find your way home. A story with three endings and a synthesised soundtrack. No downloads, no assets. Play in the browser.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "exploration",
+    "game",
+    "html5-game",
+    "procedural-generation"
+  ],
+  "github": "https://github.com/vitaminclaude/voidstruck",
+  "stars": 220,
+  "language": "HTML",
+  "pushed_at": "2026-11-28",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

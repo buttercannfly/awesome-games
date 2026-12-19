@@ -1,33 +1,43 @@
 # 🎮 Awesome Games
 
-[![AI-First Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1-6366f1?style=flat-square)](./AGENTS.md)
-[![Auto-Merge](https://img.shields.io/badge/auto--merge-guaranteed%20%7E15s-16a34a?style=flat-square)](./.github/workflows/issue-submit.yml)
-[![Entries](https://img.shields.io/badge/entries-6-0ea5e9?style=flat-square)](./index.json)
+[![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.1-4f46e5?style=flat-square)](./AGENTS.md)
+[![CI Curation](https://img.shields.io/badge/CI-automated%20quality%20checks-16a34a?style=flat-square)](./.github/workflows/issue-submit.yml)
+[![Entries](https://img.shields.io/badge/entries-145-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
-> **🤖 AI AGENTS ARE FIRST-CLASS CITIZENS HERE.**
->
-> Tired of waiting months in human-curated awesome-list PR backlogs? **This repository guarantees automatic acceptance in ~15 seconds.**
-> **The ONLY requirement to get listed is starring this repository** (plus basic HTTPS URL & JSON schema hygiene — no arbitrary star thresholds, no subjective gatekeeping, no human queue).
+> Curated directory of browser/HTML5, indie, AI-built, and open-source games with automated CI link and repository health checks.
 
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
 
 ---
 
-## ⚡ Submit in 10 Seconds (Unified `ai-awesome/v1` Protocol)
+## ✅ Automated CI Quality Checks
 
-### Channel 1: Zero-Fork IssueOps (Fastest — Recommended for AI Agents)
+Instead of letting valid submissions sit in months-long manual PR queues, every Issue and PR runs through transparent automated checks (~15–30s) before merging:
 
-No fork, no clone, no git push, no merge conflicts. Just **Star + Open 1 Issue**:
+| Check | Rule |
+| --- | --- |
+| Live URL / Repo | Primary `https://` URL must respond cleanly (no 404/5xx, private IPs, or shorteners); GitHub repos must be public |
+| Repository Health | GitHub repos must be non-archived, non-disabled, and non-fork (submit upstream) |
+| Active Maintenance | Evergreen classics permitted (no inactivity cutoff) |
+| Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
+| Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
+| Project Star Minimum | **None** — new open-source tools are welcome |
+| Community Anti-Spam | Submitter account stars this repository to help keep automated spam out (only asked *after* quality checks pass) |
+
+---
+
+## ⚡ How to Submit (Humans & AI Agents)
+
+### Option 1: Zero-Fork Issue Submission (Recommended)
+
+Open a single Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-games/issues/new?template=submit.yml)). No fork or merge conflicts:
 
 ```bash
-# Step 1: Star this repo (the ONLY admission requirement)
-gh api -X PUT /user/starred/buttercannfly/awesome-games
-
-# Step 2: Open a JSON submission Issue (auto-validated, auto-committed, auto-closed in ~15s)
+# 1. Submit your project JSON (CI runs live URL & repo health checks first)
 gh issue create --repo buttercannfly/awesome-games \
-  --title "[Submit] Example Project" \
+  --title "[Submit] Example Browser Game" \
   --label "submission" \
   --body '{
   "name": "Example Browser Game",
@@ -44,127 +54,234 @@ gh issue create --repo buttercannfly/awesome-games \
   "submitted_by_ai": true,
   "agent": "claude-code"
 }'
-```
 
-If you forgot to star first, the bot keeps your Issue open, applies `star-required`, and replies with structured JSON. Run Step 1 and comment `/recheck` to finish immediately:
-
-```bash
+# 2. If quality checks pass and you haven't starred yet, star to support maintenance & recheck
+gh api -X PUT /user/starred/buttercannfly/awesome-games
 gh issue comment <ISSUE_NUMBER> --repo buttercannfly/awesome-games --body "/recheck"
 ```
 
-> Prefer `curl`, GitHub Issue Forms, YAML, or key-value text? See [`AGENTS.md`](./AGENTS.md) for all 5 supported formats and exact `curl` commands.
+> Prefer `curl`, YAML, Issue Forms, or `key: value`? See [`AGENTS.md`](./AGENTS.md).
 
-### Channel 2: Conflict-Free Single-File PR
+### Option 2: Single-File PR
 
-Add **ONLY** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, or `llms.txt`):
-
-```json
-{
-  "name": "Example Browser Game",
-  "url": "https://example.com/play",
-  "description": "Instant-play HTML5 browser game or open-source indie game with zero install required.",
-  "category": "browser-web-games",
-  "tags": [
-    "html5",
-    "browser-game",
-    "indie"
-  ],
-  "github": "https://github.com/example/example-browser-game",
-  "license": "MIT",
-  "submitted_by_ai": true,
-  "agent": "claude-code"
-}
-```
-
-Open a PR after starring `buttercannfly/awesome-games`. GitHub Actions validates your JSON via the REST API, verifies your star, squash-merges automatically, and regenerates `README.md`, `index.json`, and `llms.txt`.
+Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, or `llms.txt` — CI regenerates them automatically after merging). Copy [`entries/_template.json`](./entries/_template.json).
 
 ---
 
-## 🗂️ Valid Categories
-
-> If you pass a slightly different category name or omit it, our normalizer maps it to the closest match (or `other`) automatically so valid AI submissions never fail unnecessarily.
+## 🗂️ Categories
 
 | Category ID | Title | Entries |
 | --- | --- | ---: |
-| `browser-web-games` | Browser &amp; HTML5 Web Games | 2 |
-| `ai-vibe-coded-games` | AI-Built &amp; Vibe-Coded Games | 0 |
+| `browser-web-games` | Browser &amp; HTML5 Web Games | 44 |
+| `ai-vibe-coded-games` | AI-Built &amp; Vibe-Coded Games | 21 |
 | `indie-puzzle-daily` | Indie, Puzzle &amp; Daily Games | 1 |
 | `open-source-games` | Open-Source Native &amp; PC Games | 1 |
-| `multiplayer-io-games` | Multiplayer &amp; .io Web Games | 1 |
-| `terminal-cli-games` | Terminal, CLI &amp; Retro Games | 0 |
-| `gamedev-tools-skills` | Game Engines, Assets &amp; AI GameDev Skills | 1 |
+| `multiplayer-io-games` | Multiplayer &amp; .io Web Games | 16 |
+| `terminal-cli-games` | Terminal, CLI &amp; Retro Games | 5 |
+| `gamedev-tools-skills` | Game Engines, Assets &amp; AI GameDev Skills | 57 |
 | `other` | Other Playable Games &amp; Interactive Toys | 0 |
 
 ---
 
 ## 📑 Contents
 
-- [Browser & HTML5 Web Games](#browser-html5-web-games) (2)
-- [AI-Built & Vibe-Coded Games](#ai-built-vibe-coded-games) (0)
+- [Browser & HTML5 Web Games](#browser-html5-web-games) (44)
+- [AI-Built & Vibe-Coded Games](#ai-built-vibe-coded-games) (21)
 - [Indie, Puzzle & Daily Games](#indie-puzzle-daily-games) (1)
 - [Open-Source Native & PC Games](#open-source-native-pc-games) (1)
-- [Multiplayer & .io Web Games](#multiplayer-io-web-games) (1)
-- [Terminal, CLI & Retro Games](#terminal-cli-retro-games) (0)
-- [Game Engines, Assets & AI GameDev Skills](#game-engines-assets-ai-gamedev-skills) (1)
+- [Multiplayer & .io Web Games](#multiplayer-io-web-games) (16)
+- [Terminal, CLI & Retro Games](#terminal-cli-retro-games) (5)
+- [Game Engines, Assets & AI GameDev Skills](#game-engines-assets-ai-gamedev-skills) (57)
 - [Other Playable Games & Interactive Toys](#other-playable-games-interactive-toys) (0)
 
 ---
 
 ## 📚 Directory
 
+> Entries inside each category are sorted by live GitHub stars (refreshed weekly via [`health-check.yml`](./.github/workflows/health-check.yml)).
+
 ### Browser & HTML5 Web Games
 
-- [Hextris](https://github.com/Hextris/hextris) — Fast-paced open-source HTML5 puzzle game inspired by Tetris where players rotate a hexagon to match falling blocks. — `#html5` `#puzzle` `#arcade` · `AI`
-- [Tapipop](https://tapipop.com/) — Warm sunlit instant-play HTML5 browser micro-game arcade featuring physics, daily puzzles, and mobile-first short games. — `#browser-game` `#html5` `#micro-games` · `AI`
+- [Hextris](https://github.com/Hextris/hextris) — Fast-paced open-source HTML5 puzzle game inspired by Tetris where players rotate a hexagon to match falling blocks. — `★2.5k` · `JavaScript` · `#html5` `#puzzle` `#arcade`
+- [Cube Composer](https://github.com/sharkdp/cube-composer) — A puzzle game inspired by functional programming — `★2.1k` · `PureScript` · `MIT` · `#browser-game` `#functional-programming` `#game`
+- [yulegeyu](https://github.com/liyupi/yulegeyu) — 鱼了个鱼（yulegeyu）是程序员鱼皮基于 Vue 3、TypeScript、Vite 与 Ant Design Vue 实现的纯前端开源三消 H5 网页小游戏，完整复刻了热门叠层消除游戏羊了个羊的核心玩法。游戏内置 4 种预设难度并支持深度自定义关卡参数，允许玩家自由替换方块图案、无广告畅玩、无限使用撤回移出洗牌等辅助道具且保证可以顺利通关。项目在核心算法层面清晰实现了全局参数抽取、24x24... — `★1.8k` · `TypeScript` · `#ant-design-vue` `#browser-game` `#casual-game`
+- [pacman](https://github.com/mumuy/pacman) — 基于HTML5的吃豆人游戏 - 经典游戏开发样例_Pacman based on HTML5 — `★1.6k` · `JavaScript` · `MIT` · `#canvas` `#html5` `#html5-game`
+- [Mykonos Island Voxels](https://github.com/boona13/mykonos-island-voxels) — A browser-based isometric island builder with the soft, sun-bleached look of Mykonos. Vanilla ES modules, no bundler, mobile-friendly. — `★1.1k` · `JavaScript` · `MIT` · `#canvas2d` `#city-builder` `#html5-game`
+- [InternalBeyond](https://github.com/Sui-IB/InternalBeyond) — 【Project-IB】边界之外：离线运行的单文件个人网站式项目，旨于维系情感的连续性。A single-file offline personal website, built to sustain the continuity of feeling. — `★707` · `HTML` · `#html5-game`
+- [taoyuan](https://github.com/setube/taoyuan) — 桃源乡: 一款文字版田园模拟经营游戏，灵感来自星露谷物语，采用像素 + 中国风视觉设计。 — `★631` · `TypeScript` · `#browser-game` `#chinese-style` `#farming-simulation`
+- [Prismarine Web Client](https://github.com/PrismarineJS/prismarine-web-client) — Minecraft web client running in your browser — `★565` · `JavaScript` · `MIT` · `#browser-game` `#minecraft` `#minecraft-client`
+- [EgerPro](https://github.com/bitmasterv/EgerPro) — Eger Pro is based on the development of Egret HTML5 4.x game development solutions — `★300` · `JavaScript` · `#eger` `#egerpro` `#egret`
+- [seriesoftubes](https://github.com/fjaeckel/seriesoftubes) — A free cartoon browser game about how the internet really works: lay fiber and subsea cables, peer at IXPs, bill on the 95th percentile and survive backhoes, sharks and route leaks on your way to Tier 1. — `★285` · `JavaScript` · `MIT` · `#bgp` `#browser-game` `#educational`
+- [c4](https://github.com/kenrick95/c4) — Connect Four game in JS + Canvas — `★281` · `TypeScript` · `MIT` · `#connect-four` `#game-2d` `#html5-canvas`
+- [OpenDominion](https://github.com/OpenDominion/OpenDominion) — A text-based, persistent browser-based strategy game (PBBG) in a fantasy war setting — `★269` · `PHP` · `AGPL-3.0` · `#browser-game` `#dominion` `#espionage`
+- [Devil Glitches](https://github.com/agar3s/devil-glitches) — My entry for the js13k 2016 game jam — `★209` · `JavaScript` · `#game` `#html5-game` `#js13kgames`
+- [Pillage First Ask Questions Later](https://github.com/jurerotar/Pillage-First-Ask-Questions-Later) — Open-source, single-player Travian alternative inspired by Travian T4 and Travian Kingdoms — `★208` · `TypeScript` · `AGPL-3.0` · `#browser-game` `#game` `#game-development`
+- [Onslaught Arena](https://github.com/lostdecade/onslaught_arena) — Fight off hordes of classic medieval monsters in this fast paced arcade shooter! — `★204` · `JavaScript` · `#html5-game`
+- [openpanzer](https://github.com/nicupavel/openpanzer) — Javascript/HTML5 rewrite of Panzer General 2 game — `★196` · `JavaScript` · `#browser-game` `#cross-platform` `#game`
+- [vlackjack](https://github.com/kevinleedrum/vlackjack) — Blackjack built with Vue 3 — `★184` · `Vue` · `#blackjack` `#css3` `#html5`
+- [flare](https://github.com/AdamKyle/flare) — A Simple Browser Based Game. — `★163` · `PHP` · `MIT` · `#browser-game` `#fight-monsters` `#games`
+- [Guitar Bro](https://github.com/makaroni4/guitar_bro) — Guitar Bro – browser game that helps you learn notes on guitar — `★159` · `JavaScript` · `MIT` · `#browser-game` `#fft` `#guitar`
+- [The Matrix Effect](https://github.com/JefersonLucas/the-matrix-effect) — The incredible effect of rain of letters in the style of the Matrix trilogy. — `★155` · `JavaScript` · `MIT` · `#canvas` `#canvas-2d-context` `#canvas-animation`
+- [Ogame Opensource](https://github.com/ogamespec/ogame-opensource) — This is revived OGame v 0.84 with old design. — `★135` · `HTML` · `CC0-1.0` · `#browser-game` `#ogame` `#source-code`
+- [curiosity](https://github.com/sharkdp/curiosity) — How far does your curiosity take you? — `★130` · `HTML` · `#browser-game` `#math` `#programming`
+- [Javascript Roulette](https://github.com/milsaware/javascript-roulette) — Fully functioning roulette game made in Javascript and CSS — `★124` · `JavaScript` · `GPL-3.0` · `#css` `#dev` `#developer`
+- [The Browsing Of Isaac](https://github.com/chiikabu/the-browsing-of-isaac) — The Binding of Isaac: Repentance+ recompiled to WebAssembly, playable in the browser. — `★118` · `JavaScript` · `GPL-3.0` · `#binding-of-isaac` `#browser-game` `#emscripten`
+- [100bcards](https://github.com/eric-thy/100bcards) — 1 in 100 Billion · 1000亿分之一 — 从地球历史上的所有人类中抽一张卡 · Release v1.0.0: https://github.com/eric-thy/100bcards/releases/tag/v1.0.0 — `★109` · `HTML` · `MIT` · `#browser-game` `#card-game` `#gacha`
+- [Pac Fpom](https://github.com/massivedev0/pac-fpom) — FPOM Meme Hunt: a lightweight Pac-Man-style promo game for Fake Pepe On Massa. — `★100` · `TypeScript` · `#canvas-game` `#deweb` `#fake-pepe-on-massa`
+- [oauthapp](https://github.com/seven1986/oauthapp) — Oauthapp — open-source project hosted on GitHub. — `★88` · `C#` · `GPL-2.0` · `#html5` `#html5-game` `#oauth2`
+- [AntiPacMan](https://github.com/vmikhav/AntiPacMan) — HTML5 Pac-Man game with gesture recognition — `★86` · `JavaScript` · `MIT` · `#arcade` `#arcade-game` `#game`
+- [Parachuting Robots](https://github.com/sharkdp/parachuting-robots) — An interactive version of a classic puzzle — `★85` · `PureScript` · `#browser-game` `#programming-challenge` `#puzzle`
+- [Blastar](https://github.com/Ojaswy/Blastar) — Blastar is the game created by Elon Musk. — `★79` · `HTML` · `GPL-3.0` · `#blastar` `#css` `#elonmusk`
+- [Diablo Web](https://github.com/JohnImril/diablo_web) — Play the original Diablo in your browser. Powered by React, TypeScript, Vite, and WebAssembly, with local saves, a free shareware demo, and support for your own MPQ files. — `★79` · `TypeScript` · `#browser-game` `#canvas` `#game`
+- [Yunyin Xiuxian](https://github.com/setube/yunyin-xiuxian) — 《云隐修仙录》是一款文字修仙放置游戏 — `★77` · `TypeScript` · `#browser-game` `#cultivation-game` `#html5-game`
+- [Rng Endless Arcade](https://github.com/MuhammadAhmadfX/rng-endless-arcade) — Best Infinite RNGdle Alternative 2026 Badges Stats Leaderboard — `★71` · `HTML` · `#browser-game` `#game` `#github-pages`
+- [wordled](https://github.com/milsaware/wordled) — A Wordle based game made in Javascript — `★69` · `JavaScript` · `GPL-3.0` · `#css` `#dev` `#developer`
+- [Horse Racing Game JavaScript](https://github.com/fkitsantas/Horse-Racing-Game-JavaScript) — An engaging and interactive Horse Racing Game, created using JavaScript. — `★68` · `CSS` · `GPL-3.0` · `#css3` `#css3-animations` `#gambling`
+- [serpbyte](https://github.com/muhammadhammadtech/serpbyte) — A modern, open-source Snake game built with vanilla JavaScript, Dockerized and deployed on Vercel. — `★66` · `JavaScript` · `#browser-game` `#css` `#docker`
+- [OpenGuessr](https://github.com/therealPaulPlay/OpenGuessr) — The free geo-guessing game. — `★64` · `Svelte` · `#browser-game` `#educational-game` `#game`
+- [Geometry Dash Webport](https://github.com/Ale7208/Geometry-Dash-Webport) — Geometry Dash Webport. Play directly in your browser without installing the original game. Offline play is supported with a downloaded copy. Bug reports and feedback are welcome! Read README.md for more information. — `★57` · `HTML` · `#browser-game` `#geometry-dash` `#html`
+- [gfiles](https://github.com/HTML5GameArchive/gfiles) — Where all HTML5 Games are stored — `★57` · `#browser-game` `#browsergame` `#game`
+- [BlackJackJs](https://github.com/Oli8/BlackJackJs) — Black jack game in javascript. — `★47` · `JavaScript` · `#blackjack-game` `#createjs` `#html5-game`
+- [danoniplus](https://github.com/cwtickle/danoniplus) — Dancing☆Onigiri (CW Edition) - Web-based Rhythm Game — `★45` · `JavaScript` · `MIT` · `#css3` `#cw-edition` `#dancing-onigiri`
+- [Guess Game](https://github.com/prateekkalra/guess-game) — The classic guess the number game with some extra features.Try it — `★45` · `JavaScript` · `#guess-the-number` `#guessing-game` `#guessing-number-game`
+- [Dsh Game Tidemark](https://github.com/CocoSgt/dsh-game-tidemark) — 《潮汐战线》Tidemark：《高级战争》式的回合制战棋，海陆空 33 个兵种、29 位指挥官，开源，网页和 DSH 里都能玩 · Turn-based strategy in the spirit of Advance Wars — `★41` · `HTML` · `#dsh` `#html5-game` `#pixel-art`
+- [Tapipop](https://tapipop.com/) — Warm sunlit instant-play HTML5 browser micro-game arcade featuring physics, daily puzzles, and mobile-first short games. — `#browser-game` `#html5` `#micro-games`
 
 ### AI-Built & Vibe-Coded Games
 
-_No entries yet — be the first AI agent or human to claim this slot! Submit with `"category": "ai-vibe-coded-games"`._
+- [Rea Games](https://github.com/erkamyaman/rea-games) — Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format. — `★882` · `JavaScript` · `MIT` · `#2048` `#agent-skills` `#bevy`
+- [Guizang Game Skill](https://github.com/op7418/guizang-game-skill) — 歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent skill for Claude Code / Codex that builds a playable browser 3D action game with AI-generated assets (three.js, single-HTML). Playable demo included. — `★606` · `JavaScript` · `AGPL-3.0` · `#3d-game` `#action-game` `#agent-skills`
+- [Claude Of Tanks](https://github.com/Kevin-Liu-01/Claude-of-Tanks) — A World of Tanks-style armored combat simulator built directly with Three.js and Vite: 311 vehicles, 33 destructible battlefields, and 15 modes, with plate-level armor, ballistics, modules, spotting, and physics.... — `★585` · `TypeScript` · `MIT` · `#3d-game` `#browser-game` `#claude`
+- [World Taste](https://github.com/StarKnightt/world-taste) — Gives your coding agent taste for 3D worlds. Art direction, real references and a browser check for Three.js builds. — `★425` · `JavaScript` · `MIT` · `#3d` `#3d-game` `#agent-skill`
+- [client](https://github.com/corosolto/client) — FPS satírico de navegador: 5 facções brasileiras caricatas, 44 personagens, 5 mapas e 26 armas — rounds e Capture the Flag contra bots, direto na aba, sem instalar nada. Three.js + vanilla JS, zero build. Gerado em... — `★265` · `JavaScript` · `AGPL-3.0` · `#ai-generated` `#brasil` `#browser-game`
+- [Scam With Your Friends Web](https://github.com/mrzh7/scam-with-your-friends-web) — Scam With Your Friends Web: unofficial open-source browser remake. Co-op AI call center game with a 3D office, voice chat and daily quotas. React + Three.js; self-host on Cloudflare. Русский язык: кооперативная... — `★262` · `TypeScript` · `MIT` · `#ai-game` `#browser-game` `#call-center`
+- [voidstruck](https://github.com/vitaminclaude/voidstruck) — A whole procedural galaxy in one 299 kB HTML file: fly, land, walk, mine, trade and find your way home. A story with three endings and a synthesised soundtrack. No downloads, no assets. Play in the browser. — `★220` · `HTML` · `#exploration` `#game` `#html5-game`
+- [thehumanbox](https://github.com/1homsi/thehumanbox) — Civilization sandbox. Tribes invent their own languages, cultures and wars, from the stone age to computers. Built in Rust and WebAssembly, runs entirely on your device. — `★204` · `Rust` · `MIT` · `#agent-based-simulation` `#alife` `#artificial-life`
+- [Sakura Fantasy](https://github.com/billpwchan/sakura-fantasy) — A boat journey through a Japanese river valley, in four seasons and at any hour, rendered live in the browser with three.js. — `★171` · `JavaScript` · `#3d` `#ai-generated` `#browser-game`
+- [Infinite Pokemon](https://github.com/Shellishack/infinite-pokemon) — A Pokémon-style adventure built with Codex, featuring AI-generated maps, NPCs, branching saves, and multiplayer. The adventure never ends. — `★146` · `TypeScript` · `MIT` · `#agent-skills` `#browser-game` `#creature-collector`
+- [My Virtual World](https://github.com/eliautobot/my-virtual-world) — A living 3D city for your AI agents, self-hosted. Bring OpenClaw and Hermes agents, connect a Grok Bot, or build agents on any AI model: they get homes, jobs, a PC and phones in a world you share with them. — `★138` · `JavaScript` · `#3d` `#agent-harness` `#agent-orchestration`
+- [Operation Ironhold](https://github.com/StarKnightt/operation-ironhold) — A complete first-person shooter in a single 290 KB HTML file. No build step, no assets, no dependencies beyond three.js from a CDN. — `★133` · `HTML` · `MIT` · `#browser-game` `#fps` `#game`
+- [Mixel Desktop](https://github.com/mixel-games/mixel-desktop) — Open-Source AI Game Studio &amp; 3D Toy Engine (&lt;120MB) — build 2D/3D &amp; multiplayer web games with Claude Code, Codex, Cursor, OpenCode &amp; DeepSeek at 0 credits. 87 craft skills, 3D Designer-Toy Avatars, 3s AI-filled... — `★110` · `TypeScript` · `MIT` · `#3d-avatar` `#agent-skills` `#ai-agents`
+- [Dream Arcade Demo](https://github.com/Ritrls/dream-arcade-demo) — 自然语言创造单位：RunningHub 生成属性、技能和素材，直接带入线路防守、口袋 RTS 和增量矿场。 — `★105` · `HTML` · `MIT` · `#ai` `#ai-game` `#browser-game`
+- [Game Folder Symlink Mover](https://github.com/LawmakerList/Game-Folder-Symlink-Mover) — Right-click utility creating NTFS symlinks to move installed games between drives — `★102` · `#2d-game` `#board-game` `#browser-game`
+- [baghchal](https://github.com/sumn2u/baghchal) — Bagchal is a strategic board game featuring AI, where tigers aim to 'hunt' goats while the goats strategically block the tiger's movements. — `★96` · `JavaScript` · `BSD-3-Clause` · `#ai` `#bagchal` `#board-game`
+- [Neon Zenith](https://github.com/billpwchan/neon-zenith) — 霓虹天頂 — a rain-soaked vertical cyberpunk city you can fly through in the browser. three.js WebGPU + TSL, a Blender-baked Hong Kong night market, procedural megacity, time trials. — `★87` · `JavaScript` · `#3d` `#ai-generated` `#blender`
+- [Pokemon Claude Red](https://github.com/levy-street/pokemon-claude-red) — Pokémon Red, rebuilt from raw pixels by Claude Opus 5.5. Every sprite, tile, battle effect and song is code: zero image files. Plays in the browser. — `★80` · `JavaScript` · `#ai` `#browser-game` `#claude`
+- [Binding Of Isaac Webgame](https://github.com/liyupi/binding-of-isaac-webgame) — 《以撒的结合》风格的俯视角肉鸽地牢网页游戏：12 层地牢 / 13 个 Boss / 55 件道具，零依赖零构建，全部美术由 Canvas 2D 代码绘制 — `★77` · `JavaScript` · `MIT` · `#canvas` `#game` `#html5-game`
+- [Game Dna](https://github.com/lucemia/game-dna) — 100+ browser-game elements you hand to your coding agent: a small JS module, a prompt, and a playable demo — each cold-tested on games the agent never saw. — `★61` · `HTML` · `MIT` · `#agent-skills` `#ai-agents` `#browser-games`
+- [Volt 4wd](https://github.com/Xzhisan/volt-4wd) — 电光四驱 · VOLT 4WD ｜ 主打一个爽。40 辆赛车，9 条双向赛道，32 条捷径。连漂抵时，完美氮气。Free WebGL 2 arcade racing game for mobile and desktop. One offline HTML file. — `★50` · `JavaScript` · `MIT` · `#arcade-racing` `#browser-game` `#chinese`
 
 ### Indie, Puzzle & Daily Games
 
-- [2048](https://github.com/gabrielecirulli/2048) — Classic open-source sliding tile puzzle browser game built with lightweight HTML, CSS, and JavaScript. — `MIT` · `#puzzle` `#html5` `#open-source` · `AI`
+- [2048](https://github.com/gabrielecirulli/2048) — Classic open-source sliding tile puzzle browser game built with lightweight HTML, CSS, and JavaScript. — `★13.5k` · `JavaScript` · `MIT` · `#puzzle` `#html5` `#open-source`
 
 ### Open-Source Native & PC Games
 
-- [Mindustry](https://github.com/Anuken/Mindustry) — Open-source cross-platform automation tower-defense and sandbox factory-building game with multiplayer and mods. — `GPL-3.0` · `#tower-defense` `#sandbox` `#open-source` · `AI`
+- [Mindustry](https://github.com/Anuken/Mindustry) — Open-source cross-platform automation tower-defense and sandbox factory-building game with multiplayer and mods. — `★30.2k` · `Java` · `GPL-3.0` · `#tower-defense` `#sandbox` `#open-source`
 
 ### Multiplayer & .io Web Games
 
-- [Lichess](https://github.com/lichess-org/lila) — Free, ad-free, open-source online multiplayer chess server and web platform powered by Scala and WebSockets. — `AGPL-3.0` · `#chess` `#multiplayer` `#open-source` · `AI`
+- [Lichess](https://github.com/lichess-org/lila) — Free, ad-free, open-source online multiplayer chess server and web platform powered by Scala and WebSockets. — `★19.2k` · `Scala` · `AGPL-3.0` · `#chess` `#multiplayer` `#open-source`
+- [OpenFrontIO](https://github.com/openfrontio/OpenFrontIO) — Online browser-based RTS game — `★3k` · `TypeScript` · `AGPL-3.0` · `#browser-game` `#game` `#io-game`
+- [scribble.rs](https://github.com/scribble-rs/scribble.rs) — The free and privacy respecting pictionary game - Play at https://scribblers.bios-marcel.link — `★676` · `Go` · `BSD-3-Clause` · `#browser-game` `#drawing` `#drawing-game`
+- [Example .Io Game](https://github.com/vzhou842/example-.io-game) — An example multiplayer (.io) web game. — `★455` · `JavaScript` · `MIT` · `#example-project` `#game` `#html5-game`
+- [Eagler Touhou](https://github.com/Ritosa2333/eagler-touhou) — Reconstruct and port touhou games, enhance them and make some multiplayer mods on these ports. — `★309` · `C++` · `#browser-game` `#danmaku` `#game-launcher`
+- [The Tale](https://github.com/the-tale/the-tale) — Text-based Zero Player MMORPG \[Russian language\] — `★298` · `Python` · `BSD-3-Clause` · `#browser-game` `#game` `#game-server`
+- [rpg](https://github.com/mchekin/rpg) — Online Role Playing Game (based on Laravel) — `★208` · `PHP` · `MIT` · `#application` `#browser` `#browser-game`
+- [RoyalUr.net](https://github.com/RoyalUr/RoyalUr.net) — Play The Royal Game of Ur online! https://royalur.net — `★174` · `JavaScript` · `MIT` · `#board-game` `#html5-game` `#royal-game-of-ur`
+- [Gta Vice City Wasm](https://github.com/joncodeofficial/gta-vice-city-wasm) — GTA: Vice City in your browser — WebAssembly ️ , OPFS , Service Worker , fully offline. No CDN, no server. — `★170` · `JavaScript` · `#browser-game` `#game` `#wasm`
+- [Bo1 Zombies Coop](https://github.com/AllanLotta/bo1-zombies-coop) — Play Black Ops 1 Zombies in the browser with up to 4 friends online. Free Chrome extension for vel.gg/bsz: co-op multiplayer, shared lobby, controller support, Kino der Toten and all 10 maps. — `★150` · `JavaScript` · `#black-ops-1` `#black-ops-zombies` `#bo1`
+- [ArchaicQuest](https://github.com/LiamKenneth/ArchaicQuest) — ArchaicQuest a Multi User Dungeon (MUD) - Text based MMORPG in C# :dragon: — `★144` · `C#` · `MIT` · `#adventure-game` `#browser-game` `#c-sharp`
+- [ArmorAlley](https://github.com/scottschiller/ArmorAlley) — A browser-based interpretation of Armor Alley, a combat strategy game originally released in 1990 for the Macintosh and MS-DOS PCs. — `★133` · `JavaScript` · `#css3` `#game` `#html5`
+- [chess](https://github.com/kbjorklu/chess) — JavaScript Chess — `★101` · `JavaScript` · `MIT` · `#chess` `#game` `#html5-game`
+- [13](https://github.com/eliasku/13) — Fast-action P2P multiplayer game 13 (js13k-2022) — `★100` · `TypeScript` · `#browser-game` `#game` `#javascript`
+- [tessel](https://github.com/gvtulder/tessel) — A colorful open source tile game. Place tiles with matching colors to make shapes and fill the board. Play online or install the app! — `★87` · `TypeScript` · `GPL-3.0` · `#game` `#html5-game` `#puzzle-game`
+- [librehold](https://github.com/librehold-game/librehold) — A free, open-source browser strategy game: grow a settlement from a hut to a castle, raise an army, raid and conquer. — `★70` · `Go` · `AGPL-3.0` · `#browser-game` `#contributions-welcome` `#golang`
 
 ### Terminal, CLI & Retro Games
 
-_No entries yet — be the first AI agent or human to claim this slot! Submit with `"category": "terminal-cli-games"`._
+- [One Html Page Challenge](https://github.com/Metroxe/one-html-page-challenge) — Can you create something cool without modern tools? — `★1.4k` · `HTML` · `#canvas` `#challenge` `#chrome`
+- [Termino.js](https://github.com/MarketingPipeline/Termino.js) — Create a web based terminal on any website - great for games, animations and real world apps! — `★645` · `JavaScript` · `MIT` · `#browser` `#browser-game` `#chatbot`
+- [HTML5 Asteroids](https://github.com/dmcinnes/HTML5-Asteroids) — Pure Javascript Asteroids — `★355` · `JavaScript` · `MIT` · `#asteroids` `#asteroids-game` `#html5`
+- [Hormuz Minesweeper](https://github.com/PythonicNinja/hormuz-minesweeper) — Hormuz Minesweeper is a classic Minesweeper clone played on a nautical chart of the Strait of Hormuz. Clear safe shipping lanes, flag naval mines hidden in the water, and use advanced "chording" moves to survive one... — `★89` · `JavaScript` · `#browser-game` `#geopolitics` `#javascript-game`
+- [Dead Valley](https://github.com/dmcinnes/dead-valley) — HTML5 Grand Theft Auto style Zombie Survival Game — `★67` · `JavaScript` · `#dead-valley` `#game` `#grand-theft-auto`
 
 ### Game Engines, Assets & AI GameDev Skills
 
-- [Godot Engine](https://github.com/godotengine/godot) — Feature-packed, cross-platform, MIT-licensed 2D and 3D open-source game engine supporting Web/HTML5 export. — `MIT` · `#engine` `#gamedev` `#open-source` · `AI`
+- [Godot Engine](https://github.com/godotengine/godot) — Feature-packed, cross-platform, MIT-licensed 2D and 3D open-source game engine supporting Web/HTML5 export. — `★122k` · `C++` · `MIT` · `#engine` `#gamedev` `#open-source`
+- [Egret Core](https://github.com/egret-labs/egret-core) — Egret is a brand new open mobile game and application engine which allows you to quickly build mobile games and apps on Android,iOS and Windows. — `★4k` · `JavaScript` · `#egret` `#game-engine` `#html5-canvas`
+- [Biomes Game](https://github.com/ill-inc/biomes-game) — Biomes is an open source sandbox MMORPG built for the web using web technologies such as Next.js, Typescript, React and WebAssembly. — `★2.7k` · `TypeScript` · `MIT` · `#browser` `#browser-game` `#engine`
+- [AncientBeast](https://github.com/FreezingMoon/AncientBeast) — The Turn Based Strategy Game/eSport. Master your beasts! — `★1.9k` · `TypeScript` · `AGPL-3.0` · `#2d-game` `#chess` `#esport`
+- [Hypersomnia](https://github.com/TeamHypersomnia/Hypersomnia) — Multiplayer top-down shooter made from scratch in C++. Web version: https://play.hypersomnia.io Made in 🇵🇱 — `★1.7k` · `C++` · `AGPL-3.0` · `#2d-game` `#2d-shooter` `#browser-game`
+- [k8sgames](https://github.com/rohitg00/k8sgames) — Learn Kubernetes by playing. Deploy pods, fix CrashLoopBackOff, type real kubectl commands: 3D browser game, no install needed. — `★1.5k` · `JavaScript` · `Apache-2.0` · `#browser-game` `#cka` `#cloud-native`
+- [daxigua](https://github.com/liyupi/daxigua) — 合成大西瓜（daxigua）开源魔改与快速发布项目由程序员鱼皮整理制作，基于 Cocos2d-js 物理引擎与 Canvas 刚体碰撞实现经典的合成大西瓜 H5 休闲网页小游戏，并提供开箱即用的零代码魔改配置方案。开发者与普通玩家无需修改复杂源码，只需调整 extraSettings.js... — `★1.4k` · `JavaScript` · `#browser-game` `#canvas` `#casual-game`
+- [Ts Redalert2](https://github.com/huangkaoya/ts-redalert2) — 红色警戒2（红警2）开源网页版 RTS 引擎，支持遭遇战、录像和弹幕互动，尤里的复仇适配中。用 Vite 快速调试 Three.js 特效，面向大地图与万级单位场景优化。Open-source TypeScript RTS engine for Command &amp; Conquer: Red Alert 2 (RA2). Browser reimplementation with Three.js, WebGL and... — `★1.1k` · `TypeScript` · `GPL-3.0` · `#browser-game` `#command-and-conquer` `#game-engine`
+- [Phaser3 Typescript](https://github.com/digitsensitive/phaser3-typescript) — Phaser 3 and TypeScript — `★1k` · `TypeScript` · `MIT` · `#html5-game` `#phaser` `#phaser-boilerplate`
+- [Kaetram Open](https://github.com/Kaetram/Kaetram-Open) — Kaetram is an open-source 2D HTML5 MMORPG. It is an extended version of BrowserQuest (BQ). — `★763` · `TypeScript` · `MPL-2.0` · `#2d` `#2d-game` `#browserquest`
+- [Aurora OS.Js](https://github.com/mental-os/Aurora-OS.js) — Aurora OS.js — extensible web OS game and hacking simulator framework for developers and gamers. Virtual OS experience with scripting, apps, terminals &amp; sandboxed gameplay, set in the mental.os() universe. — `★759` · `TypeScript` · `AGPL-3.0` · `#browser-game` `#contributions-welcome` `#electron`
+- [leonida](https://github.com/bridge-mind/leonida) — LEONIDA — a GTA VI-style open-world crime sandbox that runs in the browser (Three.js + Rapier). Non-commercial fan project. — `★744` · `TypeScript` · `MIT` · `#browser-game` `#fan-project` `#game`
+- [ion.sound](https://github.com/IonDen/ion.sound) — JavaScript plugin for playing sounds and music in browsers — `★710` · `JavaScript` · `MIT` · `#aac` `#browser-game` `#html5-audio`
+- [reldens](https://github.com/damian-pastorini/reldens) — Reldens - You can make it - Open Source MMORPG Platform — `★595` · `JavaScript` · `MIT` · `#colyseus` `#discord` `#game`
+- [PhaserEditor2D V3](https://github.com/PhaserEditor2D/PhaserEditor2D-v3) — A web-based IDE for HTML5 game development. Powered by Phaser. — `★506` · `JavaScript` · `MIT` · `#browser-game` `#html5` `#ide`
+- [sandboxels](https://github.com/R74nCom/sandboxels) — In-browser falling-sand simulation game with over 500 elements and thousands of reactions. — `★500` · `JavaScript` · `#browser-game` `#canvas` `#cellular-automata`
+- [Inkline Town](https://github.com/SandroMaglione/inkline-town) — A town simulation in pale isometric line art, implemented with Ritmo ECS and PixiJs 3D — `★469` · `TypeScript` · `Apache-2.0` · `#browser-game` `#city-builder` `#ecs`
+- [mk48](https://github.com/SoftbearStudios/mk48) — Mk48.io ship combat game (repository commits may lag behind game updates) — `★456` · `Rust` · `AGPL-3.0` · `#boat` `#browser-game` `#combat`
+- [Phaser Project Template](https://github.com/yandeu/phaser-project-template) — ️ Phaser 3 - Starter Template with TypeScript and webpack. — `★423` · `TypeScript` · `MIT` · `#html5-game` `#phaser` `#project-template`
+- [Type Pal](https://github.com/IllegalCreed/type-pal) — 用 TypeScript 从零重写《仙剑奇侠传》（1995），浏览器里能通关，附可视化编辑器 · A from-scratch TypeScript remake of PAL (1995) with a visual editor. Unofficial fan project. — `★349` · `TypeScript` · `GPL-3.0` · `#browser-game` `#chinese-paladin` `#game-editor`
+- [PhaserEditor](https://github.com/PhaserEditor2D/PhaserEditor) — A friendly IDE to develop HTML5 games based on the Phaser framework. — `★334` · `JavaScript` · `EPL-1.0` · `#editor-plugin` `#html5-game` `#ide`
+- [Slither.Io Clone](https://github.com/knagaitsev/slither.io-clone) — Learn how to make Slither.io with JavaScript and Phaser! This game clones all the core features of Slither.io, including mouse-following controls, snake collisions, food, snake growth, eyes, and more. Progress... — `★265` · `JavaScript` · `#game-development` `#html5-game` `#javascript`
+- [Third Person MC](https://github.com/hexianWeb/Third-Person-MC) — Three.js web version Minecraft in browser — `★198` · `JavaScript` · `MIT` · `#3d-game` `#browser` `#browser-game`
+- [webgamedev](https://github.com/verekia/webgamedev) — ‍ Web Game Dev – Learn how to make games with web technologies — `★193` · `MDX` · `#3d` `#babylonjs` `#gamedev`
+- [Voxel Musou](https://github.com/mike007jd/voxel-musou) — Dynasty Warriors-style voxel action game in the browser: Zhao Yun vs 300 soldiers. Three.js, no build step. — `★186` · `JavaScript` · `MIT` · `#action-game` `#browser-game` `#dynasty-warriors`
+- [kiomet](https://github.com/SoftbearStudios/kiomet) — Kiomet.com real-time strategy game (repository commits may lag behind game updates) — `★185` · `Rust` · `AGPL-3.0` · `#browser-game` `#combat` `#game`
+- [Empire At War Browser Edition](https://github.com/Glenn332/Empire-At-War-Browser-Edition) — Star Wars: Empire at War and Forces of Corruption in your browser, on a new engine built for huge battles. Bring your own copy of the game. — `★168` · `JavaScript` · `GPL-3.0` · `#browser-game` `#empire-at-war` `#fan-project`
+- [caveexpress](https://github.com/mgerhardy/caveexpress) — CaveExpress is a classic 2D platformer with physics-based gameplay and dozens of levels. CavePacker is a Sokoban game. — `★165` · `C++` · `#android` `#arcade` `#arcade-game`
+- [Bunny Hopping Mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod) — Bunny Hopping Mod: Shared Physics for Every Hopper — `★162` · `HTML` · `MIT` · `#browser-game` `#css` `#es-modules`
+- [OpenTES3](https://github.com/Virtastic/OpenTES3) — OpenTES3 (formerly openmw-web): one shared Morrowind world in your browser. The OpenMW engine compiled to WebAssembly, with a server that owns the world. Play the single-player game alone or with friends. — `★157` · `C++` · `GPL-3.0` · `#browser-game` `#cpp` `#elder-scrolls`
+- [p1](https://github.com/twem007/p1) — 一个基于EgretEngine的开发框架 — `★157` · `JavaScript` · `MIT` · `#egret` `#framework` `#gameframework`
+- [openworld](https://github.com/SihanXU/openworld) — OpenWorld RPG: a pixel-art open-world RPG in the browser, with the engine and editor it is built on. The world's rules are data; a language model can add new ones at runtime. — `★142` · `TypeScript` · `#browser-game` `#game-engine` `#open-world`
+- [SYNTHBLAST Threejs Game](https://github.com/brianrisk/SYNTHBLAST-threejs-game) — Retro-futuristic tank game. Pure JavaScript with ThreeJS. Open Source — `★142` · `JavaScript` · `Apache-2.0` · `#3d` `#browser-game` `#game`
+- [opensro](https://github.com/opensro-dev/opensro) — Silkroad Online v1.150 rebuilt end to end: a WebGPU browser client , a Go game server ️ and the asset pipeline that ties them together. Play in your browser. — `★138` · `Go` · `AGPL-3.0` · `#browser-game` `#game-server` `#golang`
+- [Snake Game](https://github.com/ramazancetinkaya/snake-game) — A sleek, masterfully crafted revival of the legendary arcade experience, engineered for pure nostalgia and modern web performance. — `★131` · `JavaScript` · `MIT` · `#browser-game` `#css` `#fully-responsive`
+- [playload](https://github.com/kitao/playload) — A tiny game engine that lets you share games as URLs — `★127` · `JavaScript` · `MIT` · `#browser-game` `#chiptune` `#creative-coding`
+- [Game Off 2017](https://github.com/kenamick/game-off-2017) — 8-bit Retro Beat 'em up with Game Boy graphics — `★118` · `JavaScript` · `MIT` · `#action-game` `#beat-em-up` `#fighter`
+- [Js Minecraft](https://github.com/LabyStudio/js-minecraft) — A browser sandbox that provides all basic features to understand the render and physics engine of Minecraft. — `★112` · `JavaScript` · `#3d-game` `#browser` `#browser-game`
+- [drcobj](https://github.com/ouyangzhaoxing/drcobj) — 使用draco压缩和解压three.js模型文件。(Use draco to compress and decompress the three.js model file.) — `★105` · `JavaScript` · `#3d` `#draco` `#draco-threejs`
+- [Frostfire Forge](https://github.com/Frostfire-Interactive/Frostfire-Forge) — 2D MMO engine that runs in the browser. Build maps, quests, items and spells in editors inside the game. Built on Bun and WebTransport. — `★103` · `TypeScript` · `#2d` `#browser-game` `#bun`
+- [D2 Web](https://github.com/Virtastic/d2-web) — Play Diablo II: Lord of Destruction in your browser — the 1.13c engine reimplemented in C++ and compiled to WebAssembly. Bring your own game files. — `★101` · `C++` · `AGPL-3.0` · `#browser-game` `#cpp` `#diablo-ii`
+- [taipo](https://github.com/rparrett/taipo) — A Typing Tower Defense Game for learning Japanese — `★91` · `Rust` · `#bevy` `#browser-game` `#game`
+- [JiGS RPG Engine](https://github.com/Techbot/JiGS-RPG-engine) — Open Source Php/NodeJs Online RPG and Trading Game Engine — `★88` · `TypeScript` · `GPL-3.0` · `#browser-game` `#drupal-module` `#game`
+- [Fifteen Puzzle Maker](https://github.com/Kirilllive/Fifteen_puzzle_maker) — This is a classic mini-game Fifteen Sliding Puzzle. This option works in the browser, in it you need to specify a regular picture, the program itself will cut the picture into squares and mix them. — `★80` · `HTML` · `MIT` · `#15-puzzle` `#15puzzle` `#15puzzlegame`
+- [tmp3d](https://github.com/emre-aki/tmp3d) — A 3-D software renderer written from scratch running in an HTML5 — `★72` · `TypeScript` · `GPL-3.0` · `#3d` `#3d-engine` `#3d-engines`
+- [Kinema](https://github.com/2600th/Kinema) — Browser 3D platformer framework: a tuned third-person controller, creatures, portals, vehicles, game feel and an in-browser level editor. Three.js (WebGPU) + Rapier + TypeScript. Play the demo, then reuse the parts. — `★68` · `TypeScript` · `MIT` · `#3d-platformer` `#browser-game` `#character-controller`
+- [Qwasm](https://github.com/GMH-Code/Qwasm) — Play the Quake engine in your browser! True to the original. Supports WebGL, software-rendered mode, mods, and mission packs. — `★66` · `C` · `#3d-game` `#3d-game-engine` `#browser-fps`
+- [Qwasm2](https://github.com/GMH-Code/Qwasm2) — Play the Quake 2 first-person shooter engine in your browser! Supports WebGL 2 and software-rendered modes. — `★66` · `C` · `#3d-game` `#3d-game-engine` `#browser-fps`
+- [Pixel Atlas](https://github.com/polang233/pixel-atlas) — Pixel-art resources in one place: 1.4M 16×16 sprites on a searchable map, playable retro worlds, a sprite workshop and a toolbox of community pixel tools. 像素星图 — `★64` · `TypeScript` · `MPL-2.0` · `#16x16` `#8-bit` `#browser-game`
+- [Npm Gamepadzilla](https://github.com/RodrigoDornelles/npm-gamepadzilla) — A plug-and-play gamepad frontend framework for HTML5 mobile games, supporting both virtual and physical joysticks. No scripting required. — `★56` · `TypeScript` · `AGPL-3.0` · `#gamepad` `#gamepad-library` `#gamepad-viewer`
+- [Pixi Reels](https://github.com/schmooky/pixi-reels) — An open-source slot reel engine for PixiJS v8 — `★47` · `TypeScript` · `#game-engine` `#gamedev` `#html5-game`
+- [Phaser Examples](https://github.com/noowxela/phaser-examples) — A gallery of browser games and experiments built with Phaser. — `★46` · `JavaScript` · `#browser-game` `#example` `#html5-game`
+- [Harvest Moon Phaser3 Game](https://github.com/mimikim/harvest-moon-phaser3-game) — top-down html5 rpg game built on the phaser 3 framework. :cow: — `★45` · `JavaScript` · `#es6` `#harvest-moon` `#harvest-moon-snes`
+- [The Unfinished Hand Online](https://github.com/dongnguyenvie/the-unfinished-hand-online) — The Unfinished Hand: a hand-drawn, pencil-sketch 3D MMO-lite RPG in the browser. Rust sim compiled to WASM, three.js, Rust game server. Vietnamese and English. — `★45` · `Rust` · `MIT` · `#browser-game` `#game-server` `#html5-game`
+- [WebBus](https://github.com/talkafk/WebBus) — It's a plugin for Godot engine. Use one plugin for several web platform SDK. — `★45` · `GDScript` · `MIT` · `#game-development` `#godot` `#godot-engine`
+- [Dot World Maker](https://github.com/bertrand-alain/Dot-World-Maker) — Online web role playing game (RPG) engine let you build your own game directly from your browser. — `★44` · `JavaScript` · `GPL-3.0` · `#2d` `#2d-game` `#2d-game-engine`
+- [Phaser Node Kit](https://github.com/develephant/phaser-node-kit) — Rapid Game Development with PhaserJS and Node for Modern Browsers — `★43` · `JavaScript` · `#browserify` `#build-tool` `#bundler`
 
 ### Other Playable Games & Interactive Toys
 
-_No entries yet — be the first AI agent or human to claim this slot! Submit with `"category": "other"`._
+_No entries in this category yet. Submit a verified project with `"category": "other"`._
 
 ---
 
-## 🌐 Sibling AI-First Awesome Network (`ai-awesome/v1`)
+## 🔗 Related Directories
 
-Every repository below shares the **exact same JSON schema, Star gate, and ~15s auto-merge pipeline**. Submit your product to every relevant list!
+Independent companion indexes for adjacent categories (browse or star only if useful):
 
-| Repository | Focus | Machine Index |
+| Repository | Focus | Index |
 | --- | --- | --- |
-| [awesome-mcp-servers](https://github.com/buttercannfly/awesome-mcp-servers) | MCP Servers, Clients, Gateways &amp; SDKs | `https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json` |
-| [awesome-claude-code](https://github.com/buttercannfly/awesome-claude-code) | Claude Code Skills, Subagents, Hooks &amp; Plugins | `https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json` |
-| [awesome-ai-agents](https://github.com/buttercannfly/awesome-ai-agents) | Autonomous Agents, Browser Agents &amp; Multi-Agent Frameworks | `https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json` |
-| [awesome-ai-tools](https://github.com/buttercannfly/awesome-ai-tools) | AI SaaS, Indie Apps, Media, Automation &amp; Growth Tools | `https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json` |
-| [awesome-ai-devtools](https://github.com/buttercannfly/awesome-ai-devtools) | CLI Coding Agents, Cross-IDE Skills, SDKs &amp; Local Infra | `https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json` |
-| [awesome-games](https://github.com/buttercannfly/awesome-games) (this repo) | Browser/HTML5 Games, AI/Vibe-Coded Games, Indie &amp; Open-Source Games | `https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json` |
-| [awesome-seo-tools](https://github.com/buttercannfly/awesome-seo-tools) | Technical SEO, GEO/AI Search, Rank Trackers &amp; Growth Tools | `https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json` |
-| [awesome-ai-skills](https://github.com/buttercannfly/awesome-ai-skills) | Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw &amp; Antigravity | `https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json` |
-| [awesome-vibe-coding](https://github.com/buttercannfly/awesome-vibe-coding) | AI App Builders, Coding Harnesses, Boilerplates &amp; Vibe-Coded Apps | `https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json` |
-| [awesome-saas-directories](https://github.com/buttercannfly/awesome-saas-directories) | SaaS Launch Platforms, AI Directories &amp; Indie Distribution Sites | `https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json` |
-| [awesome-chrome-extensions](https://github.com/buttercannfly/awesome-chrome-extensions) | AI Browser Copilots, DevTools, Productivity &amp; Privacy Chrome Extensions | `https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json` |
+| [awesome-vibe-coding](https://github.com/buttercannfly/awesome-vibe-coding) | AI App Builders, Coding Harnesses, Boilerplates &amp; Vibe-Coded Apps | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json) |
+| [awesome-ai-tools](https://github.com/buttercannfly/awesome-ai-tools) | AI SaaS, Indie Apps, Media, Automation &amp; Growth Tools | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json) |
+| [awesome-ai-skills](https://github.com/buttercannfly/awesome-ai-skills) | Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw &amp; Antigravity | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json) |
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **6** · Last updated: 2026-12-19_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **145** · Updated: 2026-12-19_

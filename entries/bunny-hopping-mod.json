@@ -1,0 +1,21 @@
+{
+  "name": "Bunny Hopping Mod",
+  "url": "https://github.com/jaankdd6-rgb/bunny-hopping-mod",
+  "description": "Bunny Hopping Mod: Shared Physics for Every Hopper",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "css",
+    "es-modules",
+    "game-physics"
+  ],
+  "github": "https://github.com/jaankdd6-rgb/bunny-hopping-mod",
+  "license": "MIT",
+  "stars": 162,
+  "language": "HTML",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

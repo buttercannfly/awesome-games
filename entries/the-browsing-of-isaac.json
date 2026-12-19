@@ -1,0 +1,21 @@
+{
+  "name": "The Browsing Of Isaac",
+  "url": "https://github.com/chiikabu/the-browsing-of-isaac",
+  "description": "The Binding of Isaac: Repentance+ recompiled to WebAssembly, playable in the browser.",
+  "category": "browser-web-games",
+  "tags": [
+    "binding-of-isaac",
+    "browser-game",
+    "emscripten",
+    "game"
+  ],
+  "github": "https://github.com/chiikabu/the-browsing-of-isaac",
+  "license": "GPL-3.0",
+  "stars": 118,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

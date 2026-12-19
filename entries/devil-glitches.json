@@ -1,0 +1,19 @@
+{
+  "name": "Devil Glitches",
+  "url": "https://github.com/agar3s/devil-glitches",
+  "description": "My entry for the js13k 2016 game jam",
+  "category": "browser-web-games",
+  "tags": [
+    "game",
+    "html5-game",
+    "js13kgames"
+  ],
+  "github": "https://github.com/agar3s/devil-glitches",
+  "stars": 209,
+  "language": "JavaScript",
+  "pushed_at": "2024-05-29",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

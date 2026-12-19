@@ -1,0 +1,21 @@
+{
+  "name": "Rea Games",
+  "url": "https://github.com/erkamyaman/rea-games",
+  "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "2048",
+    "agent-skills",
+    "bevy",
+    "canvas"
+  ],
+  "github": "https://github.com/erkamyaman/rea-games",
+  "license": "MIT",
+  "stars": 882,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "reldens",
+  "url": "https://github.com/damian-pastorini/reldens",
+  "description": "Reldens - You can make it - Open Source MMORPG Platform",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "colyseus",
+    "discord",
+    "game",
+    "game-dev"
+  ],
+  "github": "https://github.com/damian-pastorini/reldens",
+  "license": "MIT",
+  "stars": 595,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

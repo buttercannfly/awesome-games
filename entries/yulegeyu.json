@@ -1,0 +1,20 @@
+{
+  "name": "yulegeyu",
+  "url": "https://github.com/liyupi/yulegeyu",
+  "description": "鱼了个鱼（yulegeyu）是程序员鱼皮基于 Vue 3、TypeScript、Vite 与 Ant Design Vue 实现的纯前端开源三消 H5 网页小游戏，完整复刻了热门叠层消除游戏羊了个羊的核心玩法。游戏内置 4 种预设难度并支持深度自定义关卡参数，允许玩家自由替换方块图案、无广告畅玩、无限使用撤回移出洗牌等辅助道具且保证可以顺利通关。项目在核心算法层面清晰实现了全局参数抽取、24x24...",
+  "category": "browser-web-games",
+  "tags": [
+    "ant-design-vue",
+    "browser-game",
+    "casual-game",
+    "frontend"
+  ],
+  "github": "https://github.com/liyupi/yulegeyu",
+  "stars": 1837,
+  "language": "TypeScript",
+  "pushed_at": "2026-11-23",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

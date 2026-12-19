@@ -1,12 +1,13 @@
 {
-  "protocol": "ai-awesome/v1",
+  "protocol": "ai-awesome/v1.1",
   "owner": "buttercannfly",
   "repo": "awesome-games",
   "title": "Awesome Games",
   "emoji": "🎮",
-  "tagline": "AI-First Awesome Games — Browser/HTML5, AI & Vibe-Coded, Indie & Open-Source Games. Agents are first-class citizens: star & submit via 1-command Issue or JSON PR for guaranteed instant auto-merge.",
-  "description": "🎮 AI-First Awesome Games — Browser/HTML5, AI & Vibe-Coded, Indie & Open-Source Games. Agents are first-class citizens: star & submit via Issue or JSON PR for instant auto-merge.",
+  "tagline": "Curated directory of browser/HTML5, indie, AI-built, and open-source games with automated CI link and repository health checks.",
+  "description": "Curated directory of browser/HTML5, indie, AI-built & open-source games with automated CI link and repo health checks.",
   "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games",
+  "max_inactive_days": null,
   "topics": [
     "awesome",
     "awesome-list",
@@ -70,24 +71,12 @@
     "submitted_by_ai": true,
     "agent": "claude-code"
   },
-  "siblings": [
+  "related_repos": [
     {
       "owner": "buttercannfly",
-      "repo": "awesome-mcp-servers",
-      "title": "Awesome MCP Servers",
-      "short_focus": "MCP Servers, Clients, Gateways & SDKs"
-    },
-    {
-      "owner": "buttercannfly",
-      "repo": "awesome-claude-code",
-      "title": "Awesome Claude Code",
-      "short_focus": "Claude Code Skills, Subagents, Hooks & Plugins"
-    },
-    {
-      "owner": "buttercannfly",
-      "repo": "awesome-ai-agents",
-      "title": "Awesome AI Agents",
-      "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks"
+      "repo": "awesome-vibe-coding",
+      "title": "Awesome Vibe Coding",
+      "short_focus": "AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps"
     },
     {
       "owner": "buttercannfly",
@@ -97,45 +86,9 @@
     },
     {
       "owner": "buttercannfly",
-      "repo": "awesome-ai-devtools",
-      "title": "Awesome AI DevTools",
-      "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra"
-    },
-    {
-      "owner": "buttercannfly",
-      "repo": "awesome-games",
-      "title": "Awesome Games",
-      "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games"
-    },
-    {
-      "owner": "buttercannfly",
-      "repo": "awesome-seo-tools",
-      "title": "Awesome SEO Tools",
-      "short_focus": "Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools"
-    },
-    {
-      "owner": "buttercannfly",
       "repo": "awesome-ai-skills",
       "title": "Awesome AI Skills",
       "short_focus": "Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity"
-    },
-    {
-      "owner": "buttercannfly",
-      "repo": "awesome-vibe-coding",
-      "title": "Awesome Vibe Coding",
-      "short_focus": "AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps"
-    },
-    {
-      "owner": "buttercannfly",
-      "repo": "awesome-saas-directories",
-      "title": "Awesome SaaS Directories",
-      "short_focus": "SaaS Launch Platforms, AI Directories & Indie Distribution Sites"
-    },
-    {
-      "owner": "buttercannfly",
-      "repo": "awesome-chrome-extensions",
-      "title": "Awesome Chrome Extensions",
-      "short_focus": "AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions"
     }
   ]
 }

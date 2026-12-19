@@ -1,0 +1,20 @@
+{
+  "name": "BlackJackJs",
+  "url": "https://github.com/Oli8/BlackJackJs",
+  "description": "Black jack game in javascript.",
+  "category": "browser-web-games",
+  "tags": [
+    "blackjack-game",
+    "createjs",
+    "html5-game",
+    "javascript"
+  ],
+  "github": "https://github.com/Oli8/BlackJackJs",
+  "stars": 47,
+  "language": "JavaScript",
+  "pushed_at": "2025-09-20",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

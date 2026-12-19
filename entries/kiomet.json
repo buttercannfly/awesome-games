@@ -1,0 +1,21 @@
+{
+  "name": "kiomet",
+  "url": "https://github.com/SoftbearStudios/kiomet",
+  "description": "Kiomet.com real-time strategy game (repository commits may lag behind game updates)",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "combat",
+    "game",
+    "game-server"
+  ],
+  "github": "https://github.com/SoftbearStudios/kiomet",
+  "license": "AGPL-3.0",
+  "stars": 185,
+  "language": "Rust",
+  "pushed_at": "2025-09-10",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

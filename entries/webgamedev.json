@@ -1,0 +1,20 @@
+{
+  "name": "webgamedev",
+  "url": "https://github.com/verekia/webgamedev",
+  "description": "‍ Web Game Dev – Learn how to make games with web technologies",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "3d",
+    "babylonjs",
+    "gamedev",
+    "guide"
+  ],
+  "github": "https://github.com/verekia/webgamedev",
+  "stars": 193,
+  "language": "MDX",
+  "pushed_at": "2026-11-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

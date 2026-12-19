@@ -1,0 +1,21 @@
+{
+  "name": "Phaser3 Typescript",
+  "url": "https://github.com/digitsensitive/phaser3-typescript",
+  "description": "Phaser 3 and TypeScript",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "html5-game",
+    "phaser",
+    "phaser-boilerplate",
+    "phaser-framework"
+  ],
+  "github": "https://github.com/digitsensitive/phaser3-typescript",
+  "license": "MIT",
+  "stars": 1030,
+  "language": "TypeScript",
+  "pushed_at": "2026-05-28",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

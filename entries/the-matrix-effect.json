@@ -1,0 +1,21 @@
+{
+  "name": "The Matrix Effect",
+  "url": "https://github.com/JefersonLucas/the-matrix-effect",
+  "description": "The incredible effect of rain of letters in the style of the Matrix trilogy.",
+  "category": "browser-web-games",
+  "tags": [
+    "canvas",
+    "canvas-2d-context",
+    "canvas-animation",
+    "canvas-element"
+  ],
+  "github": "https://github.com/JefersonLucas/the-matrix-effect",
+  "license": "MIT",
+  "stars": 155,
+  "language": "JavaScript",
+  "pushed_at": "2020-06-23",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

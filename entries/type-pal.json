@@ -1,0 +1,21 @@
+{
+  "name": "Type Pal",
+  "url": "https://github.com/IllegalCreed/type-pal",
+  "description": "用 TypeScript 从零重写《仙剑奇侠传》（1995），浏览器里能通关，附可视化编辑器 · A from-scratch TypeScript remake of PAL (1995) with a visual editor. Unofficial fan project.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "chinese-paladin",
+    "game-editor",
+    "game-engine"
+  ],
+  "github": "https://github.com/IllegalCreed/type-pal",
+  "license": "GPL-3.0",
+  "stars": 349,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

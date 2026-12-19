@@ -1,0 +1,21 @@
+{
+  "name": "Pixel Atlas",
+  "url": "https://github.com/polang233/pixel-atlas",
+  "description": "Pixel-art resources in one place: 1.4M 16×16 sprites on a searchable map, playable retro worlds, a sprite workshop and a toolbox of community pixel tools. 像素星图",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "16x16",
+    "8-bit",
+    "browser-game",
+    "cc0"
+  ],
+  "github": "https://github.com/polang233/pixel-atlas",
+  "license": "MPL-2.0",
+  "stars": 64,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

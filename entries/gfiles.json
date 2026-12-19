@@ -1,0 +1,19 @@
+{
+  "name": "gfiles",
+  "url": "https://github.com/HTML5GameArchive/gfiles",
+  "description": "Where all HTML5 Games are stored",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "browsergame",
+    "game",
+    "games"
+  ],
+  "github": "https://github.com/HTML5GameArchive/gfiles",
+  "stars": 57,
+  "pushed_at": "2024-04-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

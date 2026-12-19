@@ -1,0 +1,17 @@
+{
+  "name": "InternalBeyond",
+  "url": "https://github.com/Sui-IB/InternalBeyond",
+  "description": "【Project-IB】边界之外：离线运行的单文件个人网站式项目，旨于维系情感的连续性。A single-file offline personal website, built to sustain the continuity of feeling.",
+  "category": "browser-web-games",
+  "tags": [
+    "html5-game"
+  ],
+  "github": "https://github.com/Sui-IB/InternalBeyond",
+  "stars": 707,
+  "language": "HTML",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

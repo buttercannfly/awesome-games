@@ -1,0 +1,21 @@
+{
+  "name": "pacman",
+  "url": "https://github.com/mumuy/pacman",
+  "description": "基于HTML5的吃豆人游戏 - 经典游戏开发样例_Pacman based on HTML5",
+  "category": "browser-web-games",
+  "tags": [
+    "canvas",
+    "html5",
+    "html5-game",
+    "javascript"
+  ],
+  "github": "https://github.com/mumuy/pacman",
+  "license": "MIT",
+  "stars": 1647,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-08",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

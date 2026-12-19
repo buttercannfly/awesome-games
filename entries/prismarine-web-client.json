@@ -1,0 +1,21 @@
+{
+  "name": "Prismarine Web Client",
+  "url": "https://github.com/PrismarineJS/prismarine-web-client",
+  "description": "Minecraft web client running in your browser",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "minecraft",
+    "minecraft-client",
+    "web"
+  ],
+  "github": "https://github.com/PrismarineJS/prismarine-web-client",
+  "license": "MIT",
+  "stars": 565,
+  "language": "JavaScript",
+  "pushed_at": "2026-10-06",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

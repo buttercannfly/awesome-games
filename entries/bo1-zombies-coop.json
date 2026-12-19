@@ -1,0 +1,20 @@
+{
+  "name": "Bo1 Zombies Coop",
+  "url": "https://github.com/AllanLotta/bo1-zombies-coop",
+  "description": "Play Black Ops 1 Zombies in the browser with up to 4 friends online. Free Chrome extension for vel.gg/bsz: co-op multiplayer, shared lobby, controller support, Kino der Toten and all 10 maps.",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "black-ops-1",
+    "black-ops-zombies",
+    "bo1",
+    "browser-game"
+  ],
+  "github": "https://github.com/AllanLotta/bo1-zombies-coop",
+  "stars": 150,
+  "language": "JavaScript",
+  "pushed_at": "2026-10-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Dream Arcade Demo",
+  "url": "https://github.com/Ritrls/dream-arcade-demo",
+  "description": "自然语言创造单位：RunningHub 生成属性、技能和素材，直接带入线路防守、口袋 RTS 和增量矿场。",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "ai",
+    "ai-game",
+    "browser-game",
+    "canvas"
+  ],
+  "github": "https://github.com/Ritrls/dream-arcade-demo",
+  "license": "MIT",
+  "stars": 105,
+  "language": "HTML",
+  "pushed_at": "2026-11-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Dsh Game Tidemark",
+  "url": "https://github.com/CocoSgt/dsh-game-tidemark",
+  "description": "《潮汐战线》Tidemark：《高级战争》式的回合制战棋，海陆空 33 个兵种、29 位指挥官，开源，网页和 DSH 里都能玩 · Turn-based strategy in the spirit of Advance Wars",
+  "category": "browser-web-games",
+  "tags": [
+    "dsh",
+    "html5-game",
+    "pixel-art",
+    "strategy-game"
+  ],
+  "github": "https://github.com/CocoSgt/dsh-game-tidemark",
+  "stars": 41,
+  "language": "HTML",
+  "pushed_at": "2026-11-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

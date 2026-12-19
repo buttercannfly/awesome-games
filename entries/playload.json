@@ -1,0 +1,21 @@
+{
+  "name": "playload",
+  "url": "https://github.com/kitao/playload",
+  "description": "A tiny game engine that lets you share games as URLs",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "chiptune",
+    "creative-coding",
+    "game-engine"
+  ],
+  "github": "https://github.com/kitao/playload",
+  "license": "MIT",
+  "stars": 127,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

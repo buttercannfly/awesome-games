@@ -1,0 +1,20 @@
+{
+  "name": "Phaser Node Kit",
+  "url": "https://github.com/develephant/phaser-node-kit",
+  "description": "Rapid Game Development with PhaserJS and Node for Modern Browsers",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browserify",
+    "build-tool",
+    "bundler",
+    "framework"
+  ],
+  "github": "https://github.com/develephant/phaser-node-kit",
+  "stars": 43,
+  "language": "JavaScript",
+  "pushed_at": "2021-07-10",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

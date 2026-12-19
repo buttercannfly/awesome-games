@@ -1,0 +1,21 @@
+{
+  "name": "scribble.rs",
+  "url": "https://github.com/scribble-rs/scribble.rs",
+  "description": "The free and privacy respecting pictionary game - Play at https://scribblers.bios-marcel.link",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "browser-game",
+    "drawing",
+    "drawing-game",
+    "game"
+  ],
+  "github": "https://github.com/scribble-rs/scribble.rs",
+  "license": "BSD-3-Clause",
+  "stars": 676,
+  "language": "Go",
+  "pushed_at": "2026-12-12",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

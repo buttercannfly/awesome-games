@@ -1,0 +1,20 @@
+{
+  "name": "Pokemon Claude Red",
+  "url": "https://github.com/levy-street/pokemon-claude-red",
+  "description": "Pokémon Red, rebuilt from raw pixels by Claude Opus 5.5. Every sprite, tile, battle effect and song is code: zero image files. Plays in the browser.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "ai",
+    "browser-game",
+    "claude",
+    "claude-code"
+  ],
+  "github": "https://github.com/levy-street/pokemon-claude-red",
+  "stars": 80,
+  "language": "JavaScript",
+  "pushed_at": "2026-09-30",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

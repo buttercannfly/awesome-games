@@ -1,0 +1,20 @@
+{
+  "name": "vlackjack",
+  "url": "https://github.com/kevinleedrum/vlackjack",
+  "description": "Blackjack built with Vue 3",
+  "category": "browser-web-games",
+  "tags": [
+    "blackjack",
+    "css3",
+    "html5",
+    "html5-game"
+  ],
+  "github": "https://github.com/kevinleedrum/vlackjack",
+  "stars": 184,
+  "language": "Vue",
+  "pushed_at": "2025-11-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

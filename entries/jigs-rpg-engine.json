@@ -1,0 +1,21 @@
+{
+  "name": "JiGS RPG Engine",
+  "url": "https://github.com/Techbot/JiGS-RPG-engine",
+  "description": "Open Source Php/NodeJs Online RPG and Trading Game Engine",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "drupal-module",
+    "game",
+    "game2d"
+  ],
+  "github": "https://github.com/Techbot/JiGS-RPG-engine",
+  "license": "GPL-3.0",
+  "stars": 88,
+  "language": "TypeScript",
+  "pushed_at": "2026-05-24",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

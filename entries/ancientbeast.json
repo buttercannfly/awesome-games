@@ -1,0 +1,21 @@
+{
+  "name": "AncientBeast",
+  "url": "https://github.com/FreezingMoon/AncientBeast",
+  "description": "The Turn Based Strategy Game/eSport. Master your beasts!",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "2d-game",
+    "chess",
+    "esport",
+    "game"
+  ],
+  "github": "https://github.com/FreezingMoon/AncientBeast",
+  "license": "AGPL-3.0",
+  "stars": 1897,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-04",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

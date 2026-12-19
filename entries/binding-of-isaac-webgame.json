@@ -1,0 +1,21 @@
+{
+  "name": "Binding Of Isaac Webgame",
+  "url": "https://github.com/liyupi/binding-of-isaac-webgame",
+  "description": "《以撒的结合》风格的俯视角肉鸽地牢网页游戏：12 层地牢 / 13 个 Boss / 55 件道具，零依赖零构建，全部美术由 Canvas 2D 代码绘制",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "canvas",
+    "game",
+    "html5-game",
+    "javascript"
+  ],
+  "github": "https://github.com/liyupi/binding-of-isaac-webgame",
+  "license": "MIT",
+  "stars": 77,
+  "language": "JavaScript",
+  "pushed_at": "2026-07-30",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

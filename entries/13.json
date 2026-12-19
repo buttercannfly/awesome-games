@@ -1,0 +1,20 @@
+{
+  "name": "13",
+  "url": "https://github.com/eliasku/13",
+  "description": "Fast-action P2P multiplayer game 13 (js13k-2022)",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "browser-game",
+    "game",
+    "javascript",
+    "js13k"
+  ],
+  "github": "https://github.com/eliasku/13",
+  "stars": 100,
+  "language": "TypeScript",
+  "pushed_at": "2023-07-24",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "ion.sound",
+  "url": "https://github.com/IonDen/ion.sound",
+  "description": "JavaScript plugin for playing sounds and music in browsers",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "aac",
+    "browser-game",
+    "html5-audio",
+    "ion-sound"
+  ],
+  "github": "https://github.com/IonDen/ion.sound",
+  "license": "MIT",
+  "stars": 710,
+  "language": "JavaScript",
+  "pushed_at": "2020-03-06",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "HTML5 Asteroids",
+  "url": "https://github.com/dmcinnes/HTML5-Asteroids",
+  "description": "Pure Javascript Asteroids",
+  "category": "terminal-cli-games",
+  "tags": [
+    "asteroids",
+    "asteroids-game",
+    "html5",
+    "html5-asteroids"
+  ],
+  "github": "https://github.com/dmcinnes/HTML5-Asteroids",
+  "license": "MIT",
+  "stars": 355,
+  "language": "JavaScript",
+  "pushed_at": "2024-04-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

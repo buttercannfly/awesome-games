@@ -1,0 +1,20 @@
+{
+  "name": "One Html Page Challenge",
+  "url": "https://github.com/Metroxe/one-html-page-challenge",
+  "description": "Can you create something cool without modern tools?",
+  "category": "terminal-cli-games",
+  "tags": [
+    "canvas",
+    "challenge",
+    "chrome",
+    "coding-challenge"
+  ],
+  "github": "https://github.com/Metroxe/one-html-page-challenge",
+  "stars": 1422,
+  "language": "HTML",
+  "pushed_at": "2026-09-21",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

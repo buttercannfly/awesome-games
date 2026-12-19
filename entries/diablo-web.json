@@ -1,0 +1,20 @@
+{
+  "name": "Diablo Web",
+  "url": "https://github.com/JohnImril/diablo_web",
+  "description": "Play the original Diablo in your browser. Powered by React, TypeScript, Vite, and WebAssembly, with local saves, a free shareware demo, and support for your own MPQ files.",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "canvas",
+    "game",
+    "react"
+  ],
+  "github": "https://github.com/JohnImril/diablo_web",
+  "stars": 79,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

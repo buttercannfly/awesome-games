@@ -1,0 +1,21 @@
+{
+  "name": "Kaetram Open",
+  "url": "https://github.com/Kaetram/Kaetram-Open",
+  "description": "Kaetram is an open-source 2D HTML5 MMORPG. It is an extended version of BrowserQuest (BQ).",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "2d",
+    "2d-game",
+    "browserquest",
+    "demo"
+  ],
+  "github": "https://github.com/Kaetram/Kaetram-Open",
+  "license": "MPL-2.0",
+  "stars": 763,
+  "language": "TypeScript",
+  "pushed_at": "2026-10-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

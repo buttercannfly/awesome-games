@@ -1,0 +1,21 @@
+{
+  "name": "p1",
+  "url": "https://github.com/twem007/p1",
+  "description": "一个基于EgretEngine的开发框架",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "egret",
+    "framework",
+    "gameframework",
+    "h5"
+  ],
+  "github": "https://github.com/twem007/p1",
+  "license": "MIT",
+  "stars": 157,
+  "language": "JavaScript",
+  "pushed_at": "2023-02-02",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

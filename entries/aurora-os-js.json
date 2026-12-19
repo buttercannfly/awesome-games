@@ -1,0 +1,21 @@
+{
+  "name": "Aurora OS.Js",
+  "url": "https://github.com/mental-os/Aurora-OS.js",
+  "description": "Aurora OS.js — extensible web OS game and hacking simulator framework for developers and gamers. Virtual OS experience with scripting, apps, terminals & sandboxed gameplay, set in the mental.os() universe.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "contributions-welcome",
+    "electron",
+    "hacking-game"
+  ],
+  "github": "https://github.com/mental-os/Aurora-OS.js",
+  "license": "AGPL-3.0",
+  "stars": 759,
+  "language": "TypeScript",
+  "pushed_at": "2026-03-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

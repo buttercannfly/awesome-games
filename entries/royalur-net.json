@@ -1,0 +1,21 @@
+{
+  "name": "RoyalUr.net",
+  "url": "https://github.com/RoyalUr/RoyalUr.net",
+  "description": "Play The Royal Game of Ur online! https://royalur.net",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "board-game",
+    "html5-game",
+    "royal-game-of-ur",
+    "royal-ur"
+  ],
+  "github": "https://github.com/RoyalUr/RoyalUr.net",
+  "license": "MIT",
+  "stars": 174,
+  "language": "JavaScript",
+  "pushed_at": "2024-01-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

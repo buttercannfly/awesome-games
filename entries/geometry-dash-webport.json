@@ -1,0 +1,20 @@
+{
+  "name": "Geometry Dash Webport",
+  "url": "https://github.com/Ale7208/Geometry-Dash-Webport",
+  "description": "Geometry Dash Webport. Play directly in your browser without installing the original game. Offline play is supported with a downloaded copy. Bug reports and feedback are welcome! Read README.md for more information.",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "geometry-dash",
+    "html",
+    "html5"
+  ],
+  "github": "https://github.com/Ale7208/Geometry-Dash-Webport",
+  "stars": 57,
+  "language": "HTML",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

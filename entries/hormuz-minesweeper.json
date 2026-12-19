@@ -1,0 +1,20 @@
+{
+  "name": "Hormuz Minesweeper",
+  "url": "https://github.com/PythonicNinja/hormuz-minesweeper",
+  "description": "Hormuz Minesweeper is a classic Minesweeper clone played on a nautical chart of the Strait of Hormuz. Clear safe shipping lanes, flag naval mines hidden in the water, and use advanced \"chording\" moves to survive one...",
+  "category": "terminal-cli-games",
+  "tags": [
+    "browser-game",
+    "geopolitics",
+    "javascript-game",
+    "minesweeper"
+  ],
+  "github": "https://github.com/PythonicNinja/hormuz-minesweeper",
+  "stars": 89,
+  "language": "JavaScript",
+  "pushed_at": "2026-03-22",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

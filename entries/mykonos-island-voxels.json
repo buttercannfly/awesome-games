@@ -1,0 +1,21 @@
+{
+  "name": "Mykonos Island Voxels",
+  "url": "https://github.com/boona13/mykonos-island-voxels",
+  "description": "A browser-based isometric island builder with the soft, sun-bleached look of Mykonos. Vanilla ES modules, no bundler, mobile-friendly.",
+  "category": "browser-web-games",
+  "tags": [
+    "canvas2d",
+    "city-builder",
+    "html5-game",
+    "isometric-game"
+  ],
+  "github": "https://github.com/boona13/mykonos-island-voxels",
+  "license": "MIT",
+  "stars": 1077,
+  "language": "JavaScript",
+  "pushed_at": "2026-05-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

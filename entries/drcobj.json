@@ -1,0 +1,20 @@
+{
+  "name": "drcobj",
+  "url": "https://github.com/ouyangzhaoxing/drcobj",
+  "description": "使用draco压缩和解压three.js模型文件。(Use draco to compress and decompress the three.js model file.)",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "3d",
+    "draco",
+    "draco-threejs",
+    "draco3d"
+  ],
+  "github": "https://github.com/ouyangzhaoxing/drcobj",
+  "stars": 105,
+  "language": "JavaScript",
+  "pushed_at": "2021-12-29",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

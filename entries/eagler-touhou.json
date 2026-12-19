@@ -1,0 +1,20 @@
+{
+  "name": "Eagler Touhou",
+  "url": "https://github.com/Ritosa2333/eagler-touhou",
+  "description": "Reconstruct and port touhou games, enhance them and make some multiplayer mods on these ports.",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "browser-game",
+    "danmaku",
+    "game-launcher",
+    "multiplayer"
+  ],
+  "github": "https://github.com/Ritosa2333/eagler-touhou",
+  "stars": 309,
+  "language": "C++",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "thehumanbox",
+  "url": "https://github.com/1homsi/thehumanbox",
+  "description": "Civilization sandbox. Tribes invent their own languages, cultures and wars, from the stone age to computers. Built in Rust and WebAssembly, runs entirely on your device.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "agent-based-simulation",
+    "alife",
+    "artificial-life",
+    "browser-game"
+  ],
+  "github": "https://github.com/1homsi/thehumanbox",
+  "license": "MIT",
+  "stars": 204,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Operation Ironhold",
+  "url": "https://github.com/StarKnightt/operation-ironhold",
+  "description": "A complete first-person shooter in a single 290 KB HTML file. No build step, no assets, no dependencies beyond three.js from a CDN.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "browser-game",
+    "fps",
+    "game",
+    "javascript"
+  ],
+  "github": "https://github.com/StarKnightt/operation-ironhold",
+  "license": "MIT",
+  "stars": 133,
+  "language": "HTML",
+  "pushed_at": "2026-11-03",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

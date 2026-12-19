@@ -1,0 +1,21 @@
+{
+  "name": "seriesoftubes",
+  "url": "https://github.com/fjaeckel/seriesoftubes",
+  "description": "A free cartoon browser game about how the internet really works: lay fiber and subsea cables, peer at IXPs, bill on the 95th percentile and survive backhoes, sharks and route leaks on your way to Tier 1.",
+  "category": "browser-web-games",
+  "tags": [
+    "bgp",
+    "browser-game",
+    "educational",
+    "game"
+  ],
+  "github": "https://github.com/fjaeckel/seriesoftubes",
+  "license": "MIT",
+  "stars": 285,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "librehold",
+  "url": "https://github.com/librehold-game/librehold",
+  "description": "A free, open-source browser strategy game: grow a settlement from a hut to a castle, raise an army, raid and conquer.",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "browser-game",
+    "contributions-welcome",
+    "golang",
+    "good-first-issue"
+  ],
+  "github": "https://github.com/librehold-game/librehold",
+  "license": "AGPL-3.0",
+  "stars": 70,
+  "language": "Go",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

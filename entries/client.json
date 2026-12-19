@@ -1,0 +1,21 @@
+{
+  "name": "client",
+  "url": "https://github.com/corosolto/client",
+  "description": "FPS satírico de navegador: 5 facções brasileiras caricatas, 44 personagens, 5 mapas e 26 armas — rounds e Capture the Flag contra bots, direto na aba, sem instalar nada. Three.js + vanilla JS, zero build. Gerado em...",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "ai-generated",
+    "brasil",
+    "browser-game",
+    "fps"
+  ],
+  "github": "https://github.com/corosolto/client",
+  "license": "AGPL-3.0",
+  "stars": 265,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

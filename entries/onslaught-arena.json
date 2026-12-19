@@ -1,0 +1,17 @@
+{
+  "name": "Onslaught Arena",
+  "url": "https://github.com/lostdecade/onslaught_arena",
+  "description": "Fight off hordes of classic medieval monsters in this fast paced arcade shooter!",
+  "category": "browser-web-games",
+  "tags": [
+    "html5-game"
+  ],
+  "github": "https://github.com/lostdecade/onslaught_arena",
+  "stars": 204,
+  "language": "JavaScript",
+  "pushed_at": "2017-04-04",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

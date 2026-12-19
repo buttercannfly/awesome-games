@@ -1,0 +1,21 @@
+{
+  "name": "Termino.js",
+  "url": "https://github.com/MarketingPipeline/Termino.js",
+  "description": "Create a web based terminal on any website - great for games, animations and real world apps!",
+  "category": "terminal-cli-games",
+  "tags": [
+    "browser",
+    "browser-game",
+    "chatbot",
+    "cli"
+  ],
+  "github": "https://github.com/MarketingPipeline/Termino.js",
+  "license": "MIT",
+  "stars": 645,
+  "language": "JavaScript",
+  "pushed_at": "2024-07-09",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

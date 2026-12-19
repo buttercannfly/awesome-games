@@ -1,0 +1,21 @@
+{
+  "name": "Volt 4wd",
+  "url": "https://github.com/Xzhisan/volt-4wd",
+  "description": "电光四驱 · VOLT 4WD ｜ 主打一个爽。40 辆赛车，9 条双向赛道，32 条捷径。连漂抵时，完美氮气。Free WebGL 2 arcade racing game for mobile and desktop. One offline HTML file.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "arcade-racing",
+    "browser-game",
+    "chinese",
+    "drifting"
+  ],
+  "github": "https://github.com/Xzhisan/volt-4wd",
+  "license": "MIT",
+  "stars": 50,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

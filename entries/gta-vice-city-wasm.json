@@ -1,0 +1,20 @@
+{
+  "name": "Gta Vice City Wasm",
+  "url": "https://github.com/joncodeofficial/gta-vice-city-wasm",
+  "description": "GTA: Vice City in your browser — WebAssembly ️ , OPFS , Service Worker , fully offline. No CDN, no server.",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "browser-game",
+    "game",
+    "wasm",
+    "webassembly"
+  ],
+  "github": "https://github.com/joncodeofficial/gta-vice-city-wasm",
+  "stars": 170,
+  "language": "JavaScript",
+  "pushed_at": "2026-11-12",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Parachuting Robots",
+  "url": "https://github.com/sharkdp/parachuting-robots",
+  "description": "An interactive version of a classic puzzle",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "programming-challenge",
+    "puzzle",
+    "website"
+  ],
+  "github": "https://github.com/sharkdp/parachuting-robots",
+  "stars": 85,
+  "language": "PureScript",
+  "pushed_at": "2026-10-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

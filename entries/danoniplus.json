@@ -1,0 +1,21 @@
+{
+  "name": "danoniplus",
+  "url": "https://github.com/cwtickle/danoniplus",
+  "description": "Dancing☆Onigiri (CW Edition) - Web-based Rhythm Game",
+  "category": "browser-web-games",
+  "tags": [
+    "css3",
+    "cw-edition",
+    "dancing-onigiri",
+    "game"
+  ],
+  "github": "https://github.com/cwtickle/danoniplus",
+  "license": "MIT",
+  "stars": 45,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

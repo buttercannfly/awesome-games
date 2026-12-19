@@ -1,0 +1,20 @@
+{
+  "name": "serpbyte",
+  "url": "https://github.com/muhammadhammadtech/serpbyte",
+  "description": "A modern, open-source Snake game built with vanilla JavaScript, Dockerized and deployed on Vercel.",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "css",
+    "docker",
+    "frontend"
+  ],
+  "github": "https://github.com/muhammadhammadtech/serpbyte",
+  "stars": 66,
+  "language": "JavaScript",
+  "pushed_at": "2026-02-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "chess",
+  "url": "https://github.com/kbjorklu/chess",
+  "description": "JavaScript Chess",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "chess",
+    "game",
+    "html5-game",
+    "javascript"
+  ],
+  "github": "https://github.com/kbjorklu/chess",
+  "license": "MIT",
+  "stars": 101,
+  "language": "JavaScript",
+  "pushed_at": "2019-10-03",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

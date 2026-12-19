@@ -1,0 +1,21 @@
+{
+  "name": "Game Off 2017",
+  "url": "https://github.com/kenamick/game-off-2017",
+  "description": "8-bit Retro Beat 'em up with Game Boy graphics",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "action-game",
+    "beat-em-up",
+    "fighter",
+    "gameoff2017"
+  ],
+  "github": "https://github.com/kenamick/game-off-2017",
+  "license": "MIT",
+  "stars": 118,
+  "language": "JavaScript",
+  "pushed_at": "2023-11-10",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

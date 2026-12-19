@@ -1,0 +1,21 @@
+{
+  "name": "Phaser Project Template",
+  "url": "https://github.com/yandeu/phaser-project-template",
+  "description": "️ Phaser 3 - Starter Template with TypeScript and webpack.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "html5-game",
+    "phaser",
+    "project-template",
+    "pwa"
+  ],
+  "github": "https://github.com/yandeu/phaser-project-template",
+  "license": "MIT",
+  "stars": 423,
+  "language": "TypeScript",
+  "pushed_at": "2023-01-24",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

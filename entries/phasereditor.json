@@ -1,0 +1,21 @@
+{
+  "name": "PhaserEditor",
+  "url": "https://github.com/PhaserEditor2D/PhaserEditor",
+  "description": "A friendly IDE to develop HTML5 games based on the Phaser framework.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "editor-plugin",
+    "html5-game",
+    "ide",
+    "phaser-editor"
+  ],
+  "github": "https://github.com/PhaserEditor2D/PhaserEditor",
+  "license": "EPL-1.0",
+  "stars": 334,
+  "language": "JavaScript",
+  "pushed_at": "2020-05-12",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

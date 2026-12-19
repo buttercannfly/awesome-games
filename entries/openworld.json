@@ -1,0 +1,20 @@
+{
+  "name": "openworld",
+  "url": "https://github.com/SihanXU/openworld",
+  "description": "OpenWorld RPG: a pixel-art open-world RPG in the browser, with the engine and editor it is built on. The world's rules are data; a language model can add new ones at runtime.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "game-engine",
+    "open-world",
+    "pixel-art"
+  ],
+  "github": "https://github.com/SihanXU/openworld",
+  "stars": 142,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

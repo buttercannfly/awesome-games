@@ -1,0 +1,21 @@
+{
+  "name": "100bcards",
+  "url": "https://github.com/eric-thy/100bcards",
+  "description": "1 in 100 Billion · 1000亿分之一 — 从地球历史上的所有人类中抽一张卡 · Release v1.0.0: https://github.com/eric-thy/100bcards/releases/tag/v1.0.0",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "card-game",
+    "gacha",
+    "github-pages"
+  ],
+  "github": "https://github.com/eric-thy/100bcards",
+  "license": "MIT",
+  "stars": 109,
+  "language": "HTML",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

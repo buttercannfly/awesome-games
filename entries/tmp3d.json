@@ -1,0 +1,21 @@
+{
+  "name": "tmp3d",
+  "url": "https://github.com/emre-aki/tmp3d",
+  "description": "A 3-D software renderer written from scratch running in an HTML5",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "3d",
+    "3d-engine",
+    "3d-engines",
+    "3d-game"
+  ],
+  "github": "https://github.com/emre-aki/tmp3d",
+  "license": "GPL-3.0",
+  "stars": 72,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

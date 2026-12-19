@@ -1,0 +1,21 @@
+{
+  "name": "Example .Io Game",
+  "url": "https://github.com/vzhou842/example-.io-game",
+  "description": "An example multiplayer (.io) web game.",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "example-project",
+    "game",
+    "html5-game",
+    "io-game"
+  ],
+  "github": "https://github.com/vzhou842/example-.io-game",
+  "license": "MIT",
+  "stars": 455,
+  "language": "JavaScript",
+  "pushed_at": "2023-11-01",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

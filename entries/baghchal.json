@@ -1,0 +1,21 @@
+{
+  "name": "baghchal",
+  "url": "https://github.com/sumn2u/baghchal",
+  "description": "Bagchal is a strategic board game featuring AI, where tigers aim to 'hunt' goats while the goats strategically block the tiger's movements.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "ai",
+    "bagchal",
+    "board-game",
+    "classic-game"
+  ],
+  "github": "https://github.com/sumn2u/baghchal",
+  "license": "BSD-3-Clause",
+  "stars": 96,
+  "language": "JavaScript",
+  "pushed_at": "2025-12-30",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

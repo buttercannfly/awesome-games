@@ -1,0 +1,21 @@
+{
+  "name": "Voxel Musou",
+  "url": "https://github.com/mike007jd/voxel-musou",
+  "description": "Dynasty Warriors-style voxel action game in the browser: Zhao Yun vs 300 soldiers. Three.js, no build step.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "action-game",
+    "browser-game",
+    "dynasty-warriors",
+    "javascript"
+  ],
+  "github": "https://github.com/mike007jd/voxel-musou",
+  "license": "MIT",
+  "stars": 186,
+  "language": "JavaScript",
+  "pushed_at": "2026-10-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

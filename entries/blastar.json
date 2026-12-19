@@ -1,0 +1,21 @@
+{
+  "name": "Blastar",
+  "url": "https://github.com/Ojaswy/Blastar",
+  "description": "Blastar is the game created by Elon Musk.",
+  "category": "browser-web-games",
+  "tags": [
+    "blastar",
+    "css",
+    "elonmusk",
+    "game"
+  ],
+  "github": "https://github.com/Ojaswy/Blastar",
+  "license": "GPL-3.0",
+  "stars": 79,
+  "language": "HTML",
+  "pushed_at": "2024-04-20",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

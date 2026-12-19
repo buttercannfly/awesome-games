@@ -1,0 +1,21 @@
+{
+  "name": "wordled",
+  "url": "https://github.com/milsaware/wordled",
+  "description": "A Wordle based game made in Javascript",
+  "category": "browser-web-games",
+  "tags": [
+    "css",
+    "dev",
+    "developer",
+    "game"
+  ],
+  "github": "https://github.com/milsaware/wordled",
+  "license": "GPL-3.0",
+  "stars": 69,
+  "language": "JavaScript",
+  "pushed_at": "2022-07-04",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

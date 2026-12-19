@@ -1,0 +1,21 @@
+{
+  "name": "Game Dna",
+  "url": "https://github.com/lucemia/game-dna",
+  "description": "100+ browser-game elements you hand to your coding agent: a small JS module, a prompt, and a playable demo — each cold-tested on games the agent never saw.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "browser-games",
+    "canvas"
+  ],
+  "github": "https://github.com/lucemia/game-dna",
+  "license": "MIT",
+  "stars": 61,
+  "language": "HTML",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Guitar Bro",
+  "url": "https://github.com/makaroni4/guitar_bro",
+  "description": "Guitar Bro – browser game that helps you learn notes on guitar",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "fft",
+    "guitar"
+  ],
+  "github": "https://github.com/makaroni4/guitar_bro",
+  "license": "MIT",
+  "stars": 159,
+  "language": "JavaScript",
+  "pushed_at": "2018-03-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

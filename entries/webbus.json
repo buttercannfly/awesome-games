@@ -1,0 +1,21 @@
+{
+  "name": "WebBus",
+  "url": "https://github.com/talkafk/WebBus",
+  "description": "It's a plugin for Godot engine. Use one plugin for several web platform SDK.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "game-development",
+    "godot",
+    "godot-engine",
+    "godot-plugin"
+  ],
+  "github": "https://github.com/talkafk/WebBus",
+  "license": "MIT",
+  "stars": 45,
+  "language": "GDScript",
+  "pushed_at": "2025-10-28",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "taipo",
+  "url": "https://github.com/rparrett/taipo",
+  "description": "A Typing Tower Defense Game for learning Japanese",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "bevy",
+    "browser-game",
+    "game",
+    "rust"
+  ],
+  "github": "https://github.com/rparrett/taipo",
+  "stars": 91,
+  "language": "Rust",
+  "pushed_at": "2025-05-30",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

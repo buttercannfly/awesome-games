@@ -1,0 +1,20 @@
+{
+  "name": "Pac Fpom",
+  "url": "https://github.com/massivedev0/pac-fpom",
+  "description": "FPOM Meme Hunt: a lightweight Pac-Man-style promo game for Fake Pepe On Massa.",
+  "category": "browser-web-games",
+  "tags": [
+    "canvas-game",
+    "deweb",
+    "fake-pepe-on-massa",
+    "fpom"
+  ],
+  "github": "https://github.com/massivedev0/pac-fpom",
+  "stars": 100,
+  "language": "TypeScript",
+  "pushed_at": "2026-03-10",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

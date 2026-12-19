@@ -1,0 +1,21 @@
+{
+  "name": "Empire At War Browser Edition",
+  "url": "https://github.com/Glenn332/Empire-At-War-Browser-Edition",
+  "description": "Star Wars: Empire at War and Forces of Corruption in your browser, on a new engine built for huge battles. Bring your own copy of the game.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "empire-at-war",
+    "fan-project",
+    "game-engine"
+  ],
+  "github": "https://github.com/Glenn332/Empire-At-War-Browser-Edition",
+  "license": "GPL-3.0",
+  "stars": 168,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

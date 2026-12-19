@@ -1,0 +1,20 @@
+{
+  "name": "Frostfire Forge",
+  "url": "https://github.com/Frostfire-Interactive/Frostfire-Forge",
+  "description": "2D MMO engine that runs in the browser. Build maps, quests, items and spells in editors inside the game. Built on Bun and WebTransport.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "2d",
+    "browser-game",
+    "bun",
+    "game-engine"
+  ],
+  "github": "https://github.com/Frostfire-Interactive/Frostfire-Forge",
+  "stars": 103,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

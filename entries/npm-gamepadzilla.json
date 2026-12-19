@@ -1,0 +1,21 @@
+{
+  "name": "Npm Gamepadzilla",
+  "url": "https://github.com/RodrigoDornelles/npm-gamepadzilla",
+  "description": "A plug-and-play gamepad frontend framework for HTML5 mobile games, supporting both virtual and physical joysticks. No scripting required.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "gamepad",
+    "gamepad-library",
+    "gamepad-viewer",
+    "gamepadlistener"
+  ],
+  "github": "https://github.com/RodrigoDornelles/npm-gamepadzilla",
+  "license": "AGPL-3.0",
+  "stars": 56,
+  "language": "TypeScript",
+  "pushed_at": "2026-03-01",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

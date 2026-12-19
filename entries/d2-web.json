@@ -1,0 +1,21 @@
+{
+  "name": "D2 Web",
+  "url": "https://github.com/Virtastic/d2-web",
+  "description": "Play Diablo II: Lord of Destruction in your browser — the 1.13c engine reimplemented in C++ and compiled to WebAssembly. Bring your own game files.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "cpp",
+    "diablo-ii",
+    "diablo2"
+  ],
+  "github": "https://github.com/Virtastic/d2-web",
+  "license": "AGPL-3.0",
+  "stars": 101,
+  "language": "C++",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

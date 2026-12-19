@@ -1,0 +1,20 @@
+{
+  "name": "My Virtual World",
+  "url": "https://github.com/eliautobot/my-virtual-world",
+  "description": "A living 3D city for your AI agents, self-hosted. Bring OpenClaw and Hermes agents, connect a Grok Bot, or build agents on any AI model: they get homes, jobs, a PC and phones in a world you share with them.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "3d",
+    "agent-harness",
+    "agent-orchestration",
+    "ai-agent-city"
+  ],
+  "github": "https://github.com/eliautobot/my-virtual-world",
+  "stars": 138,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

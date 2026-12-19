@@ -1,0 +1,20 @@
+{
+  "name": "Phaser Examples",
+  "url": "https://github.com/noowxela/phaser-examples",
+  "description": "A gallery of browser games and experiments built with Phaser.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "example",
+    "html5-game",
+    "phase1"
+  ],
+  "github": "https://github.com/noowxela/phaser-examples",
+  "stars": 46,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

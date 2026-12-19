@@ -1,0 +1,21 @@
+{
+  "name": "Snake Game",
+  "url": "https://github.com/ramazancetinkaya/snake-game",
+  "description": "A sleek, masterfully crafted revival of the legendary arcade experience, engineered for pure nostalgia and modern web performance.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "css",
+    "fully-responsive",
+    "html"
+  ],
+  "github": "https://github.com/ramazancetinkaya/snake-game",
+  "license": "MIT",
+  "stars": 131,
+  "language": "JavaScript",
+  "pushed_at": "2026-09-27",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

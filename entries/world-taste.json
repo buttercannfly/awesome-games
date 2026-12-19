@@ -1,0 +1,21 @@
+{
+  "name": "World Taste",
+  "url": "https://github.com/StarKnightt/world-taste",
+  "description": "Gives your coding agent taste for 3D worlds. Art direction, real references and a browser check for Three.js builds.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "3d",
+    "3d-game",
+    "agent-skill",
+    "agent-skills"
+  ],
+  "github": "https://github.com/StarKnightt/world-taste",
+  "license": "MIT",
+  "stars": 425,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

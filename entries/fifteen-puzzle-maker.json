@@ -1,0 +1,21 @@
+{
+  "name": "Fifteen Puzzle Maker",
+  "url": "https://github.com/Kirilllive/Fifteen_puzzle_maker",
+  "description": "This is a classic mini-game Fifteen Sliding Puzzle. This option works in the browser, in it you need to specify a regular picture, the program itself will cut the picture into squares and mix them.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "15-puzzle",
+    "15puzzle",
+    "15puzzlegame",
+    "browser-game"
+  ],
+  "github": "https://github.com/Kirilllive/Fifteen_puzzle_maker",
+  "license": "MIT",
+  "stars": 80,
+  "language": "HTML",
+  "pushed_at": "2026-08-29",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

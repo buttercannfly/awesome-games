@@ -1,0 +1,21 @@
+{
+  "name": "The Tale",
+  "url": "https://github.com/the-tale/the-tale",
+  "description": "Text-based Zero Player MMORPG [Russian language]",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "browser-game",
+    "game",
+    "game-server",
+    "python"
+  ],
+  "github": "https://github.com/the-tale/the-tale",
+  "license": "BSD-3-Clause",
+  "stars": 298,
+  "language": "Python",
+  "pushed_at": "2025-01-07",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

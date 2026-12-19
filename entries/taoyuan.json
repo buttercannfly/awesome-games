@@ -1,0 +1,20 @@
+{
+  "name": "taoyuan",
+  "url": "https://github.com/setube/taoyuan",
+  "description": "桃源乡: 一款文字版田园模拟经营游戏，灵感来自星露谷物语，采用像素 + 中国风视觉设计。",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "chinese-style",
+    "farming-simulation",
+    "indie-game"
+  ],
+  "github": "https://github.com/setube/taoyuan",
+  "stars": 631,
+  "language": "TypeScript",
+  "pushed_at": "2026-10-29",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

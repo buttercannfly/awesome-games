@@ -1,0 +1,21 @@
+{
+  "name": "Mixel Desktop",
+  "url": "https://github.com/mixel-games/mixel-desktop",
+  "description": "Open-Source AI Game Studio & 3D Toy Engine (<120MB) — build 2D/3D & multiplayer web games with Claude Code, Codex, Cursor, OpenCode & DeepSeek at 0 credits. 87 craft skills, 3D Designer-Toy Avatars, 3s AI-filled...",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "3d-avatar",
+    "agent-skills",
+    "ai-agents",
+    "ai-game-engine"
+  ],
+  "github": "https://github.com/mixel-games/mixel-desktop",
+  "license": "MIT",
+  "stars": 110,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-06",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

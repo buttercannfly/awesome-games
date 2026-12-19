@@ -1,0 +1,21 @@
+{
+  "name": "opensro",
+  "url": "https://github.com/opensro-dev/opensro",
+  "description": "Silkroad Online v1.150 rebuilt end to end: a WebGPU browser client , a Go game server ️ and the asset pipeline that ties them together. Play in your browser.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "browser-game",
+    "game-server",
+    "golang",
+    "mmorpg"
+  ],
+  "github": "https://github.com/opensro-dev/opensro",
+  "license": "AGPL-3.0",
+  "stars": 138,
+  "language": "Go",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}
