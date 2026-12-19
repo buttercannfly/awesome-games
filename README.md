@@ -2,7 +2,7 @@
 
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-145-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-146-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -10,7 +10,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/games/](https://buttercannfly.github.io/awesome/games/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **145** live-verified entries · **144** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **146** live-verified entries · **144** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -76,7 +76,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 | --- | --- | ---: |
 | `browser-web-games` | Browser &amp; HTML5 Web Games | 44 |
 | `ai-vibe-coded-games` | AI-Built &amp; Vibe-Coded Games | 21 |
-| `indie-puzzle-daily` | Indie, Puzzle &amp; Daily Games | 1 |
+| `indie-puzzle-daily` | Indie, Puzzle &amp; Daily Games | 2 |
 | `open-source-games` | Open-Source Native &amp; PC Games | 1 |
 | `multiplayer-io-games` | Multiplayer &amp; .io Web Games | 16 |
 | `terminal-cli-games` | Terminal, CLI &amp; Retro Games | 5 |
@@ -89,7 +89,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 
 - [Browser & HTML5 Web Games](#browser-html5-web-games) (44)
 - [AI-Built & Vibe-Coded Games](#ai-built-vibe-coded-games) (21)
-- [Indie, Puzzle & Daily Games](#indie-puzzle-daily-games) (1)
+- [Indie, Puzzle & Daily Games](#indie-puzzle-daily-games) (2)
 - [Open-Source Native & PC Games](#open-source-native-pc-games) (1)
 - [Multiplayer & .io Web Games](#multiplayer-io-web-games) (16)
 - [Terminal, CLI & Retro Games](#terminal-cli-retro-games) (5)
@@ -176,6 +176,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 ### Indie, Puzzle & Daily Games
 
 - [2048](https://github.com/gabrielecirulli/2048) — Classic open-source sliding tile puzzle browser game built with lightweight HTML, CSS, and JavaScript. — `★13.5k` · `JavaScript` · `MIT` · `#puzzle` `#html5` `#open-source`
+- [Daily Caffeine Higher or Lower](https://www.prefecturestea.com/daily-caffeine-quiz) — Free daily 5-round browser trivia game comparing caffeine in matcha, gyokuro, hojicha, Japanese bottled teas, and coffee using MAFF and USDA data. — `#daily-game` `#trivia` `#higher-or-lower`
 
 ### Open-Source Native & PC Games
 
@@ -298,4 +299,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **145** · Updated: 2026-12-19_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **146** · Updated: 2026-12-19_
