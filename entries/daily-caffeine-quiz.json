@@ -1,0 +1,16 @@
+{
+  "name": "Daily Caffeine Higher or Lower",
+  "url": "https://www.prefecturestea.com/daily-caffeine-quiz",
+  "description": "Free daily 5-round browser trivia game comparing caffeine in matcha, gyokuro, hojicha, Japanese bottled teas, and coffee using MAFF and USDA data.",
+  "category": "indie-puzzle-daily",
+  "tags": [
+    "daily-game",
+    "trivia",
+    "higher-or-lower",
+    "browser-game",
+    "food"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
