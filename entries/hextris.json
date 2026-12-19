@@ -1,0 +1,16 @@
+{
+  "name": "Hextris",
+  "url": "https://github.com/Hextris/hextris",
+  "description": "Fast-paced open-source HTML5 puzzle game inspired by Tetris where players rotate a hexagon to match falling blocks.",
+  "category": "browser-web-games",
+  "tags": [
+    "html5",
+    "puzzle",
+    "arcade"
+  ],
+  "github": "https://github.com/Hextris/hextris",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

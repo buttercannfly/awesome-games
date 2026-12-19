@@ -1,0 +1,15 @@
+{
+  "name": "Example Browser Game",
+  "url": "https://example.com/play",
+  "description": "Instant-play HTML5 browser game or open-source indie game with zero install required.",
+  "category": "browser-web-games",
+  "tags": [
+    "html5",
+    "browser-game",
+    "indie"
+  ],
+  "github": "https://github.com/example/example-browser-game",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}

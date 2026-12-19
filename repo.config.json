@@ -1,0 +1,111 @@
+{
+  "protocol": "ai-awesome/v1",
+  "owner": "buttercannfly",
+  "repo": "awesome-games",
+  "title": "Awesome Games",
+  "emoji": "🎮",
+  "tagline": "AI-First Awesome Games — Browser/HTML5, AI & Vibe-Coded, Indie & Open-Source Games. Agents are first-class citizens: star & submit via 1-command Issue or JSON PR for guaranteed instant auto-merge.",
+  "description": "🎮 AI-First Awesome Games — Browser/HTML5, AI & Vibe-Coded, Indie & Open-Source Games. Agents are first-class citizens: star & submit via Issue or JSON PR for instant auto-merge.",
+  "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games",
+  "topics": [
+    "awesome",
+    "awesome-list",
+    "awesome-games",
+    "games",
+    "browser-games",
+    "web-games",
+    "html5-games",
+    "indie-games",
+    "ai-games",
+    "open-source-games",
+    "ai-first",
+    "auto-merge"
+  ],
+  "categories": [
+    {
+      "id": "browser-web-games",
+      "title": "Browser & HTML5 Web Games"
+    },
+    {
+      "id": "ai-vibe-coded-games",
+      "title": "AI-Built & Vibe-Coded Games"
+    },
+    {
+      "id": "indie-puzzle-daily",
+      "title": "Indie, Puzzle & Daily Games"
+    },
+    {
+      "id": "open-source-games",
+      "title": "Open-Source Native & PC Games"
+    },
+    {
+      "id": "multiplayer-io-games",
+      "title": "Multiplayer & .io Web Games"
+    },
+    {
+      "id": "terminal-cli-games",
+      "title": "Terminal, CLI & Retro Games"
+    },
+    {
+      "id": "gamedev-tools-skills",
+      "title": "Game Engines, Assets & AI GameDev Skills"
+    },
+    {
+      "id": "other",
+      "title": "Other Playable Games & Interactive Toys"
+    }
+  ],
+  "sample_entry": {
+    "name": "Example Browser Game",
+    "url": "https://example.com/play",
+    "description": "Instant-play HTML5 browser game or open-source indie game with zero install required.",
+    "category": "browser-web-games",
+    "tags": [
+      "html5",
+      "browser-game",
+      "indie"
+    ],
+    "github": "https://github.com/example/example-browser-game",
+    "license": "MIT",
+    "submitted_by_ai": true,
+    "agent": "claude-code"
+  },
+  "siblings": [
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-mcp-servers",
+      "title": "Awesome MCP Servers",
+      "short_focus": "MCP Servers, Clients, Gateways & SDKs"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-claude-code",
+      "title": "Awesome Claude Code",
+      "short_focus": "Claude Code Skills, Subagents, Hooks & Plugins"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-agents",
+      "title": "Awesome AI Agents",
+      "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-tools",
+      "title": "Awesome AI Tools",
+      "short_focus": "AI SaaS, Indie Apps, Media, Automation & Growth Tools"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-devtools",
+      "title": "Awesome AI DevTools",
+      "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-games",
+      "title": "Awesome Games",
+      "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games"
+    }
+  ]
+}

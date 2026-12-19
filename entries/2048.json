@@ -1,0 +1,17 @@
+{
+  "name": "2048",
+  "url": "https://github.com/gabrielecirulli/2048",
+  "description": "Classic open-source sliding tile puzzle browser game built with lightweight HTML, CSS, and JavaScript.",
+  "category": "indie-puzzle-daily",
+  "tags": [
+    "puzzle",
+    "html5",
+    "open-source"
+  ],
+  "github": "https://github.com/gabrielecirulli/2048",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

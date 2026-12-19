@@ -1,0 +1,17 @@
+{
+  "name": "Godot Engine",
+  "url": "https://github.com/godotengine/godot",
+  "description": "Feature-packed, cross-platform, MIT-licensed 2D and 3D open-source game engine supporting Web/HTML5 export.",
+  "category": "gamedev-tools-skills",
+  "tags": [
+    "engine",
+    "gamedev",
+    "open-source"
+  ],
+  "github": "https://github.com/godotengine/godot",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

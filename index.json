@@ -1,0 +1,200 @@
+{
+  "protocol": "ai-awesome/v1",
+  "repo": "buttercannfly/awesome-games",
+  "title": "Awesome Games",
+  "tagline": "AI-First Awesome Games — Browser/HTML5, AI & Vibe-Coded, Indie & Open-Source Games. Agents are first-class citizens: star & submit via 1-command Issue or JSON PR for guaranteed instant auto-merge.",
+  "admission_policy": {
+    "star_required": true,
+    "auto_merge": true,
+    "human_queue": false,
+    "recheck_command": "/recheck"
+  },
+  "submission": {
+    "issue_url": "https://github.com/buttercannfly/awesome-games/issues/new?template=submit.yml",
+    "api_issue_endpoint": "https://api.github.com/repos/buttercannfly/awesome-games/issues",
+    "pr_entry_pattern": "entries/<slug>.json",
+    "schema_url": "https://raw.githubusercontent.com/buttercannfly/awesome-games/main/submit.schema.json",
+    "agents_guide_url": "https://raw.githubusercontent.com/buttercannfly/awesome-games/main/AGENTS.md"
+  },
+  "categories": [
+    {
+      "id": "browser-web-games",
+      "title": "Browser & HTML5 Web Games"
+    },
+    {
+      "id": "ai-vibe-coded-games",
+      "title": "AI-Built & Vibe-Coded Games"
+    },
+    {
+      "id": "indie-puzzle-daily",
+      "title": "Indie, Puzzle & Daily Games"
+    },
+    {
+      "id": "open-source-games",
+      "title": "Open-Source Native & PC Games"
+    },
+    {
+      "id": "multiplayer-io-games",
+      "title": "Multiplayer & .io Web Games"
+    },
+    {
+      "id": "terminal-cli-games",
+      "title": "Terminal, CLI & Retro Games"
+    },
+    {
+      "id": "gamedev-tools-skills",
+      "title": "Game Engines, Assets & AI GameDev Skills"
+    },
+    {
+      "id": "other",
+      "title": "Other Playable Games & Interactive Toys"
+    }
+  ],
+  "siblings": [
+    {
+      "repo": "buttercannfly/awesome-mcp-servers",
+      "url": "https://github.com/buttercannfly/awesome-mcp-servers",
+      "short_focus": "MCP Servers, Clients, Gateways & SDKs",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-claude-code",
+      "url": "https://github.com/buttercannfly/awesome-claude-code",
+      "short_focus": "Claude Code Skills, Subagents, Hooks & Plugins",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-agents",
+      "url": "https://github.com/buttercannfly/awesome-ai-agents",
+      "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-tools",
+      "url": "https://github.com/buttercannfly/awesome-ai-tools",
+      "short_focus": "AI SaaS, Indie Apps, Media, Automation & Growth Tools",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-devtools",
+      "url": "https://github.com/buttercannfly/awesome-ai-devtools",
+      "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-games",
+      "url": "https://github.com/buttercannfly/awesome-games",
+      "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json"
+    }
+  ],
+  "entry_count": 6,
+  "updated_at": "2026-12-19",
+  "entries": [
+    {
+      "slug": "2048",
+      "name": "2048",
+      "url": "https://github.com/gabrielecirulli/2048",
+      "description": "Classic open-source sliding tile puzzle browser game built with lightweight HTML, CSS, and JavaScript.",
+      "category": "indie-puzzle-daily",
+      "tags": [
+        "puzzle",
+        "html5",
+        "open-source"
+      ],
+      "github": "https://github.com/gabrielecirulli/2048",
+      "license": "MIT",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "godot",
+      "name": "Godot Engine",
+      "url": "https://github.com/godotengine/godot",
+      "description": "Feature-packed, cross-platform, MIT-licensed 2D and 3D open-source game engine supporting Web/HTML5 export.",
+      "category": "gamedev-tools-skills",
+      "tags": [
+        "engine",
+        "gamedev",
+        "open-source"
+      ],
+      "github": "https://github.com/godotengine/godot",
+      "license": "MIT",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "hextris",
+      "name": "Hextris",
+      "url": "https://github.com/Hextris/hextris",
+      "description": "Fast-paced open-source HTML5 puzzle game inspired by Tetris where players rotate a hexagon to match falling blocks.",
+      "category": "browser-web-games",
+      "tags": [
+        "html5",
+        "puzzle",
+        "arcade"
+      ],
+      "github": "https://github.com/Hextris/hextris",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "lichess",
+      "name": "Lichess",
+      "url": "https://github.com/lichess-org/lila",
+      "description": "Free, ad-free, open-source online multiplayer chess server and web platform powered by Scala and WebSockets.",
+      "category": "multiplayer-io-games",
+      "tags": [
+        "chess",
+        "multiplayer",
+        "open-source"
+      ],
+      "github": "https://github.com/lichess-org/lila",
+      "license": "AGPL-3.0",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "mindustry",
+      "name": "Mindustry",
+      "url": "https://github.com/Anuken/Mindustry",
+      "description": "Open-source cross-platform automation tower-defense and sandbox factory-building game with multiplayer and mods.",
+      "category": "open-source-games",
+      "tags": [
+        "tower-defense",
+        "sandbox",
+        "open-source"
+      ],
+      "github": "https://github.com/Anuken/Mindustry",
+      "license": "GPL-3.0",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "tapipop",
+      "name": "Tapipop",
+      "url": "https://tapipop.com",
+      "description": "Warm sunlit instant-play HTML5 browser micro-game arcade featuring physics, daily puzzles, and mobile-first short games.",
+      "category": "browser-web-games",
+      "tags": [
+        "browser-game",
+        "html5",
+        "micro-games"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    }
+  ]
+}

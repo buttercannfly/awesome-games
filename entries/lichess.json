@@ -1,0 +1,17 @@
+{
+  "name": "Lichess",
+  "url": "https://github.com/lichess-org/lila",
+  "description": "Free, ad-free, open-source online multiplayer chess server and web platform powered by Scala and WebSockets.",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "chess",
+    "multiplayer",
+    "open-source"
+  ],
+  "github": "https://github.com/lichess-org/lila",
+  "license": "AGPL-3.0",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}
