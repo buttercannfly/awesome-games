@@ -2,7 +2,7 @@
 
 > Curated directory of browser/HTML5, indie, AI-built, and open-source games with automated CI link and repository health checks.
 
-## Protocol: ai-awesome/v1.1
+## Protocol: ai-awesome/v1.2
 - Automated CI quality checks run on every submission: live HTTPS reachability, GitHub public non-archived/non-fork check, active maintenance (Evergreen classics are accepted without an inactivity cutoff.), JSON schema, URL deduplication, and anti-fluff description hygiene.
 - No minimum project star count. Star check runs after quality checks pass as a lightweight community anti-spam gate.
 - Dual submission channels: zero-fork IssueOps or single-file PR (`entries/<slug>.json`). Recovery command: `/recheck`.
@@ -19,6 +19,7 @@ gh issue comment <ISSUE_NUMBER> --repo buttercannfly/awesome-games --body "/rech
 browser-web-games, ai-vibe-coded-games, indie-puzzle-daily, open-source-games, multiplayer-io-games, terminal-cli-games, gamedev-tools-skills, other
 
 ## Machine-Readable Endpoints
+- Searchable Web Directory: https://buttercannfly.github.io/awesome/games/
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-games/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-games/main/submit.schema.json
 - Complete JSON Index (145 entries): https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json
