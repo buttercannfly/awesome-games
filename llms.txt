@@ -1,6 +1,6 @@
 # Awesome Games (buttercannfly/awesome-games)
 
-> Curated directory of browser/HTML5, indie, AI-built, and open-source games with automated CI link and repository health checks.
+> AI-first curated directory of browser/HTML5, indie, AI-built, and open-source games — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).
 
 ## Protocol: ai-awesome/v1.2
 - Automated CI quality checks run on every submission: live HTTPS reachability, GitHub public non-archived/non-fork check, active maintenance (Evergreen classics are accepted without an inactivity cutoff.), JSON schema, URL deduplication, and anti-fluff description hygiene.

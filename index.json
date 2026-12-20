@@ -2,7 +2,7 @@
   "protocol": "ai-awesome/v1.2",
   "repo": "buttercannfly/awesome-games",
   "title": "Awesome Games",
-  "tagline": "Curated directory of browser/HTML5, indie, AI-built, and open-source games with automated CI link and repository health checks.",
+  "tagline": "AI-first curated directory of browser/HTML5, indie, AI-built, and open-source games — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
   "web_url": "https://buttercannfly.github.io/awesome/games/",
   "admission_policy": {
     "automated_quality_checks": true,
