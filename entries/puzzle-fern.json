@@ -1,0 +1,18 @@
+{
+  "name": "Puzzle Fern",
+  "url": "https://puzzlefern.com",
+  "description": "24 free deterministic browser logic, number, and word puzzles including Nonogram, Hashi, Suguru, Nurikabe, and Slitherlink, plus a line-logic solver.",
+  "category": "indie-puzzle-daily",
+  "tags": [
+    "puzzle",
+    "logic-games",
+    "nonogram",
+    "browser-game",
+    "free"
+  ],
+  "affiliation": true,
+  "submitted_by": "soler-yang",
+  "submitted_by_ai": true,
+  "agent": "antigravity",
+  "added_at": "2026-12-21"
+}
