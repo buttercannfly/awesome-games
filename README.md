@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-148-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-149-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/games/](https://buttercannfly.github.io/awesome/games/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **148** live-verified entries · **144** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **149** live-verified entries · **144** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -75,6 +75,7 @@ gh issue create --repo buttercannfly/awesome-games \
 ## 🆕 Recently Added
 
 - [Puzzle Fern](https://puzzlefern.com/) — 24 free deterministic browser logic, number, and word puzzles including Nonogram, Hashi, Suguru, Nurikabe, and Slitherlink, plus a line-logic solver. — `#puzzle` `#logic-games` `#nonogram` · `2026-12-21`
+- [Wonderlings](https://i18n.koudaiclick.com/) — An idle RPG for desktop and mobile browsers. Aim a ball to catch creatures, then put a creature and its evolution on the same team. Play as a guest for free. Beta progress resets at launch. — `#idle` `#creature-collector` `#rpg` · `2026-12-21`
 - [World Mog Battle](https://worldmogbattle.pages.dev/) — Browser game where every country competes with its players' selfies, rated on-device. Every 12 hours the weakest country falls and is annexed by a neighbour. — `#browser-game` `#multiplayer` `#mog` · `2026-12-21`
 - [Daily Caffeine Higher or Lower](https://www.prefecturestea.com/daily-caffeine-quiz) — Free daily 5-round browser trivia game comparing caffeine in matcha, gyokuro, hojicha, Japanese bottled teas, and coffee using MAFF and USDA data. — `#daily-game` `#trivia` `#higher-or-lower` · `2026-12-19`
 
@@ -84,7 +85,7 @@ gh issue create --repo buttercannfly/awesome-games \
 
 | Category ID | Title | Entries |
 | --- | --- | ---: |
-| `browser-web-games` | Browser &amp; HTML5 Web Games | 44 |
+| `browser-web-games` | Browser &amp; HTML5 Web Games | 45 |
 | `ai-vibe-coded-games` | AI-Built &amp; Vibe-Coded Games | 21 |
 | `indie-puzzle-daily` | Indie, Puzzle &amp; Daily Games | 3 |
 | `open-source-games` | Open-Source Native &amp; PC Games | 1 |
@@ -97,7 +98,7 @@ gh issue create --repo buttercannfly/awesome-games \
 
 ## 📑 Contents
 
-- [Browser & HTML5 Web Games](#browser-html5-web-games) (44)
+- [Browser & HTML5 Web Games](#browser-html5-web-games) (45)
 - [AI-Built & Vibe-Coded Games](#ai-built-vibe-coded-games) (21)
 - [Indie, Puzzle & Daily Games](#indie-puzzle-daily-games) (3)
 - [Open-Source Native & PC Games](#open-source-native-pc-games) (1)
@@ -158,6 +159,7 @@ gh issue create --repo buttercannfly/awesome-games \
 - [Guess Game](https://github.com/prateekkalra/guess-game) — The classic guess the number game with some extra features.Try it — `★45` · `JavaScript` · `#guess-the-number` `#guessing-game` `#guessing-number-game`
 - [Dsh Game Tidemark](https://github.com/CocoSgt/dsh-game-tidemark) — 《潮汐战线》Tidemark：《高级战争》式的回合制战棋，海陆空 33 个兵种、29 位指挥官，开源，网页和 DSH 里都能玩 · Turn-based strategy in the spirit of Advance Wars — `★41` · `HTML` · `#dsh` `#html5-game` `#pixel-art`
 - [Tapipop](https://tapipop.com/) — Warm sunlit instant-play HTML5 browser micro-game arcade featuring physics, daily puzzles, and mobile-first short games. — `#browser-game` `#html5` `#micro-games`
+- [Wonderlings](https://i18n.koudaiclick.com/) — An idle RPG for desktop and mobile browsers. Aim a ball to catch creatures, then put a creature and its evolution on the same team. Play as a guest for free. Beta progress resets at launch. — `#idle` `#creature-collector` `#rpg`
 
 ### AI-Built & Vibe-Coded Games
 
@@ -311,4 +313,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **148** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **149** · Updated: 2026-12-21_
