@@ -1,0 +1,16 @@
+{
+  "name": "World Mog Battle",
+  "url": "https://worldmogbattle.pages.dev/",
+  "description": "Browser game where every country competes with its players' selfies, rated on-device. Every 12 hours the weakest country falls and is annexed by a neighbour.",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "browser-game",
+    "multiplayer",
+    "mog",
+    "looksmax",
+    "face-rating"
+  ],
+  "submitted_by": "asierruizsolinis-eng",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-21"
+}

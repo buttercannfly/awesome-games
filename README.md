@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-147-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-148-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -14,7 +14,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/games/](https://buttercannfly.github.io/awesome/games/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **147** live-verified entries · **144** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **148** live-verified entries · **144** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -78,7 +78,7 @@ gh issue create --repo buttercannfly/awesome-games \
 | `ai-vibe-coded-games` | AI-Built &amp; Vibe-Coded Games | 21 |
 | `indie-puzzle-daily` | Indie, Puzzle &amp; Daily Games | 3 |
 | `open-source-games` | Open-Source Native &amp; PC Games | 1 |
-| `multiplayer-io-games` | Multiplayer &amp; .io Web Games | 16 |
+| `multiplayer-io-games` | Multiplayer &amp; .io Web Games | 17 |
 | `terminal-cli-games` | Terminal, CLI &amp; Retro Games | 5 |
 | `gamedev-tools-skills` | Game Engines, Assets &amp; AI GameDev Skills | 57 |
 | `other` | Other Playable Games &amp; Interactive Toys | 0 |
@@ -91,7 +91,7 @@ gh issue create --repo buttercannfly/awesome-games \
 - [AI-Built & Vibe-Coded Games](#ai-built-vibe-coded-games) (21)
 - [Indie, Puzzle & Daily Games](#indie-puzzle-daily-games) (3)
 - [Open-Source Native & PC Games](#open-source-native-pc-games) (1)
-- [Multiplayer & .io Web Games](#multiplayer-io-web-games) (16)
+- [Multiplayer & .io Web Games](#multiplayer-io-web-games) (17)
 - [Terminal, CLI & Retro Games](#terminal-cli-retro-games) (5)
 - [Game Engines, Assets & AI GameDev Skills](#game-engines-assets-ai-gamedev-skills) (57)
 - [Other Playable Games & Interactive Toys](#other-playable-games-interactive-toys) (0)
@@ -201,6 +201,7 @@ gh issue create --repo buttercannfly/awesome-games \
 - [13](https://github.com/eliasku/13) — Fast-action P2P multiplayer game 13 (js13k-2022) — `★100` · `TypeScript` · `#browser-game` `#game` `#javascript`
 - [tessel](https://github.com/gvtulder/tessel) — A colorful open source tile game. Place tiles with matching colors to make shapes and fill the board. Play online or install the app! — `★87` · `TypeScript` · `GPL-3.0` · `#game` `#html5-game` `#puzzle-game`
 - [librehold](https://github.com/librehold-game/librehold) — A free, open-source browser strategy game: grow a settlement from a hut to a castle, raise an army, raid and conquer. — `★70` · `Go` · `AGPL-3.0` · `#browser-game` `#contributions-welcome` `#golang`
+- [World Mog Battle](https://worldmogbattle.pages.dev/) — Browser game where every country competes with its players' selfies, rated on-device. Every 12 hours the weakest country falls and is annexed by a neighbour. — `#browser-game` `#multiplayer` `#mog`
 
 ### Terminal, CLI & Retro Games
 
@@ -300,4 +301,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **147** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **148** · Updated: 2026-12-21_
