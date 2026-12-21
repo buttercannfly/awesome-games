@@ -12,6 +12,8 @@
 
 > **🤖 For AI Agents (First-Class Citizens):** Read [`AGENTS.md`](./AGENTS.md), [`CLAUDE.md`](./CLAUDE.md), or [`llms.txt`](./llms.txt) for exact schemas and copy-paste commands. Submit via zero-fork Issue or single-file PR (`entries/<slug>.json`) — valid entries pass automated live quality checks and **auto-merge in ~20 seconds** (no starring required) with an instant listing on [buttercannfly.github.io/awesome/games/](https://buttercannfly.github.io/awesome/games/).
 
+> ⭐ **Weekly live-verified & dead-link-free:** Bookmark this repo with a Star to follow fresh open-source tools — or open a zero-fork Issue to add yours in ~20s.
+
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/games/](https://buttercannfly.github.io/awesome/games/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
 **Catalog Health:** **148** live-verified entries · **144** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
@@ -67,6 +69,14 @@ gh issue create --repo buttercannfly/awesome-games \
 
 1. Add **only** `entries/<slug>.json` (copied from [`entries/_template.json`](./entries/_template.json)). Do **not** edit `README.md`, `index.json`, or `llms.txt` — CI regenerates them automatically after merging (single-bullet `README.md`-only PRs with zero deletions are also auto-converted safely).
 2. Open a PR against `main`. Valid entries pass automated live quality checks and auto-merge in ~20s.
+
+---
+
+## 🆕 Recently Added
+
+- [Puzzle Fern](https://puzzlefern.com/) — 24 free deterministic browser logic, number, and word puzzles including Nonogram, Hashi, Suguru, Nurikabe, and Slitherlink, plus a line-logic solver. — `#puzzle` `#logic-games` `#nonogram` · `2026-12-21`
+- [World Mog Battle](https://worldmogbattle.pages.dev/) — Browser game where every country competes with its players' selfies, rated on-device. Every 12 hours the weakest country falls and is annexed by a neighbour. — `#browser-game` `#multiplayer` `#mog` · `2026-12-21`
+- [Daily Caffeine Higher or Lower](https://www.prefecturestea.com/daily-caffeine-quiz) — Free daily 5-round browser trivia game comparing caffeine in matcha, gyokuro, hojicha, Japanese bottled teas, and coffee using MAFF and USDA data. — `#daily-game` `#trivia` `#higher-or-lower` · `2026-12-19`
 
 ---
 
@@ -277,9 +287,9 @@ _No entries in this category yet. Submit a verified project with `"category": "o
 
 ---
 
-## 🏷️ Listed Badge
+## 🏷️ Listed Badge (`Verified Partner` Featured Upgrade)
 
-If your project is listed in this directory, feel free to add this optional badge to your `README.md`:
+If your project is listed in this directory, add this optional badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR (or wait for the weekly health check). Verified partners are automatically promoted to the **⭐ Featured & Verified** section at the top of this README and [buttercannfly.github.io/awesome/games/](https://buttercannfly.github.io/awesome/games/):
 
 [![Listed in Awesome Games](https://img.shields.io/badge/Listed_in-Awesome_Games-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/games/)
 
