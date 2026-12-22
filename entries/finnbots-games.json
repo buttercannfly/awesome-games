@@ -1,0 +1,16 @@
+{
+  "name": "FinnBots Games",
+  "url": "https://finnstergram.com/games/?from=site-bcanfly",
+  "description": "Original robot-themed browser games and daily puzzles: words, numbers, maps, logic and arcade. Free to play with no sign-up or adverts; some games have an optional paid ranked mode for adults.",
+  "category": "browser-web-games",
+  "tags": [
+    "html5",
+    "browser-game",
+    "daily",
+    "arcade"
+  ],
+  "submitted_by": "FinnBots",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-22"
+}
