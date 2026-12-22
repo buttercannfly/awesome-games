@@ -79,7 +79,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 149,
+  "entry_count": 150,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -3180,6 +3180,23 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "bopbop",
+      "name": "Bopbop",
+      "url": "https://www.bopbop.toys/",
+      "description": "A collection of browser toys where players pop bubbles, scrub rugs and hatch chicks using taps or drags, with sound effects for each action.",
+      "category": "browser-web-games",
+      "tags": [
+        "browser-game",
+        "casual",
+        "sound"
+      ],
+      "affiliation": true,
+      "submitted_by": "zhangdashan",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-22"
     },
     {
       "slug": "daily-caffeine-quiz",

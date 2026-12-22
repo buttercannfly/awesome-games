@@ -1,0 +1,16 @@
+{
+  "name": "Bopbop",
+  "url": "https://www.bopbop.toys/",
+  "description": "A collection of browser toys where players pop bubbles, scrub rugs and hatch chicks using taps or drags, with sound effects for each action.",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "casual",
+    "sound"
+  ],
+  "affiliation": true,
+  "submitted_by": "zhangdashan",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-22"
+}

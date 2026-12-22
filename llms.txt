@@ -19,7 +19,7 @@ browser-web-games, ai-vibe-coded-games, indie-puzzle-daily, open-source-games, m
 - Searchable Web Directory: https://buttercannfly.github.io/awesome/games/
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-games/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-games/main/submit.schema.json
-- Complete JSON Index (149 entries): https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json
+- Complete JSON Index (150 entries): https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-games/main/entries/_template.json
 
 ## Related Directories
@@ -27,7 +27,7 @@ browser-web-games, ai-vibe-coded-games, indie-puzzle-daily, open-source-games, m
 - https://github.com/buttercannfly/awesome-ai-tools — AI SaaS, Indie Apps, Media, Automation & Growth Tools
 - https://github.com/buttercannfly/awesome-ai-skills — Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity
 
-## Top Entries (60 / 149)
+## Top Entries (60 / 150)
 - [Godot Engine](https://github.com/godotengine/godot) [★122k] (gamedev-tools-skills): Feature-packed, cross-platform, MIT-licensed 2D and 3D open-source game engine supporting Web/HTML5 export.
 - [Mindustry](https://github.com/Anuken/Mindustry) [★30.2k] (open-source-games): Open-source cross-platform automation tower-defense and sandbox factory-building game with multiplayer and mods.
 - [Lichess](https://github.com/lichess-org/lila) [★19.2k] (multiplayer-io-games): Free, ad-free, open-source online multiplayer chess server and web platform powered by Scala and WebSockets.
@@ -89,4 +89,4 @@ browser-web-games, ai-vibe-coded-games, indie-puzzle-daily, open-source-games, m
 - [openpanzer](https://github.com/nicupavel/openpanzer) [★196] (browser-web-games): Javascript/HTML5 rewrite of Panzer General 2 game
 - [webgamedev](https://github.com/verekia/webgamedev) [★193] (gamedev-tools-skills): ‍ Web Game Dev – Learn how to make games with web technologies
 
-_(Showing top 60 of 149 entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json for the complete catalog.)_
+_(Showing top 60 of 150 entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json for the complete catalog.)_
