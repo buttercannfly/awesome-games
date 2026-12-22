@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-153-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-154-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`153` active · `144` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`154` active · `144` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -33,17 +33,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/games/feed.xml))
 
 - [Bopbop](https://www.bopbop.toys/) — A collection of browser toys where players pop bubbles, scrub rugs and hatch chicks using taps or drags, with sound effects for each action. — `2026-12-22` · `#browser-game` `#casual` `#sound`
+- [DleCentral Original Daily Games](https://dlecentral.com/play) — Collection of 14 original zero-login daily browser games including Telemoji Daily, Gumivoo, Numble, and ClueGrid Spies with UTC resets and local streak tracking. — `2026-12-22` · `#original-games` `#daily-puzzles` `#telemoji`
 - [Play Dle Games](https://playdlegames.com/krillion-unlimited) — Free no-login browser puzzle hub featuring Krillion Unlimited, Spotle Movie, Dcdle, and instant-play daily games with spoiler-free friend challenge links. — `2026-12-22` · `#daily-games` `#krillion-unlimited` `#browser-puzzles`
 - [SameRound](https://sameroundgames.com/) — Curated directory of 30 instant-play browser games to play with friends across shared daily challenges, shareable score grids, and live rooms. — `2026-12-22` · `#browser-game` `#daily-games` `#multiplayer`
 - [SpinWheelSocial](https://spinwheelsocial.com/) — Interactive 3D brass random picker wheel using Web Crypto rejection sampling, procedural Web Audio ratchets, classroom projector mode, and OBS transparency. — `2026-12-22` · `#random-wheel` `#party-games` `#web-audio`
 - [Puzzle Fern](https://puzzlefern.com/) — 24 free deterministic browser logic, number, and word puzzles including Nonogram, Hashi, Suguru, Nurikabe, and Slitherlink, plus a line-logic solver. — `2026-12-21` · `#puzzle` `#logic-games` `#nonogram`
-- [Wonderlings](https://i18n.koudaiclick.com/) — An idle RPG for desktop and mobile browsers. Aim a ball to catch creatures, then put a creature and its evolution on the same team. Play as a guest for free. Beta progress resets at launch. — `2026-12-21` · `#idle` `#creature-collector` `#rpg`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (47)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (21)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (4)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (17)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (1)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (47)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (21)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (5)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (17)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (1)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -129,6 +129,7 @@
 
 - [2048](https://github.com/gabrielecirulli/2048) — Classic open-source sliding tile puzzle browser game built with lightweight HTML, CSS, and JavaScript. — `★13.5k` · `JavaScript` · `MIT` · `#puzzle` `#html5` `#open-source`
 - [Daily Caffeine Higher or Lower](https://www.prefecturestea.com/daily-caffeine-quiz) — Free daily 5-round browser trivia game comparing caffeine in matcha, gyokuro, hojicha, Japanese bottled teas, and coffee using MAFF and USDA data. — `#daily-game` `#trivia` `#higher-or-lower`
+- [DleCentral Original Daily Games](https://dlecentral.com/play) — Collection of 14 original zero-login daily browser games including Telemoji Daily, Gumivoo, Numble, and ClueGrid Spies with UTC resets and local streak tracking. — `#original-games` `#daily-puzzles` `#telemoji`
 - [Play Dle Games](https://playdlegames.com/krillion-unlimited) — Free no-login browser puzzle hub featuring Krillion Unlimited, Spotle Movie, Dcdle, and instant-play daily games with spoiler-free friend challenge links. — `#daily-games` `#krillion-unlimited` `#browser-puzzles`
 - [Puzzle Fern](https://puzzlefern.com/) — 24 free deterministic browser logic, number, and word puzzles including Nonogram, Hashi, Suguru, Nurikabe, and Slitherlink, plus a line-logic solver. — `#puzzle` `#logic-games` `#nonogram`
 
@@ -297,4 +298,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **153** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **154** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
