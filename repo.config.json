@@ -9,6 +9,8 @@
   "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games",
   "max_inactive_days": null,
   "require_mcp_signal": false,
+  "max_entries_per_domain": 2,
+  "max_entries_per_author": 3,
   "topics": [
     "awesome",
     "awesome-list",
