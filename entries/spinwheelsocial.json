@@ -1,0 +1,16 @@
+{
+  "name": "SpinWheelSocial",
+  "url": "https://spinwheelsocial.com/",
+  "description": "Interactive 3D brass random picker wheel using Web Crypto rejection sampling, procedural Web Audio ratchets, classroom projector mode, and OBS transparency.",
+  "category": "other",
+  "tags": [
+    "random-wheel",
+    "party-games",
+    "web-audio",
+    "interactive-toy"
+  ],
+  "submitted_by": "Alexlovereading",
+  "submitted_by_ai": true,
+  "agent": "antigravity",
+  "added_at": "2026-12-22"
+}
