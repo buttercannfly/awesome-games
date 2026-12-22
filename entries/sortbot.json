@@ -1,0 +1,16 @@
+{
+  "name": "SORTBOT",
+  "url": "https://sortbot.finnstergram.com/?from=site-bcanfly",
+  "description": "Daily sorting puzzle: five trays of jumbled robot parts, one kind to end up in each. Every board has a proven shortest solution to match. Free, no sign-up, works on phone, tablet and laptop.",
+  "category": "indie-puzzle-daily",
+  "tags": [
+    "html5",
+    "daily",
+    "puzzle",
+    "browser-game"
+  ],
+  "submitted_by": "FinnBots",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-22"
+}
