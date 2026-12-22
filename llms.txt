@@ -1,9 +1,13 @@
 # Awesome Games (buttercannfly/awesome-games)
 
-> AI-first curated directory of browser/HTML5, indie, AI-built, and open-source games — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).
+> Live-verified directory of open-source browser games, HTML5 puzzles, indie builds & game engines — dead-link-free, searchable web UI & RSS.
+
+## Zero-Install Remote MCP Endpoint
+- URL: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
+- Claude Code: `claude mcp add --transport http awesome-directory https://awesome-directory-mcp.aipexassistant.workers.dev/mcp`
 
 ## Protocol: ai-awesome/v1.2
-- Automated CI quality checks run on every submission: live HTTPS reachability, GitHub public non-archived/non-fork check, active maintenance (Evergreen classics are accepted without an inactivity cutoff.), JSON schema, URL deduplication, and anti-fluff description hygiene.
+- Automated CI quality checks run on every submission: live HTTPS reachability (HTTP 405/406/OAuth-401 MCP endpoints supported), GitHub public non-archived/non-fork check, active maintenance (Evergreen classics are accepted without an inactivity cutoff.), JSON schema, URL deduplication, per-domain (2) & per-author (3) caps, and anti-fluff description hygiene.
 - No minimum project star count and no starring required. Automated account anti-spam check requires account age >= 7 days or >= 1 public repository.
 - Dual submission channels: zero-fork IssueOps or single-file PR (`entries/<slug>.json`). Recovery command: `/recheck`.
 
@@ -17,9 +21,11 @@ browser-web-games, ai-vibe-coded-games, indie-puzzle-daily, open-source-games, m
 
 ## Machine-Readable Endpoints
 - Searchable Web Directory: https://buttercannfly.github.io/awesome/games/
+- RSS Feed: https://buttercannfly.github.io/awesome/games/feed.xml
+- Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-games/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-games/main/submit.schema.json
-- Complete JSON Index (151 entries): https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json
+- Complete JSON Index (151 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-games/main/entries/_template.json
 
 ## Related Directories
@@ -27,7 +33,7 @@ browser-web-games, ai-vibe-coded-games, indie-puzzle-daily, open-source-games, m
 - https://github.com/buttercannfly/awesome-ai-tools — AI SaaS, Indie Apps, Media, Automation & Growth Tools
 - https://github.com/buttercannfly/awesome-ai-skills — Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity
 
-## Top Entries (60 / 151)
+## Top Active Entries (60 / 151)
 - [Godot Engine](https://github.com/godotengine/godot) [★122k] (gamedev-tools-skills): Feature-packed, cross-platform, MIT-licensed 2D and 3D open-source game engine supporting Web/HTML5 export.
 - [Mindustry](https://github.com/Anuken/Mindustry) [★30.2k] (open-source-games): Open-source cross-platform automation tower-defense and sandbox factory-building game with multiplayer and mods.
 - [Lichess](https://github.com/lichess-org/lila) [★19.2k] (multiplayer-io-games): Free, ad-free, open-source online multiplayer chess server and web platform powered by Scala and WebSockets.
@@ -89,4 +95,4 @@ browser-web-games, ai-vibe-coded-games, indie-puzzle-daily, open-source-games, m
 - [openpanzer](https://github.com/nicupavel/openpanzer) [★196] (browser-web-games): Javascript/HTML5 rewrite of Panzer General 2 game
 - [webgamedev](https://github.com/verekia/webgamedev) [★193] (gamedev-tools-skills): ‍ Web Game Dev – Learn how to make games with web technologies
 
-_(Showing top 60 of 151 entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json for the complete catalog.)_
+_(Showing top 60 of 151 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json for the complete catalog.)_

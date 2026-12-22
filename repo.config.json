@@ -5,6 +5,35 @@
   "title": "Awesome Games",
   "emoji": "🎮",
   "tagline": "AI-first curated directory of browser/HTML5, indie, AI-built, and open-source games — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
+  "consumer_tagline": "Live-verified directory of open-source browser games, HTML5 puzzles, indie builds & game engines — dead-link-free, searchable web UI & RSS.",
+  "flagship": false,
+  "starter_picks": [
+    {
+      "slug": "godot",
+      "why": "MIT-licensed 2D & 3D cross-platform game engine for indie devs"
+    },
+    {
+      "slug": "mindustry",
+      "why": "Addictive open-source tower-defense & factory automation sandbox"
+    },
+    {
+      "slug": "lichess",
+      "why": "Free, ad-free open-source multiplayer chess server & web app"
+    },
+    {
+      "slug": "2048",
+      "why": "Classic ultra-lightweight HTML5 sliding-tile puzzle game"
+    },
+    {
+      "slug": "hextris",
+      "why": "Fast-paced open-source rotating hexagon puzzle game"
+    },
+    {
+      "slug": "openfrontio",
+      "why": "Real-time strategy multiplayer game running directly in the browser"
+    }
+  ],
+  "remote_mcp_url": "https://awesome-directory-mcp.aipexassistant.workers.dev/mcp",
   "description": "AI-first curated directory of browser/HTML5, indie, AI-built, and open-source games — AI agents are first-class citizens with automated CI quality checks & ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
   "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games",
   "max_inactive_days": null,

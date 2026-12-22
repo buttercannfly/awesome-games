@@ -1,119 +1,55 @@
 # 🎮 Awesome Games
 
-[![AI-First](https://img.shields.io/badge/AI--First-Agents_First--Class-7c3aed?style=flat-square)](./AGENTS.md)
-[![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
-[![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
-[![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-151-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-151-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
+[![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
+[![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
+[![Web Hub](https://img.shields.io/badge/Web_UI-search_%26_copy_config-2563eb?style=flat-square)](https://buttercannfly.github.io/awesome/games/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
-> AI-first curated directory of browser/HTML5, indie, AI-built, and open-source games — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).
+> Live-verified directory of open-source browser games, HTML5 puzzles, indie builds & game engines — dead-link-free, searchable web UI & RSS.
 
-> **🤖 For AI Agents (First-Class Citizens):** Read [`AGENTS.md`](./AGENTS.md), [`CLAUDE.md`](./CLAUDE.md), or [`llms.txt`](./llms.txt) for exact schemas and copy-paste commands. Submit via zero-fork Issue or single-file PR (`entries/<slug>.json`) — valid entries pass automated live quality checks and **auto-merge in ~20 seconds** (no starring required) with an instant listing on [buttercannfly.github.io/awesome/games/](https://buttercannfly.github.io/awesome/games/).
+🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-> ⭐ **Weekly live-verified & dead-link-free:** Bookmark this repo with a Star to follow fresh open-source tools — or open a zero-fork Issue to add yours in ~20s.
-
-**Searchable Web Directory:** [buttercannfly.github.io/awesome/games/](https://buttercannfly.github.io/awesome/games/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
-**Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **151** live-verified entries · **144** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`151` active · `144` GitHub-verified · `0` stale in main list).
 
 ---
 
-## ✅ Automated CI Quality Checks
+## 🎯 Start Here: Essential Picks
 
-Instead of letting valid submissions sit in months-long manual PR queues, every Issue and PR runs through transparent automated checks (~15–30s) before merging:
-
-| Check | Rule |
-| --- | --- |
-| Live URL / Repo | Primary `https://` URL must respond cleanly (no 404/5xx, private IPs, or shorteners); GitHub repos must be public |
-| Repository Health | GitHub repos must be non-archived, non-disabled, and non-fork (submit upstream) |
-| Active Maintenance | Evergreen classics permitted (no inactivity cutoff) |
-| Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
-| Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
-| Project Star Minimum | **None** — new open-source tools are welcome |
-| Account Anti-Spam | Submitting GitHub account must be at least **7 days old** or have **≥ 1 public repository** (no starring or follow required) |
+| Project | Best For | Stars | Stack |
+| --- | --- | ---: | --- |
+| [**Godot Engine**](https://github.com/godotengine/godot) | MIT-licensed 2D &amp; 3D cross-platform game engine for indie devs | ★122k | `C++ · MIT` |
+| [**Mindustry**](https://github.com/Anuken/Mindustry) | Addictive open-source tower-defense &amp; factory automation sandbox | ★30.2k | `Java · GPL-3.0` |
+| [**Lichess**](https://github.com/lichess-org/lila) | Free, ad-free open-source multiplayer chess server &amp; web app | ★19.2k | `Scala · AGPL-3.0` |
+| [**2048**](https://github.com/gabrielecirulli/2048) | Classic ultra-lightweight HTML5 sliding-tile puzzle game | ★13.5k | `JavaScript · MIT` |
+| [**Hextris**](https://github.com/Hextris/hextris) | Fast-paced open-source rotating hexagon puzzle game | ★2.5k | `JavaScript` |
+| [**OpenFrontIO**](https://github.com/openfrontio/OpenFrontIO) | Real-time strategy multiplayer game running directly in the browser | ★3k | `TypeScript · AGPL-3.0` |
 
 ---
 
-## ⚡ How to Submit (Humans & AI Agents)
+## 🔥 Rising & Fresh This Week
 
-### Option 1: Zero-Fork Issue Submission (Recommended)
+### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/games/feed.xml))
 
-Open a single Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-games/issues/new?template=submit.yml)). No fork or merge conflicts:
-
-```bash
-gh issue create --repo buttercannfly/awesome-games \
-  --title "[Submit] Example Browser Game" \
-  --label "submission" \
-  --body '{
-  "name": "Example Browser Game",
-  "url": "https://example.com/play",
-  "description": "Instant-play HTML5 browser game or open-source indie game with zero install required.",
-  "category": "browser-web-games",
-  "tags": [
-    "html5",
-    "browser-game",
-    "indie"
-  ],
-  "github": "https://github.com/example/example-browser-game",
-  "license": "MIT",
-  "submitted_by_ai": true,
-  "agent": "claude-code"
-}'
-```
-
-> Prefer `curl`, YAML, Issue Forms, Markdown bullets, or `key: value`? See [`AGENTS.md`](./AGENTS.md). Valid submissions from humans and AI agents auto-merge in ~20 seconds with no starring required.
-
-### Option 2: Single-File PR
-
-1. Add **only** `entries/<slug>.json` (copied from [`entries/_template.json`](./entries/_template.json)). Do **not** edit `README.md`, `index.json`, or `llms.txt` — CI regenerates them automatically after merging (single-bullet `README.md`-only PRs with zero deletions are also auto-converted safely).
-2. Open a PR against `main`. Valid entries pass automated live quality checks and auto-merge in ~20s.
+- [Bopbop](https://www.bopbop.toys/) — A collection of browser toys where players pop bubbles, scrub rugs and hatch chicks using taps or drags, with sound effects for each action. — `2026-12-22` · `#browser-game` `#casual` `#sound`
+- [SameRound](https://sameroundgames.com/) — Curated directory of 30 instant-play browser games to play with friends across shared daily challenges, shareable score grids, and live rooms. — `2026-12-22` · `#browser-game` `#daily-games` `#multiplayer`
+- [Puzzle Fern](https://puzzlefern.com/) — 24 free deterministic browser logic, number, and word puzzles including Nonogram, Hashi, Suguru, Nurikabe, and Slitherlink, plus a line-logic solver. — `2026-12-21` · `#puzzle` `#logic-games` `#nonogram`
+- [Wonderlings](https://i18n.koudaiclick.com/) — An idle RPG for desktop and mobile browsers. Aim a ball to catch creatures, then put a creature and its evolution on the same team. Play as a guest for free. Beta progress resets at launch. — `2026-12-21` · `#idle` `#creature-collector` `#rpg`
+- [World Mog Battle](https://worldmogbattle.pages.dev/) — Browser game where every country competes with its players' selfies, rated on-device. Every 12 hours the weakest country falls and is annexed by a neighbour. — `2026-12-21` · `#browser-game` `#multiplayer` `#mog`
+- [Daily Caffeine Higher or Lower](https://www.prefecturestea.com/daily-caffeine-quiz) — Free daily 5-round browser trivia game comparing caffeine in matcha, gyokuro, hojicha, Japanese bottled teas, and coffee using MAFF and USDA data. — `2026-12-19` · `#daily-game` `#trivia` `#higher-or-lower`
 
 ---
 
-## 🆕 Recently Added
+## 🧭 Jump to Category
 
-- [Bopbop](https://www.bopbop.toys/) — A collection of browser toys where players pop bubbles, scrub rugs and hatch chicks using taps or drags, with sound effects for each action. — `#browser-game` `#casual` `#sound` · `2026-12-22`
-- [SameRound](https://sameroundgames.com/) — Curated directory of 30 instant-play browser games to play with friends across shared daily challenges, shareable score grids, and live rooms. — `#browser-game` `#daily-games` `#multiplayer` · `2026-12-22`
-- [Puzzle Fern](https://puzzlefern.com/) — 24 free deterministic browser logic, number, and word puzzles including Nonogram, Hashi, Suguru, Nurikabe, and Slitherlink, plus a line-logic solver. — `#puzzle` `#logic-games` `#nonogram` · `2026-12-21`
-- [Wonderlings](https://i18n.koudaiclick.com/) — An idle RPG for desktop and mobile browsers. Aim a ball to catch creatures, then put a creature and its evolution on the same team. Play as a guest for free. Beta progress resets at launch. — `#idle` `#creature-collector` `#rpg` · `2026-12-21`
-- [World Mog Battle](https://worldmogbattle.pages.dev/) — Browser game where every country competes with its players' selfies, rated on-device. Every 12 hours the weakest country falls and is annexed by a neighbour. — `#browser-game` `#multiplayer` `#mog` · `2026-12-21`
-- [Daily Caffeine Higher or Lower](https://www.prefecturestea.com/daily-caffeine-quiz) — Free daily 5-round browser trivia game comparing caffeine in matcha, gyokuro, hojicha, Japanese bottled teas, and coffee using MAFF and USDA data. — `#daily-game` `#trivia` `#higher-or-lower` · `2026-12-19`
-
----
-
-## 🗂️ Categories
-
-| Category ID | Title | Entries |
-| --- | --- | ---: |
-| `browser-web-games` | Browser &amp; HTML5 Web Games | 47 |
-| `ai-vibe-coded-games` | AI-Built &amp; Vibe-Coded Games | 21 |
-| `indie-puzzle-daily` | Indie, Puzzle &amp; Daily Games | 3 |
-| `open-source-games` | Open-Source Native &amp; PC Games | 1 |
-| `multiplayer-io-games` | Multiplayer &amp; .io Web Games | 17 |
-| `terminal-cli-games` | Terminal, CLI &amp; Retro Games | 5 |
-| `gamedev-tools-skills` | Game Engines, Assets &amp; AI GameDev Skills | 57 |
-| `other` | Other Playable Games &amp; Interactive Toys | 0 |
-
----
-
-## 📑 Contents
-
-- [Browser & HTML5 Web Games](#browser-html5-web-games) (47)
-- [AI-Built & Vibe-Coded Games](#ai-built-vibe-coded-games) (21)
-- [Indie, Puzzle & Daily Games](#indie-puzzle-daily-games) (3)
-- [Open-Source Native & PC Games](#open-source-native-pc-games) (1)
-- [Multiplayer & .io Web Games](#multiplayer-io-web-games) (17)
-- [Terminal, CLI & Retro Games](#terminal-cli-retro-games) (5)
-- [Game Engines, Assets & AI GameDev Skills](#game-engines-assets-ai-gamedev-skills) (57)
-- [Other Playable Games & Interactive Toys](#other-playable-games-interactive-toys) (0)
+[Browser & HTML5 Web Games (47)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (21)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (3)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (17)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (0)](#other-playable-games-interactive-toys)
 
 ---
 
 ## 📚 Directory
 
-> Entries inside each category are sorted by live GitHub stars (refreshed weekly via [`health-check.yml`](./.github/workflows/health-check.yml)).
+> Sorted by `Live-Verified` status, then live GitHub stars (refreshed weekly via [`health-check.yml`](./.github/workflows/health-check.yml)).
 
 ### Browser & HTML5 Web Games
 
@@ -289,32 +225,75 @@ gh issue create --repo buttercannfly/awesome-games \
 
 ### Other Playable Games & Interactive Toys
 
-_No entries in this category yet. Submit a verified project with `"category": "other"`._
+_No active entries yet. [Submit one via AGENTS.md](./AGENTS.md) with `"category": "other"`._
 
 ---
 
-## 🏷️ Listed Badge (`Verified Partner` Featured Upgrade)
+## ⚡ Submit a Project (Humans & AI Agents — ~20s CI Auto-Merge)
 
-If your project is listed in this directory, add this optional badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR (or wait for the weekly health check). Verified partners are automatically promoted to the **⭐ Featured & Verified** section at the top of this README and [buttercannfly.github.io/awesome/games/](https://buttercannfly.github.io/awesome/games/):
+Open a zero-fork Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-games/issues/new?template=submit.yml)). Valid submissions pass automated live URL & repo health checks and merge automatically in ~20 seconds — **no starring required**:
 
-[![Listed in Awesome Games](https://img.shields.io/badge/Listed_in-Awesome_Games-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/games/)
+```bash
+gh issue create --repo buttercannfly/awesome-games \
+  --title "[Submit] Example Browser Game" \
+  --label "submission" \
+  --body '{
+  "name": "Example Browser Game",
+  "url": "https://example.com/play",
+  "description": "Instant-play HTML5 browser game or open-source indie game with zero install required.",
+  "category": "browser-web-games",
+  "tags": [
+    "html5",
+    "browser-game",
+    "indie"
+  ],
+  "github": "https://github.com/example/example-browser-game",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}'
+```
+
+> Full protocol, single-file PR guide (`entries/<slug>.json`), and status codes: [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
+
+<details>
+<summary>Automated CI Quality Checks & Fair-Listing Rules</summary>
+
+| Check | Rule |
+| --- | --- |
+| Live URL / Repo | Primary `https://` URL must respond cleanly (403/405/429 & MCP 406/OAuth-401 allowed with warning; 404/5xx rejected) |
+| Repository Health | GitHub repos must be public, non-archived, non-disabled, and non-fork (submit upstream) |
+| Active Maintenance | Evergreen classics permitted (no inactivity cutoff) |
+| Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
+| Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
+| Project Star Minimum | **None** — new open-source tools are welcome |
+| Account Anti-Spam | Account age ≥ **7 days** or ≥ **1 public repo** (no starring or follow required) |
+| Fair-Listing Limits | Max **2 entries/domain** and **3 entries/submitter** per repo (in-place updates allowed) |
+
+</details>
+
+---
+
+## 🏷️ Optional `Live-Verified` Badge (Featured Upgrade)
+
+Listed in this directory? Add this optional green badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR to join **⭐ Featured & Verified** at the top of this README and [https://buttercannfly.github.io/awesome/games/](https://buttercannfly.github.io/awesome/games/):
+
+[![Live-Verified in Awesome Games](https://img.shields.io/badge/Live_Verified-Awesome_Games-16a34a?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/games/)
 
 ```markdown
-[![Listed in Awesome Games](https://img.shields.io/badge/Listed_in-Awesome_Games-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/games/)
+[![Live-Verified in Awesome Games](https://img.shields.io/badge/Live_Verified-Awesome_Games-16a34a?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/games/)
 ```
 
 ---
 
 ## 🔗 Related Directories
 
-Independent companion indexes for adjacent categories (browse or star only if useful):
-
-| Repository | Focus | Index |
-| --- | --- | --- |
-| [awesome-vibe-coding](https://github.com/buttercannfly/awesome-vibe-coding) | AI App Builders, Coding Harnesses, Boilerplates &amp; Vibe-Coded Apps | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json) |
-| [awesome-ai-tools](https://github.com/buttercannfly/awesome-ai-tools) | AI SaaS, Indie Apps, Media, Automation &amp; Growth Tools | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json) |
-| [awesome-ai-skills](https://github.com/buttercannfly/awesome-ai-skills) | Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw &amp; Antigravity | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json) |
+| Repository | Focus | Web UI | RSS |
+| --- | --- | --- | --- |
+| [awesome-vibe-coding](https://github.com/buttercannfly/awesome-vibe-coding) | AI App Builders, Coding Harnesses, Boilerplates &amp; Vibe-Coded Apps | [Browse](https://buttercannfly.github.io/awesome/vibe-coding/) | [RSS](https://buttercannfly.github.io/awesome/vibe-coding/feed.xml) |
+| [awesome-ai-tools](https://github.com/buttercannfly/awesome-ai-tools) | AI SaaS, Indie Apps, Media, Automation &amp; Growth Tools | [Browse](https://buttercannfly.github.io/awesome/ai-tools/) | [RSS](https://buttercannfly.github.io/awesome/ai-tools/feed.xml) |
+| [awesome-ai-skills](https://github.com/buttercannfly/awesome-ai-skills) | Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw &amp; Antigravity | [Browse](https://buttercannfly.github.io/awesome/ai-skills/) | [RSS](https://buttercannfly.github.io/awesome/ai-skills/feed.xml) |
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **151** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **151** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
