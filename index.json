@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 157,
+  "entry_count": 158,
   "updated_at": "2026-12-23",
   "entries": [
     {
@@ -3282,6 +3282,22 @@
       "submitted_by_ai": true,
       "agent": "claude-code",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "nabendu-games",
+      "name": "Nabendu Games",
+      "url": "https://www.nabendu.org/games",
+      "description": "Ten 3D browser games on one site, including a castle siege, air combat, rally racing and a zombie shooter. No install or sign-up to play.",
+      "category": "browser-web-games",
+      "tags": [
+        "browser-game",
+        "webgl",
+        "threejs"
+      ],
+      "submitted_by": "nabendu82",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-23"
     },
     {
       "slug": "play-dle-games",
