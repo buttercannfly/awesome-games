@@ -1,0 +1,18 @@
+{
+  "name": "Dust Circuit",
+  "url": "https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&utm_medium=referral&utm_campaign=browser",
+  "description": "Isometric armed racing game with rockets, mines and power boxes: a long campaign, Battle Royale, Knockout and online rooms with friends or bots. Plays in the browser with no sign-up.",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "browser-game",
+    "racing",
+    "multiplayer",
+    "battle-royale",
+    "flutter"
+  ],
+  "affiliation": true,
+  "submitted_by": "alandebortolo",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-23"
+}
