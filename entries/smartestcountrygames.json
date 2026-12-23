@@ -1,0 +1,18 @@
+{
+  "name": "Smartest Country Games",
+  "url": "https://smartestcountrygames.com/",
+  "description": "Free 1v1 browser world trivia duel where players represent their flag across 5 timed questions on world flags, capitals, geography, history, science, and sports, ranked by weighted Elo accuracy with minimum match floors.",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "trivia",
+    "geography",
+    "elo",
+    "threejs"
+  ],
+  "affiliation": true,
+  "submitted_by": "Alexlovereading",
+  "submitted_by_ai": true,
+  "agent": "antigravity",
+  "added_at": "2026-12-23"
+}
