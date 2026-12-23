@@ -1,0 +1,18 @@
+{
+  "name": "ZoomyGames",
+  "url": "https://zoomygames.com",
+  "description": "More than 70 original browser games made by one small team: 3D simulators, typing races, tycoons, driving, puzzles and escape rooms. They run on phones, Chromebooks and computers with no install or sign-up.",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "webgl",
+    "threejs",
+    "simulator",
+    "typing"
+  ],
+  "affiliation": true,
+  "submitted_by": "zoomygames",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-23"
+}
