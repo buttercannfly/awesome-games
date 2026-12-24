@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 163,
+  "entry_count": 164,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -3431,6 +3431,25 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "smuk",
+      "name": "Smuk",
+      "url": "https://smuk.xtrslab.com/?lang=en",
+      "description": "Free browser ski game with 37 real ski areas in Slovenia and Austria, built on laser-scanned terrain with live weather and online play with friends. No download or account.",
+      "category": "ai-vibe-coded-games",
+      "tags": [
+        "skiing",
+        "3d",
+        "threejs",
+        "browser-game",
+        "ai-assisted"
+      ],
+      "affiliation": true,
+      "submitted_by": "nikb12e",
+      "submitted_by_ai": true,
+      "agent": "claude",
+      "added_at": "2026-12-24"
     },
     {
       "slug": "sortbot",
