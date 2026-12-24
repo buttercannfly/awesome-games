@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 162,
+  "entry_count": 163,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -3325,6 +3325,25 @@
       "submitted_by_ai": true,
       "agent": "claude-code",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "ikar",
+      "name": "Ikar",
+      "url": "https://ikar.xtrslab.com/",
+      "description": "Free browser flight simulator over the whole Earth with 103 aircraft and helicopters, live weather and live air traffic that the player can take over. No download or account.",
+      "category": "ai-vibe-coded-games",
+      "tags": [
+        "flight-simulator",
+        "3d",
+        "threejs",
+        "browser-game",
+        "ai-assisted"
+      ],
+      "affiliation": true,
+      "submitted_by": "nikb12e",
+      "submitted_by_ai": true,
+      "agent": "claude",
+      "added_at": "2026-12-24"
     },
     {
       "slug": "nabendu-games",
