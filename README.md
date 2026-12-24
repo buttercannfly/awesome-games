@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-165-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-166-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`165` active · `145` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`166` active · `145` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -36,14 +36,14 @@
 - [Smuk](https://smuk.xtrslab.com/?lang=en) — Free browser ski game with 37 real ski areas in Slovenia and Austria, built on laser-scanned terrain with live weather and online play with friends. No download or account. — `2026-12-24` · `#skiing` `#3d` `#threejs`
 - [Sundial Strait](https://lz020316.github.io/sundial-strait/#daily) — Sail every ferry route once and finish at the lighthouse. Each crossing switches day and night, changing which routes are open. A new puzzle appears at midnight UTC, with 18 practice charts available anytime. — `2026-12-24` · `#logic-puzzle` `#html5` `#daily`
 - [WordJump](https://wordjump.fun/) — A free daily word ladder game: change one letter at a time to climb from the start word to the target word, with unlimited practice, a word ladder solver and printable worksheets. Made by the game's creator, prepared with AI assistance. — `2026-12-24` · `#word-game` `#daily-puzzle` `#word-ladder`
+- [Zeno Craft Arcade 3D](https://zeno-arcade-tma.pages.dev/) — Free browser and Telegram Mini App arcade with 36 handcrafted 3D WebGL mini games, playable instantly with a bilingual English and Chinese interface. — `2026-12-24` · `#browser-game` `#3d` `#webgl`
 - [Celery Leaf Lab (18+)](https://celery-web.github.io/leaf-lab/pack.html?race=14&lang=en#picks=AAAAAACBACAAAA) — 18+ card puzzle. Keep one of three cards per pack to beat a 7/8 run and fill eight Bronze slots in 14 packs. Free, no login, wallet or prizes. An optional link previews separate paid BNB Chain draws, random and nonrefundable once accepted. — `★0` · `HTML` · `MIT` · [GitHub](https://github.com/celery-web/leaf-lab) · `2026-12-23` · `#card-game` `#puzzle` `#html5`
-- [Dust Circuit](https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&utm_medium=referral&utm_campaign=browser) — Isometric armed racing game with rockets, mines and power boxes: a long campaign, Battle Royale, Knockout and online rooms with friends or bots. Plays in the browser with no sign-up. — `2026-12-23` · `#browser-game` `#racing` `#multiplayer`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (51)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (9)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (1)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (52)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (9)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (1)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -103,6 +103,7 @@
 - [SameRound](https://sameroundgames.com/) — Curated directory of 30 instant-play browser games to play with friends across shared daily challenges, shareable score grids, and live rooms. — `#browser-game` `#daily-games` `#multiplayer`
 - [Tapipop](https://tapipop.com/) — Warm sunlit instant-play HTML5 browser micro-game arcade featuring physics, daily puzzles, and mobile-first short games. — `#browser-game` `#html5` `#micro-games`
 - [Wonderlings](https://i18n.koudaiclick.com/) — An idle RPG for desktop and mobile browsers. Aim a ball to catch creatures, then put a creature and its evolution on the same team. Play as a guest for free. Beta progress resets at launch. — `#idle` `#creature-collector` `#rpg`
+- [Zeno Craft Arcade 3D](https://zeno-arcade-tma.pages.dev/) — Free browser and Telegram Mini App arcade with 36 handcrafted 3D WebGL mini games, playable instantly with a bilingual English and Chinese interface. — `#browser-game` `#3d` `#webgl`
 - [ZoomyGames](https://zoomygames.com/) — More than 70 original browser games made by one small team: 3D simulators, typing races, tycoons, driving, puzzles and escape rooms. They run on phones, Chromebooks and computers with no install or sign-up. — `#browser-game` `#webgl` `#threejs`
 
 ### AI-Built & Vibe-Coded Games
@@ -309,4 +310,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **165** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-24_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **166** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-24_

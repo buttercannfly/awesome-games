@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 165,
+  "entry_count": 166,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -3569,6 +3569,25 @@
       "submitted_by": "asierruizsolinis-eng",
       "submitted_by_ai": false,
       "added_at": "2026-12-21"
+    },
+    {
+      "slug": "zeno-arcade",
+      "name": "Zeno Craft Arcade 3D",
+      "url": "https://zeno-arcade-tma.pages.dev/",
+      "description": "Free browser and Telegram Mini App arcade with 36 handcrafted 3D WebGL mini games, playable instantly with a bilingual English and Chinese interface.",
+      "category": "browser-web-games",
+      "tags": [
+        "browser-game",
+        "3d",
+        "webgl",
+        "telegram-mini-app",
+        "arcade"
+      ],
+      "affiliation": true,
+      "submitted_by": "n9896027",
+      "submitted_by_ai": true,
+      "agent": "opencode",
+      "added_at": "2026-12-24"
     },
     {
       "slug": "zoomygames",
