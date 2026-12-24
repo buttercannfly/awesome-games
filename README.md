@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-164-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-165-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`164` active · `145` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`165` active · `145` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -34,16 +34,16 @@
 
 - [Ikar](https://ikar.xtrslab.com/) — Free browser flight simulator over the whole Earth with 103 aircraft and helicopters, live weather and live air traffic that the player can take over. No download or account. — `2026-12-24` · `#flight-simulator` `#3d` `#threejs`
 - [Smuk](https://smuk.xtrslab.com/?lang=en) — Free browser ski game with 37 real ski areas in Slovenia and Austria, built on laser-scanned terrain with live weather and online play with friends. No download or account. — `2026-12-24` · `#skiing` `#3d` `#threejs`
+- [Sundial Strait](https://lz020316.github.io/sundial-strait/#daily) — Sail every ferry route once and finish at the lighthouse. Each crossing switches day and night, changing which routes are open. A new puzzle appears at midnight UTC, with 18 practice charts available anytime. — `2026-12-24` · `#logic-puzzle` `#html5` `#daily`
 - [WordJump](https://wordjump.fun/) — A free daily word ladder game: change one letter at a time to climb from the start word to the target word, with unlimited practice, a word ladder solver and printable worksheets. Made by the game's creator, prepared with AI assistance. — `2026-12-24` · `#word-game` `#daily-puzzle` `#word-ladder`
 - [Celery Leaf Lab (18+)](https://celery-web.github.io/leaf-lab/pack.html?race=14&lang=en#picks=AAAAAACBACAAAA) — 18+ card puzzle. Keep one of three cards per pack to beat a 7/8 run and fill eight Bronze slots in 14 packs. Free, no login, wallet or prizes. An optional link previews separate paid BNB Chain draws, random and nonrefundable once accepted. — `★0` · `HTML` · `MIT` · [GitHub](https://github.com/celery-web/leaf-lab) · `2026-12-23` · `#card-game` `#puzzle` `#html5`
 - [Dust Circuit](https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&utm_medium=referral&utm_campaign=browser) — Isometric armed racing game with rockets, mines and power boxes: a long campaign, Battle Royale, Knockout and online rooms with friends or bots. Plays in the browser with no sign-up. — `2026-12-23` · `#browser-game` `#racing` `#multiplayer`
-- [Nabendu Games](https://www.nabendu.org/games) — Ten 3D browser games on one site, including a castle siege, air combat, rally racing and a zombie shooter. No install or sign-up to play. — `2026-12-23` · `#browser-game` `#webgl` `#threejs`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (51)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (8)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (1)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (51)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (9)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (1)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -140,6 +140,7 @@
 - [Play Dle Games](https://playdlegames.com/krillion-unlimited) — Free no-login browser puzzle hub featuring Krillion Unlimited, Spotle Movie, Dcdle, and instant-play daily games with spoiler-free friend challenge links. — `#daily-games` `#krillion-unlimited` `#browser-puzzles`
 - [Puzzle Fern](https://puzzlefern.com/) — 24 free deterministic browser logic, number, and word puzzles including Nonogram, Hashi, Suguru, Nurikabe, and Slitherlink, plus a line-logic solver. — `#puzzle` `#logic-games` `#nonogram`
 - [SORTBOT](https://sortbot.finnstergram.com/?from=site-bcanfly) — Daily sorting puzzle: five trays of jumbled robot parts, one kind to end up in each. Every board has a proven shortest solution to match. Free, no sign-up, works on phone, tablet and laptop. — `#html5` `#daily` `#puzzle`
+- [Sundial Strait](https://lz020316.github.io/sundial-strait/#daily) — Sail every ferry route once and finish at the lighthouse. Each crossing switches day and night, changing which routes are open. A new puzzle appears at midnight UTC, with 18 practice charts available anytime. — `#logic-puzzle` `#html5` `#daily`
 - [WordJump](https://wordjump.fun/) — A free daily word ladder game: change one letter at a time to climb from the start word to the target word, with unlimited practice, a word ladder solver and printable worksheets. Made by the game's creator, prepared with AI assistance. — `#word-game` `#daily-puzzle` `#word-ladder`
 
 ### Open-Source Native & PC Games
@@ -308,4 +309,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **164** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-24_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **165** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-24_

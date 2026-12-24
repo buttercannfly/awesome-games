@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 164,
+  "entry_count": 165,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -3484,6 +3484,23 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "sundial-strait",
+      "name": "Sundial Strait",
+      "url": "https://lz020316.github.io/sundial-strait/#daily",
+      "description": "Sail every ferry route once and finish at the lighthouse. Each crossing switches day and night, changing which routes are open. A new puzzle appears at midnight UTC, with 18 practice charts available anytime.",
+      "category": "indie-puzzle-daily",
+      "tags": [
+        "logic-puzzle",
+        "html5",
+        "daily",
+        "route-planning"
+      ],
+      "affiliation": true,
+      "submitted_by": "Lz020316",
+      "submitted_by_ai": true,
+      "added_at": "2026-12-24"
     },
     {
       "slug": "tapipop",
