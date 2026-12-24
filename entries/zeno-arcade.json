@@ -1,0 +1,16 @@
+{
+  "name": "Zeno Craft Arcade 3D",
+  "url": "https://zeno-arcade-tma.pages.dev/",
+  "description": "Free browser and Telegram Mini App arcade with 36 handcrafted 3D WebGL mini games, playable instantly with a bilingual English and Chinese interface.",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "3d",
+    "webgl",
+    "telegram-mini-app",
+    "arcade"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "opencode"
+}
