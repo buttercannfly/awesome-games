@@ -111,8 +111,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 161,
-  "updated_at": "2026-12-23",
+  "entry_count": 162,
+  "updated_at": "2026-12-24",
   "entries": [
     {
       "slug": "godot",
@@ -3479,6 +3479,24 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-21"
+    },
+    {
+      "slug": "wordjump",
+      "name": "WordJump",
+      "url": "https://wordjump.fun/",
+      "description": "A free daily word ladder game: change one letter at a time to climb from the start word to the target word, with unlimited practice, a word ladder solver and printable worksheets. Made by the game's creator, prepared with AI assistance.",
+      "category": "indie-puzzle-daily",
+      "tags": [
+        "word-game",
+        "daily-puzzle",
+        "word-ladder",
+        "brain",
+        "free"
+      ],
+      "submitted_by": "gzamon",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-24"
     },
     {
       "slug": "world-mog-battle",
