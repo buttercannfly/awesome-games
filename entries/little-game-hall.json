@@ -1,0 +1,17 @@
+{
+  "name": "Little Game Hall",
+  "url": "https://littlegamehall.com/",
+  "description": "Small browser games by indie makers: puzzle, arcade and board games. No download or sign-up, on phone or computer. Five languages, and every game page names its author.",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "html5",
+    "puzzle",
+    "arcade",
+    "board-game"
+  ],
+  "affiliation": true,
+  "submitted_by": "qiaoshouqing",
+  "submitted_by_ai": true,
+  "added_at": "2026-12-24"
+}
