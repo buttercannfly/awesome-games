@@ -111,8 +111,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 167,
-  "updated_at": "2026-12-24",
+  "entry_count": 168,
+  "updated_at": "2026-12-25",
   "entries": [
     {
       "slug": "godot",
@@ -3344,6 +3344,25 @@
       "submitted_by_ai": true,
       "agent": "claude",
       "added_at": "2026-12-24"
+    },
+    {
+      "slug": "kintsugi-sand",
+      "name": "Kintsugi Sand",
+      "url": "https://sand.deepfundai.com/",
+      "description": "Free browser HTML5 falling-sand block puzzle on a 96x144 grid (~131 KiB single file, zero install, zero login, zero cookies). Drop blocks into mineral sand grains and bridge wall-to-wall for Golden Seam clears. Endless and Daily Sand UTC modes.",
+      "category": "indie-puzzle-daily",
+      "tags": [
+        "browser-game",
+        "html5",
+        "puzzle",
+        "falling-sand",
+        "daily"
+      ],
+      "affiliation": true,
+      "submitted_by": "lsustc",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-25"
     },
     {
       "slug": "little-game-hall",

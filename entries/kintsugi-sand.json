@@ -1,0 +1,18 @@
+{
+  "name": "Kintsugi Sand",
+  "url": "https://sand.deepfundai.com/",
+  "description": "Free browser HTML5 falling-sand block puzzle on a 96x144 grid (~131 KiB single file, zero install, zero login, zero cookies). Drop blocks into mineral sand grains and bridge wall-to-wall for Golden Seam clears. Endless and Daily Sand UTC modes.",
+  "category": "indie-puzzle-daily",
+  "tags": [
+    "browser-game",
+    "html5",
+    "puzzle",
+    "falling-sand",
+    "daily"
+  ],
+  "affiliation": true,
+  "submitted_by": "lsustc",
+  "submitted_by_ai": true,
+  "agent": "antigravity",
+  "added_at": "2026-12-25"
+}
