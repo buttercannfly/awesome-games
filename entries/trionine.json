@@ -1,0 +1,17 @@
+{
+  "name": "TrioNine",
+  "url": "https://trionine.day/",
+  "description": "Free daily browser word puzzle: sort nine words into three connected groups of three, with hints, explanations, unlimited practice and interactive tutorials. No download or account required.",
+  "category": "indie-puzzle-daily",
+  "tags": [
+    "html5",
+    "browser-game",
+    "word-puzzle",
+    "daily-puzzle",
+    "free"
+  ],
+  "submitted_by": "molimao",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-25"
+}

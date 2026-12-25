@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 168,
+  "entry_count": 169,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -3554,6 +3554,24 @@
       "submitted_by_ai": true,
       "agent": "seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "trionine",
+      "name": "TrioNine",
+      "url": "https://trionine.day/",
+      "description": "Free daily browser word puzzle: sort nine words into three connected groups of three, with hints, explanations, unlimited practice and interactive tutorials. No download or account required.",
+      "category": "indie-puzzle-daily",
+      "tags": [
+        "html5",
+        "browser-game",
+        "word-puzzle",
+        "daily-puzzle",
+        "free"
+      ],
+      "submitted_by": "molimao",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-25"
     },
     {
       "slug": "wonderlings",
