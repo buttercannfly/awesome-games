@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 169,
+  "entry_count": 170,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -3450,6 +3450,25 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-21"
+    },
+    {
+      "slug": "rune-ricochet",
+      "name": "Rune Ricochet",
+      "url": "https://rune.deepfundai.com/",
+      "description": "Free single-file HTML5 brick-breaker roguelike (~141 KiB, zero install, zero login, zero cookies). Aim a 2-bounce bank shot, unleash 40+ sub-stepped ricochets, defeat 5 Runic Guardian bosses, and draft 18 forge relics.",
+      "category": "indie-puzzle-daily",
+      "tags": [
+        "browser-game",
+        "html5",
+        "roguelike",
+        "brick-breaker",
+        "daily"
+      ],
+      "affiliation": true,
+      "submitted_by": "lsustc",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-25"
     },
     {
       "slug": "sameround",
