@@ -28,6 +28,14 @@
 
 ---
 
+## ⭐ Featured & Verified
+
+> Projects displaying a verified `Live-Verified` badge back to this directory.
+
+- [VIRO: Be the Outbreak](https://littledungeons.github.io/viro/) — 3D swarm game in Rust and WebGPU: start with six infected and steer the crowd through a toy clay city before the cure is ready. The first city is free in the browser with no sign-up; the full game with five cities is a paid download. — ✨ `Verified` · `#webgpu` `#rust` `#3d`
+
+---
+
 ## 🔥 Rising & Fresh This Week
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/games/feed.xml))
@@ -36,7 +44,7 @@
 - [Kintsugi Sand](https://sand.deepfundai.com/) — Free browser HTML5 falling-sand block puzzle on a 96x144 grid (~131 KiB single file, zero install, zero login, zero cookies). Drop blocks into mineral sand grains and bridge wall-to-wall for Golden Seam clears. Endless and Daily Sand UTC modes. — `2026-12-25` · `#browser-game` `#html5` `#puzzle`
 - [Rune Ricochet](https://rune.deepfundai.com/) — Free single-file HTML5 brick-breaker roguelike (~141 KiB, zero install, zero login, zero cookies). Aim a 2-bounce bank shot, unleash 40+ sub-stepped ricochets, defeat 5 Runic Guardian bosses, and draft 18 forge relics. — `2026-12-25` · `#browser-game` `#html5` `#roguelike`
 - [TrioNine](https://trionine.day/) — Free daily browser word puzzle: sort nine words into three connected groups of three, with hints, explanations, unlimited practice and interactive tutorials. No download or account required. — `2026-12-25` · `#html5` `#browser-game` `#word-puzzle`
-- [VIRO: Be the Outbreak](https://littledungeons.github.io/viro/) — 3D swarm game in Rust and WebGPU: start with six infected and steer the crowd through a toy clay city before the cure is ready. The first city is free in the browser with no sign-up; the full game with five cities is a paid download. — `2026-12-25` · `#webgpu` `#rust` `#3d`
+- [VIRO: Be the Outbreak](https://littledungeons.github.io/viro/) — 3D swarm game in Rust and WebGPU: start with six infected and steer the crowd through a toy clay city before the cure is ready. The first city is free in the browser with no sign-up; the full game with five cities is a paid download. — ✨ `Verified` · `2026-12-25` · `#webgpu` `#rust` `#3d`
 - [Ikar](https://ikar.xtrslab.com/) — Free browser flight simulator over the whole Earth with 103 aircraft and helicopters, live weather and live air traffic that the player can take over. No download or account. — `2026-12-24` · `#flight-simulator` `#3d` `#threejs`
 
 ---
@@ -53,6 +61,7 @@
 
 ### Browser & HTML5 Web Games
 
+- [VIRO: Be the Outbreak](https://littledungeons.github.io/viro/) — 3D swarm game in Rust and WebGPU: start with six infected and steer the crowd through a toy clay city before the cure is ready. The first city is free in the browser with no sign-up; the full game with five cities is a paid download. — ✨ `Verified` · `#webgpu` `#rust` `#3d`
 - [Hextris](https://github.com/Hextris/hextris) — Fast-paced open-source HTML5 puzzle game inspired by Tetris where players rotate a hexagon to match falling blocks. — `★2.5k` · `JavaScript` · `#html5` `#puzzle` `#arcade`
 - [Cube Composer](https://github.com/sharkdp/cube-composer) — A puzzle game inspired by functional programming — `★2.1k` · `PureScript` · `MIT` · `#browser-game` `#functional-programming` `#game`
 - [yulegeyu](https://github.com/liyupi/yulegeyu) — 鱼了个鱼（yulegeyu）是程序员鱼皮基于 Vue 3、TypeScript、Vite 与 Ant Design Vue 实现的纯前端开源三消 H5 网页小游戏，完整复刻了热门叠层消除游戏羊了个羊的核心玩法。游戏内置 4 种预设难度并支持深度自定义关卡参数，允许玩家自由替换方块图案、无广告畅玩、无限使用撤回移出洗牌等辅助道具且保证可以顺利通关。项目在核心算法层面清晰实现了全局参数抽取、24x24... — `★1.8k` · `TypeScript` · `#ant-design-vue` `#browser-game` `#casual-game`
@@ -103,7 +112,6 @@
 - [PlayFind](https://findasmallgametoplay.com/) — Curated collection of free small browser games, playable instantly with no download or sign-up, grouped by categories such as puzzles, relaxing, mouse-only and touch-friendly games. — `#browser-game` `#casual` `#puzzle`
 - [SameRound](https://sameroundgames.com/) — Curated directory of 30 instant-play browser games to play with friends across shared daily challenges, shareable score grids, and live rooms. — `#browser-game` `#daily-games` `#multiplayer`
 - [Tapipop](https://tapipop.com/) — Warm sunlit instant-play HTML5 browser micro-game arcade featuring physics, daily puzzles, and mobile-first short games. — `#browser-game` `#html5` `#micro-games`
-- [VIRO: Be the Outbreak](https://littledungeons.github.io/viro/) — 3D swarm game in Rust and WebGPU: start with six infected and steer the crowd through a toy clay city before the cure is ready. The first city is free in the browser with no sign-up; the full game with five cities is a paid download. — `#webgpu` `#rust` `#3d`
 - [Wonderlings](https://i18n.koudaiclick.com/) — An idle RPG for desktop and mobile browsers. Aim a ball to catch creatures, then put a creature and its evolution on the same team. Play as a guest for free. Beta progress resets at launch. — `#idle` `#creature-collector` `#rpg`
 - [Zeno Craft Arcade 3D](https://zeno-arcade-tma.pages.dev/) — Free browser and Telegram Mini App arcade with 36 handcrafted 3D WebGL mini games, playable instantly with a bilingual English and Chinese interface. — `#browser-game` `#3d` `#webgl`
 - [ZoomyGames](https://zoomygames.com/) — More than 70 original browser games made by one small team: 3D simulators, typing races, tycoons, driving, puzzles and escape rooms. They run on phones, Chromebooks and computers with no install or sign-up. — `#browser-game` `#webgl` `#threejs`

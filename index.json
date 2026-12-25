@@ -3627,7 +3627,9 @@
       "submitted_by": "littledungeons",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-25"
+      "added_at": "2026-12-25",
+      "verified_badge": true,
+      "badge_verified_at": "2026-12-25"
     },
     {
       "slug": "wonderlings",
