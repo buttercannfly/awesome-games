@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-171-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-172-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`171` active · `145` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`172` active · `145` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -36,14 +36,14 @@
 - [Kintsugi Sand](https://sand.deepfundai.com/) — Free browser HTML5 falling-sand block puzzle on a 96x144 grid (~131 KiB single file, zero install, zero login, zero cookies). Drop blocks into mineral sand grains and bridge wall-to-wall for Golden Seam clears. Endless and Daily Sand UTC modes. — `2026-12-25` · `#browser-game` `#html5` `#puzzle`
 - [Rune Ricochet](https://rune.deepfundai.com/) — Free single-file HTML5 brick-breaker roguelike (~141 KiB, zero install, zero login, zero cookies). Aim a 2-bounce bank shot, unleash 40+ sub-stepped ricochets, defeat 5 Runic Guardian bosses, and draft 18 forge relics. — `2026-12-25` · `#browser-game` `#html5` `#roguelike`
 - [TrioNine](https://trionine.day/) — Free daily browser word puzzle: sort nine words into three connected groups of three, with hints, explanations, unlimited practice and interactive tutorials. No download or account required. — `2026-12-25` · `#html5` `#browser-game` `#word-puzzle`
+- [VIRO: Be the Outbreak](https://littledungeons.github.io/viro/) — 3D swarm game in Rust and WebGPU: start with six infected and steer the crowd through a toy clay city before the cure is ready. The first city is free in the browser with no sign-up; the full game with five cities is a paid download. — `2026-12-25` · `#webgpu` `#rust` `#3d`
 - [Ikar](https://ikar.xtrslab.com/) — Free browser flight simulator over the whole Earth with 103 aircraft and helicopters, live weather and live air traffic that the player can take over. No download or account. — `2026-12-24` · `#flight-simulator` `#3d` `#threejs`
-- [Little Game Hall](https://littlegamehall.com/) — Small browser games by indie makers: puzzle, arcade and board games. No download or sign-up, on phone or computer. Five languages, and every game page names its author. — `2026-12-24` · `#browser-game` `#html5` `#puzzle`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (53)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (13)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (1)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (54)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (13)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (1)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -103,6 +103,7 @@
 - [PlayFind](https://findasmallgametoplay.com/) — Curated collection of free small browser games, playable instantly with no download or sign-up, grouped by categories such as puzzles, relaxing, mouse-only and touch-friendly games. — `#browser-game` `#casual` `#puzzle`
 - [SameRound](https://sameroundgames.com/) — Curated directory of 30 instant-play browser games to play with friends across shared daily challenges, shareable score grids, and live rooms. — `#browser-game` `#daily-games` `#multiplayer`
 - [Tapipop](https://tapipop.com/) — Warm sunlit instant-play HTML5 browser micro-game arcade featuring physics, daily puzzles, and mobile-first short games. — `#browser-game` `#html5` `#micro-games`
+- [VIRO: Be the Outbreak](https://littledungeons.github.io/viro/) — 3D swarm game in Rust and WebGPU: start with six infected and steer the crowd through a toy clay city before the cure is ready. The first city is free in the browser with no sign-up; the full game with five cities is a paid download. — `#webgpu` `#rust` `#3d`
 - [Wonderlings](https://i18n.koudaiclick.com/) — An idle RPG for desktop and mobile browsers. Aim a ball to catch creatures, then put a creature and its evolution on the same team. Play as a guest for free. Beta progress resets at launch. — `#idle` `#creature-collector` `#rpg`
 - [Zeno Craft Arcade 3D](https://zeno-arcade-tma.pages.dev/) — Free browser and Telegram Mini App arcade with 36 handcrafted 3D WebGL mini games, playable instantly with a bilingual English and Chinese interface. — `#browser-game` `#3d` `#webgl`
 - [ZoomyGames](https://zoomygames.com/) — More than 70 original browser games made by one small team: 3D simulators, typing races, tycoons, driving, puzzles and escape rooms. They run on phones, Chromebooks and computers with no install or sign-up. — `#browser-game` `#webgl` `#threejs`
@@ -315,4 +316,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **171** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **172** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_

@@ -1,0 +1,18 @@
+{
+  "name": "VIRO: Be the Outbreak",
+  "url": "https://littledungeons.github.io/viro/",
+  "description": "3D swarm game in Rust and WebGPU: start with six infected and steer the crowd through a toy clay city before the cure is ready. The first city is free in the browser with no sign-up; the full game with five cities is a paid download.",
+  "category": "browser-web-games",
+  "tags": [
+    "webgpu",
+    "rust",
+    "3d",
+    "swarm",
+    "zombie"
+  ],
+  "affiliation": true,
+  "submitted_by": "littledungeons",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-25"
+}
