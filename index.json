@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 170,
+  "entry_count": 171,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -3253,6 +3253,24 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "chainlet",
+      "name": "Chainlet",
+      "url": "https://chainlet.online",
+      "description": "Free daily browser word-chain game: answer five category prompts where each answer starts with the last letter of the previous one, and rarer answers score higher. No login required; optional one-time Unlimited mode.",
+      "category": "indie-puzzle-daily",
+      "tags": [
+        "daily-game",
+        "word-game",
+        "trivia",
+        "browser-game",
+        "free"
+      ],
+      "affiliation": true,
+      "submitted_by": "omsocll",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-25"
     },
     {
       "slug": "daily-caffeine-quiz",
