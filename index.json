@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 173,
+  "entry_count": 174,
   "updated_at": "2026-12-26",
   "entries": [
     {
@@ -3259,6 +3259,22 @@
       "pushed_at": "2026-12-20",
       "stars": 0,
       "language": "JavaScript"
+    },
+    {
+      "slug": "bookillion",
+      "name": "Bookillion",
+      "url": "https://bookillion.app/",
+      "description": "A daily book trivia game with seven timed prompts. Name a book or character in 25 seconds and earn more points for rarer answers. Includes unlimited practice.",
+      "category": "browser-web-games",
+      "tags": [
+        "trivia",
+        "books",
+        "daily"
+      ],
+      "submitted_by": "diaozxin007",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-26"
     },
     {
       "slug": "bopbop",
