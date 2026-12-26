@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-176-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-177-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`176` active · `146` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`177` active · `146` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -44,14 +44,14 @@
 - [Bookillion](https://bookillion.app/) — A daily book trivia game with seven timed prompts. Name a book or character in 25 seconds and earn more points for rarer answers. Includes unlimited practice. — `2026-12-26` · `#trivia` `#books` `#daily`
 - [Lucid Dream Hero](https://play.google.com/store/apps/details?id=com.isleestudio.luciddreamhero) — Free offline action RPG for Android made in Unity by a solo developer with AI tools. Fight 50 bosses such as Monday Morning. Contains ads and in-app purchases. — `2026-12-26` · `#android` `#rpg` `#offline`
 - [Name That Nightmare](https://dldlstjq1212-spec.itch.io/name-that-nightmare) — Daily browser guessing game: a monster is built shape by shape and you name it before it is finished. Same seven puzzles for everyone each day, 9 languages, no sign-up. — `2026-12-26` · `#daily` `#puzzle` `#browser-game`
+- [Sleep Till 7](https://dldlstjq1212-spec.itch.io/sleep-till-7) — Browser survival game: dodge everyday nightmares from 11 PM to 7 AM, with a new boss every hour. Plays with one finger on phones, no install. — `2026-12-26` · `#survival` `#html5` `#browser-game`
 - [Chainlet](https://chainlet.online/) — Free daily browser word-chain game: answer five category prompts where each answer starts with the last letter of the previous one, and rarer answers score higher. No login required; optional one-time Unlimited mode. — `2026-12-25` · `#daily-game` `#word-game` `#trivia`
-- [Kintsugi Sand](https://sand.deepfundai.com/) — Free browser HTML5 falling-sand block puzzle on a 96x144 grid (~131 KiB single file, zero install, zero login, zero cookies). Drop blocks into mineral sand grains and bridge wall-to-wall for Golden Seam clears. Endless and Daily Sand UTC modes. — `2026-12-25` · `#browser-game` `#html5` `#puzzle`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (55)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (15)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (56)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (15)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -112,6 +112,7 @@
 - [Nabendu Games](https://www.nabendu.org/games) — Ten 3D browser games on one site, including a castle siege, air combat, rally racing and a zombie shooter. No install or sign-up to play. — `#browser-game` `#webgl` `#threejs`
 - [PlayFind](https://findasmallgametoplay.com/) — Curated collection of free small browser games, playable instantly with no download or sign-up, grouped by categories such as puzzles, relaxing, mouse-only and touch-friendly games. — `#browser-game` `#casual` `#puzzle`
 - [SameRound](https://sameroundgames.com/) — Curated directory of 30 instant-play browser games to play with friends across shared daily challenges, shareable score grids, and live rooms. — `#browser-game` `#daily-games` `#multiplayer`
+- [Sleep Till 7](https://dldlstjq1212-spec.itch.io/sleep-till-7) — Browser survival game: dodge everyday nightmares from 11 PM to 7 AM, with a new boss every hour. Plays with one finger on phones, no install. — `#survival` `#html5` `#browser-game`
 - [Tapipop](https://tapipop.com/) — Warm sunlit instant-play HTML5 browser micro-game arcade featuring physics, daily puzzles, and mobile-first short games. — `#browser-game` `#html5` `#micro-games`
 - [Wonderlings](https://i18n.koudaiclick.com/) — An idle RPG for desktop and mobile browsers. Aim a ball to catch creatures, then put a creature and its evolution on the same team. Play as a guest for free. Beta progress resets at launch. — `#idle` `#creature-collector` `#rpg`
 - [Zeno Craft Arcade 3D](https://zeno-arcade-tma.pages.dev/) — Free browser and Telegram Mini App arcade with 36 handcrafted 3D WebGL mini games, playable instantly with a bilingual English and Chinese interface. — `#browser-game` `#3d` `#webgl`
@@ -328,4 +329,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **176** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **177** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_

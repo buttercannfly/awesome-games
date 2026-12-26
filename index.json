@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 176,
+  "entry_count": 177,
   "updated_at": "2026-12-26",
   "entries": [
     {
@@ -3581,6 +3581,24 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "sleep-till-7",
+      "name": "Sleep Till 7",
+      "url": "https://dldlstjq1212-spec.itch.io/sleep-till-7",
+      "description": "Browser survival game: dodge everyday nightmares from 11 PM to 7 AM, with a new boss every hour. Plays with one finger on phones, no install.",
+      "category": "browser-web-games",
+      "tags": [
+        "survival",
+        "html5",
+        "browser-game",
+        "mobile"
+      ],
+      "affiliation": true,
+      "submitted_by": "dldlstjq1212-spec",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-26"
     },
     {
       "slug": "smuk",
