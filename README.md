@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-174-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-175-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`174` active · `146` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`175` active · `146` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -42,16 +42,16 @@
 
 - [DraftBlind](https://draftblind.com/) — Free daily blind sports draft browser game (NBA 82-0, Soccer 38-0, NFL 17-0) with hidden eras and ratings (??), 5 slots + 1 bench, and an MIT vanilla JS 720-permutation optimal lineup solver. No login, no ads. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/sunrain113/blind-draft-720-solver) · `2026-12-26` · `#daily-game` `#sports` `#puzzle`
 - [Bookillion](https://bookillion.app/) — A daily book trivia game with seven timed prompts. Name a book or character in 25 seconds and earn more points for rarer answers. Includes unlimited practice. — `2026-12-26` · `#trivia` `#books` `#daily`
+- [Lucid Dream Hero](https://play.google.com/store/apps/details?id=com.isleestudio.luciddreamhero) — Free offline action RPG for Android made in Unity by a solo developer with AI tools. Fight 50 bosses such as Monday Morning. Contains ads and in-app purchases. — `2026-12-26` · `#android` `#rpg` `#offline`
 - [Chainlet](https://chainlet.online/) — Free daily browser word-chain game: answer five category prompts where each answer starts with the last letter of the previous one, and rarer answers score higher. No login required; optional one-time Unlimited mode. — `2026-12-25` · `#daily-game` `#word-game` `#trivia`
 - [Kintsugi Sand](https://sand.deepfundai.com/) — Free browser HTML5 falling-sand block puzzle on a 96x144 grid (~131 KiB single file, zero install, zero login, zero cookies). Drop blocks into mineral sand grains and bridge wall-to-wall for Golden Seam clears. Endless and Daily Sand UTC modes. — `2026-12-25` · `#browser-game` `#html5` `#puzzle`
 - [Rune Ricochet](https://rune.deepfundai.com/) — Free single-file HTML5 brick-breaker roguelike (~141 KiB, zero install, zero login, zero cookies). Aim a 2-bounce bank shot, unleash 40+ sub-stepped ricochets, defeat 5 Runic Guardian bosses, and draft 18 forge relics. — `2026-12-25` · `#browser-game` `#html5` `#roguelike`
-- [TrioNine](https://trionine.day/) — Free daily browser word puzzle: sort nine words into three connected groups of three, with hints, explanations, unlimited practice and interactive tutorials. No download or account required. — `2026-12-25` · `#html5` `#browser-game` `#word-puzzle`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (55)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (14)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (1)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (55)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (14)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -255,6 +255,7 @@
 
 ### Other Playable Games & Interactive Toys
 
+- [Lucid Dream Hero](https://play.google.com/store/apps/details?id=com.isleestudio.luciddreamhero) — Free offline action RPG for Android made in Unity by a solo developer with AI tools. Fight 50 bosses such as Monday Morning. Contains ads and in-app purchases. — `#android` `#rpg` `#offline`
 - [SpinWheelSocial](https://spinwheelsocial.com/) — Interactive 3D brass random picker wheel using Web Crypto rejection sampling, procedural Web Audio ratchets, classroom projector mode, and OBS transparency. — `#random-wheel` `#party-games` `#web-audio`
 
 ---
@@ -326,4 +327,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **174** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **175** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
