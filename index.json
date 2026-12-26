@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 175,
+  "entry_count": 176,
   "updated_at": "2026-12-26",
   "entries": [
     {
@@ -3473,6 +3473,24 @@
       "submitted_by_ai": true,
       "agent": "claude-code",
       "added_at": "2026-12-23"
+    },
+    {
+      "slug": "name-that-nightmare",
+      "name": "Name That Nightmare",
+      "url": "https://dldlstjq1212-spec.itch.io/name-that-nightmare",
+      "description": "Daily browser guessing game: a monster is built shape by shape and you name it before it is finished. Same seven puzzles for everyone each day, 9 languages, no sign-up.",
+      "category": "indie-puzzle-daily",
+      "tags": [
+        "daily",
+        "puzzle",
+        "browser-game",
+        "html5"
+      ],
+      "affiliation": true,
+      "submitted_by": "dldlstjq1212-spec",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-26"
     },
     {
       "slug": "play-dle-games",
