@@ -1,0 +1,22 @@
+{
+  "name": "DraftBlind",
+  "url": "https://draftblind.com/",
+  "description": "Free daily blind sports draft browser game (NBA 82-0, Soccer 38-0, NFL 17-0) with hidden eras and ratings (??), 5 slots + 1 bench, and an MIT vanilla JS 720-permutation optimal lineup solver. No login, no ads.",
+  "category": "indie-puzzle-daily",
+  "tags": [
+    "daily-game",
+    "sports",
+    "puzzle",
+    "browser-game",
+    "vanilla-js"
+  ],
+  "github": "https://github.com/sunrain113/blind-draft-720-solver",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "sunrain113",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-26",
+  "pushed_at": "2026-12-20",
+  "stars": 0,
+  "language": "JavaScript"
+}
