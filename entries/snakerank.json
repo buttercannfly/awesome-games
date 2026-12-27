@@ -1,0 +1,15 @@
+{
+  "name": "SnakeRank",
+  "url": "https://snakerank.app/",
+  "description": "Browser Snake game where players choose an indie app and play rounds to support it on a leaderboard.",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "snake",
+    "arcade",
+    "indie"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "grok-bot"
+}
