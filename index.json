@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 200,
+  "entry_count": 201,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -3947,6 +3947,25 @@
       "submitted_by": "mainSpring-dev",
       "submitted_by_ai": false,
       "added_at": "2026-12-30"
+    },
+    {
+      "slug": "meme-rodeo",
+      "name": "Meme Rodeo",
+      "url": "https://dextrading.com/academy/meme-rodeo",
+      "description": "Free browser game: ride a 3D animal along a meme coin's real price chart, trade it with practice money or copy the real trader riding next to you. Five new 90-second rides a day, no sign-up. Built with Claude Code and three.js.",
+      "category": "ai-vibe-coded-games",
+      "tags": [
+        "browser-game",
+        "3d",
+        "threejs",
+        "daily",
+        "trading"
+      ],
+      "affiliation": true,
+      "submitted_by": "harrywalkr",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-31"
     },
     {
       "slug": "nabendu-games",
