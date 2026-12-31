@@ -1,0 +1,15 @@
+{
+  "name": "RepoQuest",
+  "url": "https://metraflaxtech-png.github.io/repoquest/",
+  "description": "Browser game that turns a public GitHub repository into a walkable pixel-art map of its main files, with districts and links between files.",
+  "category": "browser-web-games",
+  "tags": [
+    "html5",
+    "browser-game",
+    "open-source",
+    "github"
+  ],
+  "github": "https://github.com/metraflaxtech-png/repoquest",
+  "license": "MIT",
+  "affiliation": true
+}
