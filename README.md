@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-202-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-203-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`202` active · `150` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`203` active · `150` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -52,14 +52,14 @@
 - [Dice Party Royale](https://diceparty.eu/play/?utm_campaign=gh_awesomegames) — Free online dice board game for 2 to 4 players in the browser: private rooms by link, play as a guest, 34 languages, optional shop. Built with Claude Code. — `2026-12-31` · `#multiplayer` `#board-game` `#dice`
 - [Games Like Krillion](https://gameslikekrillion.me/) — Free browser trivia hub with 30 short games, led by a daily 7-prompt rare-answer quiz where rarer correct answers score higher. — `2026-12-31` · `#trivia` `#daily-game` `#word-puzzle`
 - [Meme Rodeo](https://dextrading.com/academy/meme-rodeo) — Free browser game: ride a 3D animal along a meme coin's real price chart, trade it with practice money or copy the real trader riding next to you. Five new 90-second rides a day, no sign-up. Built with Claude Code and three.js. — `2026-12-31` · `#browser-game` `#3d` `#threejs`
+- [Splitpush.io](https://splitpush.io/) — Free 2v2 browser MOBA with two lanes. Invite a teammate by link or join solo. Earn gold to evolve your character, take down four towers and destroy the enemy core. Bots fill open spots. — `2026-12-31` · `#moba` `#2v2` `#browser-game`
 - [Deep-seated Signal](https://deep-seated-signal.online/?utm_source=awesome_games&utm_medium=directory&utm_campaign=coop_playtest) — Free browser mining game for solo play or online co-op with up to eight players. Dig steps to return with ore, upgrade equipment, and compete on a depth leaderboard. — `2026-12-30` · `#browser-game` `#multiplayer` `#indie`
-- [Lantern Dynasty](https://lanterndynasty.com/play/?utm_source=awesome_games&utm_medium=directory&utm_campaign=browser_launch&go=1&realm=jade-dragon-eu) — Online action RPG for desktop browsers. Choose from seven schools and hunt in parties of up to five. Guest play through January 6, 2027 at 09:00 UTC. Ages 16+. Optional purchases include randomized items. — `2026-12-30` · `#mmorpg` `#multiplayer` `#browser-game`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (65)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (27)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (24)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (20)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (65)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (27)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (24)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (21)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -218,6 +218,7 @@
 - [Deep-seated Signal](https://deep-seated-signal.online/?utm_source=awesome_games&utm_medium=directory&utm_campaign=coop_playtest) — Free browser mining game for solo play or online co-op with up to eight players. Dig steps to return with ore, upgrade equipment, and compete on a depth leaderboard. — `#browser-game` `#multiplayer` `#indie`
 - [Dice Party Royale](https://diceparty.eu/play/?utm_campaign=gh_awesomegames) — Free online dice board game for 2 to 4 players in the browser: private rooms by link, play as a guest, 34 languages, optional shop. Built with Claude Code. — `#multiplayer` `#board-game` `#dice`
 - [Dust Circuit](https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&utm_medium=referral&utm_campaign=browser) — Isometric armed racing game with rockets, mines and power boxes: a long campaign, Battle Royale, Knockout and online rooms with friends or bots. Plays in the browser with no sign-up. — `#browser-game` `#racing` `#multiplayer`
+- [Splitpush.io](https://splitpush.io/) — Free 2v2 browser MOBA with two lanes. Invite a teammate by link or join solo. Earn gold to evolve your character, take down four towers and destroy the enemy core. Bots fill open spots. — `#moba` `#2v2` `#browser-game`
 - [World Mog Battle](https://worldmogbattle.pages.dev/) — Browser game where every country competes with its players' selfies, rated on-device. Every 12 hours the weakest country falls and is annexed by a neighbour. — `#browser-game` `#multiplayer` `#mog`
 
 ### Terminal, CLI & Retro Games
@@ -362,4 +363,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **202** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **203** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_

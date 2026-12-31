@@ -1,0 +1,18 @@
+{
+  "name": "Splitpush.io",
+  "url": "https://splitpush.io/",
+  "description": "Free 2v2 browser MOBA with two lanes. Invite a teammate by link or join solo. Earn gold to evolve your character, take down four towers and destroy the enemy core. Bots fill open spots.",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "moba",
+    "2v2",
+    "browser-game",
+    "multiplayer",
+    "io-game"
+  ],
+  "affiliation": true,
+  "submitted_by": "catoenm",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-31"
+}
