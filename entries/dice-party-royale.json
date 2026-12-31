@@ -1,0 +1,17 @@
+{
+  "name": "Dice Party Royale",
+  "url": "https://diceparty.eu/play/?utm_campaign=gh_awesomegames",
+  "description": "Free online dice board game for 2 to 4 players in the browser: private rooms by link, play as a guest, 34 languages, optional shop. Built with Claude Code.",
+  "category": "multiplayer-io-games",
+  "tags": [
+    "multiplayer",
+    "board-game",
+    "dice",
+    "browser"
+  ],
+  "affiliation": true,
+  "submitted_by": "emineemrs94",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-31"
+}

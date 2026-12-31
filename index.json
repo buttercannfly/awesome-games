@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 199,
+  "entry_count": 200,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -3665,6 +3665,24 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-30"
+    },
+    {
+      "slug": "dice-party-royale",
+      "name": "Dice Party Royale",
+      "url": "https://diceparty.eu/play/?utm_campaign=gh_awesomegames",
+      "description": "Free online dice board game for 2 to 4 players in the browser: private rooms by link, play as a guest, 34 languages, optional shop. Built with Claude Code.",
+      "category": "multiplayer-io-games",
+      "tags": [
+        "multiplayer",
+        "board-game",
+        "dice",
+        "browser"
+      ],
+      "affiliation": true,
+      "submitted_by": "emineemrs94",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-31"
     },
     {
       "slug": "died-here-the-shifting-hall",
