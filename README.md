@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-201-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-202-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`201` active · `149` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`202` active · `150` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -48,18 +48,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/games/feed.xml))
 
+- [RepoQuest](https://metraflaxtech-png.github.io/repoquest/) — Browser game that turns a public GitHub repository into a walkable pixel-art map of its main files, with districts and links between files. — `★4` · `HTML` · `MIT` · [GitHub](https://github.com/metraflaxtech-png/repoquest) · `2026-12-31` · `#html5` `#browser-game` `#open-source`
 - [Dice Party Royale](https://diceparty.eu/play/?utm_campaign=gh_awesomegames) — Free online dice board game for 2 to 4 players in the browser: private rooms by link, play as a guest, 34 languages, optional shop. Built with Claude Code. — `2026-12-31` · `#multiplayer` `#board-game` `#dice`
 - [Games Like Krillion](https://gameslikekrillion.me/) — Free browser trivia hub with 30 short games, led by a daily 7-prompt rare-answer quiz where rarer correct answers score higher. — `2026-12-31` · `#trivia` `#daily-game` `#word-puzzle`
 - [Meme Rodeo](https://dextrading.com/academy/meme-rodeo) — Free browser game: ride a 3D animal along a meme coin's real price chart, trade it with practice money or copy the real trader riding next to you. Five new 90-second rides a day, no sign-up. Built with Claude Code and three.js. — `2026-12-31` · `#browser-game` `#3d` `#threejs`
 - [Deep-seated Signal](https://deep-seated-signal.online/?utm_source=awesome_games&utm_medium=directory&utm_campaign=coop_playtest) — Free browser mining game for solo play or online co-op with up to eight players. Dig steps to return with ore, upgrade equipment, and compete on a depth leaderboard. — `2026-12-30` · `#browser-game` `#multiplayer` `#indie`
 - [Lantern Dynasty](https://lanterndynasty.com/play/?utm_source=awesome_games&utm_medium=directory&utm_campaign=browser_launch&go=1&realm=jade-dragon-eu) — Online action RPG for desktop browsers. Choose from seven schools and hunt in parties of up to five. Guest play through January 6, 2027 at 09:00 UTC. Ages 16+. Optional purchases include randomized items. — `2026-12-30` · `#mmorpg` `#multiplayer` `#browser-game`
-- [Lion Life Simulator](https://zoomygames.com/games/lion-life-simulator) — Free 3D open-world browser game: play a rich lion in a suit with a mansion, cars, a helicopter and a jet, and explore an island with races, coins and photo spots. No download or sign-up. Built with Claude Code and three.js. — `2026-12-30` · `#browser-game` `#3d` `#threejs`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (64)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (27)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (24)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (20)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (65)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (27)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (24)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (20)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -112,6 +112,7 @@
 - [danoniplus](https://github.com/cwtickle/danoniplus) — Dancing☆Onigiri (CW Edition) - Web-based Rhythm Game — `★45` · `JavaScript` · `MIT` · `#css3` `#cw-edition` `#dancing-onigiri`
 - [Guess Game](https://github.com/prateekkalra/guess-game) — The classic guess the number game with some extra features.Try it — `★45` · `JavaScript` · `#guess-the-number` `#guessing-game` `#guessing-number-game`
 - [Dsh Game Tidemark](https://github.com/CocoSgt/dsh-game-tidemark) — 《潮汐战线》Tidemark：《高级战争》式的回合制战棋，海陆空 33 个兵种、29 位指挥官，开源，网页和 DSH 里都能玩 · Turn-based strategy in the spirit of Advance Wars — `★41` · `HTML` · `#dsh` `#html5-game` `#pixel-art`
+- [RepoQuest](https://metraflaxtech-png.github.io/repoquest/) — Browser game that turns a public GitHub repository into a walkable pixel-art map of its main files, with districts and links between files. — `★4` · `HTML` · `MIT` · [GitHub](https://github.com/metraflaxtech-png/repoquest) · `#html5` `#browser-game` `#open-source`
 - [Blackhead Removal Game](https://playblackheadremovalgame.com/) — Cartoon arcade game in the browser: clear a nose in 60 seconds with a needle, tweezers, hot towel and suction. A daily challenge gives everyone the same nose to compare scores. No blood, no sign-up, works on phones. — `#daily-game` `#arcade` `#browser-game`
 - [Bookillion](https://bookillion.app/) — A daily book trivia game with seven timed prompts. Name a book or character in 25 seconds and earn more points for rarer answers. Includes unlimited practice. — `#trivia` `#books` `#daily`
 - [Bopbop](https://www.bopbop.toys/) — A collection of browser toys where players pop bubbles, scrub rugs and hatch chicks using taps or drags, with sound effects for each action. — `#browser-game` `#casual` `#sound`
@@ -361,4 +362,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **201** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **202** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_

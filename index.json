@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 201,
+  "entry_count": 202,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -3352,6 +3352,28 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "repoquest",
+      "name": "RepoQuest",
+      "url": "https://metraflaxtech-png.github.io/repoquest/",
+      "description": "Browser game that turns a public GitHub repository into a walkable pixel-art map of its main files, with districts and links between files.",
+      "category": "browser-web-games",
+      "tags": [
+        "html5",
+        "browser-game",
+        "open-source",
+        "github"
+      ],
+      "github": "https://github.com/metraflaxtech-png/repoquest",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "metraflaxtech-png",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-31",
+      "pushed_at": "2026-12-31",
+      "stars": 4,
+      "language": "HTML"
     },
     {
       "slug": "celery-leaf-lab-18",
