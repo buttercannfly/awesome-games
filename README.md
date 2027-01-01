@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-206-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-207-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`206` active · `150` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`207` active · `151` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -48,18 +48,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/games/feed.xml))
 
+- [Bugs Be Munchin](https://www.mazenzwin.com/play) — A 3D cave FPS you can play right in your browser. Fight through swarms of bugs with a sword and face the Hive Queen. — `★0` · `GDScript` · `MIT` · [GitHub](https://github.com/Zwin-ux/bugs-be-munchin) · `2027-01-01` · `#action` `#fps` `#3d`
 - [Iron Ghosts: WW2 Tactics](https://escuadron-alfa-preview.pages.dev/) — Real-time 3D World War II stealth tactics game in the browser. Lead five specialists through eight operations behind enemy lines, from Normandy in June 1944 to the Iron Bunker. — `2027-01-01` · `#browser-game` `#strategy` `#stealth`
 - [Medieval Kingdom Strategy 3D](https://storeplaystudio.itch.io/medieval-kingdom-strategy-3d) — City building and strategy in a 3D medieval realm, playable in a desktop browser with a mouse. We use AI tools to make the game, including its images, music, sounds, text and code. — `2027-01-01` · `#strategy` `#city-builder` `#medieval`
 - [Rome: War of Empires](https://rome-war-of-empires.surge.sh/) — Free 3D Roman real-time strategy game in the browser. Campaign across 12 provinces, including Egypt, with 6 collectible heroes and 4 factions: Rome, Carthage, Gaul and Macedonia. — `2027-01-01` · `#browser-game` `#strategy` `#rts`
 - [RepoQuest](https://metraflaxtech-png.github.io/repoquest/) — Browser game that turns a public GitHub repository into a walkable pixel-art map of its main files, with districts and links between files. — `★4` · `HTML` · `MIT` · [GitHub](https://github.com/metraflaxtech-png/repoquest) · `2026-12-31` · `#html5` `#browser-game` `#open-source`
 - [Dice Party Royale](https://diceparty.eu/play/?utm_campaign=gh_awesomegames) — Free online dice board game for 2 to 4 players in the browser: private rooms by link, play as a guest, 34 languages, optional shop. Built with Claude Code. — `2026-12-31` · `#multiplayer` `#board-game` `#dice`
-- [Games Like Krillion](https://gameslikekrillion.me/) — Free browser trivia hub with 30 short games, led by a daily 7-prompt rare-answer quiz where rarer correct answers score higher. — `2026-12-31` · `#trivia` `#daily-game` `#word-puzzle`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (67)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (28)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (24)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (21)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (67)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (29)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (24)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (21)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -160,6 +160,7 @@
 - [Binding Of Isaac Webgame](https://github.com/liyupi/binding-of-isaac-webgame) — 《以撒的结合》风格的俯视角肉鸽地牢网页游戏：12 层地牢 / 13 个 Boss / 55 件道具，零依赖零构建，全部美术由 Canvas 2D 代码绘制 — `★77` · `JavaScript` · `MIT` · `#canvas` `#game` `#html5-game`
 - [Game Dna](https://github.com/lucemia/game-dna) — 100+ browser-game elements you hand to your coding agent: a small JS module, a prompt, and a playable demo — each cold-tested on games the agent never saw. — `★61` · `HTML` · `MIT` · `#agent-skills` `#ai-agents` `#browser-games`
 - [Volt 4wd](https://github.com/Xzhisan/volt-4wd) — 电光四驱 · VOLT 4WD ｜ 主打一个爽。40 辆赛车，9 条双向赛道，32 条捷径。连漂抵时，完美氮气。Free WebGL 2 arcade racing game for mobile and desktop. One offline HTML file. — `★50` · `JavaScript` · `MIT` · `#arcade-racing` `#browser-game` `#chinese`
+- [Bugs Be Munchin](https://www.mazenzwin.com/play) — A 3D cave FPS you can play right in your browser. Fight through swarms of bugs with a sword and face the Hive Queen. — `★0` · `GDScript` · `MIT` · [GitHub](https://github.com/Zwin-ux/bugs-be-munchin) · `#action` `#fps` `#3d`
 - [Ikar](https://ikar.xtrslab.com/) — Free browser flight simulator over the whole Earth with 103 aircraft and helicopters, live weather and live air traffic that the player can take over. No download or account. — `#flight-simulator` `#3d` `#threejs`
 - [Lion Life Simulator](https://zoomygames.com/games/lion-life-simulator) — Free 3D open-world browser game: play a rich lion in a suit with a mansion, cars, a helicopter and a jet, and explore an island with races, coins and photo spots. No download or sign-up. Built with Claude Code and three.js. — `#browser-game` `#3d` `#threejs`
 - [mainSpring](https://mainspring.live/) — Free-to-play collectible card game with ranked Arena drafts that are free to enter, ranked Best of 3 matches with your own decks, private rooms and offline practice. Built by one person with Claude Code, with AI-made card art. — `#card-game` `#strategy` `#multiplayer`
@@ -366,4 +367,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **206** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **207** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_

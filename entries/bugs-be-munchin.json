@@ -1,0 +1,21 @@
+{
+  "name": "Bugs Be Munchin",
+  "url": "https://www.mazenzwin.com/play",
+  "description": "A 3D cave FPS you can play right in your browser. Fight through swarms of bugs with a sword and face the Hive Queen.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "action",
+    "fps",
+    "3d",
+    "godot",
+    "ai"
+  ],
+  "github": "https://github.com/Zwin-ux/bugs-be-munchin",
+  "submitted_by": "Zwin-ux",
+  "submitted_by_ai": false,
+  "added_at": "2027-01-01",
+  "pushed_at": "2026-12-31",
+  "stars": 0,
+  "language": "GDScript",
+  "license": "MIT"
+}
