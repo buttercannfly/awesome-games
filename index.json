@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 205,
+  "entry_count": 206,
   "updated_at": "2027-01-01",
   "entries": [
     {
@@ -3818,6 +3818,24 @@
       "agent": "claude",
       "added_at": "2026-12-24",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "iron-ghosts-ww2-tactics",
+      "name": "Iron Ghosts: WW2 Tactics",
+      "url": "https://escuadron-alfa-preview.pages.dev/",
+      "description": "Real-time 3D World War II stealth tactics game in the browser. Lead five specialists through eight operations behind enemy lines, from Normandy in June 1944 to the Iron Bunker.",
+      "category": "browser-web-games",
+      "tags": [
+        "browser-game",
+        "strategy",
+        "stealth",
+        "tactics",
+        "3d"
+      ],
+      "affiliation": true,
+      "submitted_by": "gameplayzone-es",
+      "submitted_by_ai": false,
+      "added_at": "2027-01-01"
     },
     {
       "slug": "kintsugi-sand",

@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-205-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-206-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`205` active · `150` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`206` active · `150` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -48,18 +48,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/games/feed.xml))
 
+- [Iron Ghosts: WW2 Tactics](https://escuadron-alfa-preview.pages.dev/) — Real-time 3D World War II stealth tactics game in the browser. Lead five specialists through eight operations behind enemy lines, from Normandy in June 1944 to the Iron Bunker. — `2027-01-01` · `#browser-game` `#strategy` `#stealth`
 - [Medieval Kingdom Strategy 3D](https://storeplaystudio.itch.io/medieval-kingdom-strategy-3d) — City building and strategy in a 3D medieval realm, playable in a desktop browser with a mouse. We use AI tools to make the game, including its images, music, sounds, text and code. — `2027-01-01` · `#strategy` `#city-builder` `#medieval`
 - [Rome: War of Empires](https://rome-war-of-empires.surge.sh/) — Free 3D Roman real-time strategy game in the browser. Campaign across 12 provinces, including Egypt, with 6 collectible heroes and 4 factions: Rome, Carthage, Gaul and Macedonia. — `2027-01-01` · `#browser-game` `#strategy` `#rts`
 - [RepoQuest](https://metraflaxtech-png.github.io/repoquest/) — Browser game that turns a public GitHub repository into a walkable pixel-art map of its main files, with districts and links between files. — `★4` · `HTML` · `MIT` · [GitHub](https://github.com/metraflaxtech-png/repoquest) · `2026-12-31` · `#html5` `#browser-game` `#open-source`
 - [Dice Party Royale](https://diceparty.eu/play/?utm_campaign=gh_awesomegames) — Free online dice board game for 2 to 4 players in the browser: private rooms by link, play as a guest, 34 languages, optional shop. Built with Claude Code. — `2026-12-31` · `#multiplayer` `#board-game` `#dice`
 - [Games Like Krillion](https://gameslikekrillion.me/) — Free browser trivia hub with 30 short games, led by a daily 7-prompt rare-answer quiz where rarer correct answers score higher. — `2026-12-31` · `#trivia` `#daily-game` `#word-puzzle`
-- [Meme Rodeo](https://dextrading.com/academy/meme-rodeo) — Free browser game: ride a 3D animal along a meme coin's real price chart, trade it with practice money or copy the real trader riding next to you. Five new 90-second rides a day, no sign-up. Built with Claude Code and three.js. — `2026-12-31` · `#browser-game` `#3d` `#threejs`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (66)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (28)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (24)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (21)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (67)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (28)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (24)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (21)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -118,6 +118,7 @@
 - [Bopbop](https://www.bopbop.toys/) — A collection of browser toys where players pop bubbles, scrub rugs and hatch chicks using taps or drags, with sound effects for each action. — `#browser-game` `#casual` `#sound`
 - [Died Here: The Shifting Hall](https://diedhere-ak6.pages.dev/play) — Cross a haunted hallway three times. A ghost repeats your last escape, but the gaps in the floor move. Try to collect a star on each pass using touch controls or a keyboard. — `#platformer` `#html5` `#ghost-replay`
 - [FinnBots Games](https://finnstergram.com/games/?from=site-bcanfly) — Original robot-themed browser games and daily puzzles: words, numbers, maps, logic and arcade. Free to play with no sign-up or adverts; some games have an optional paid ranked mode for adults. — `#html5` `#browser-game` `#daily`
+- [Iron Ghosts: WW2 Tactics](https://escuadron-alfa-preview.pages.dev/) — Real-time 3D World War II stealth tactics game in the browser. Lead five specialists through eight operations behind enemy lines, from Normandy in June 1944 to the Iron Bunker. — `#browser-game` `#strategy` `#stealth`
 - [Lantern Dynasty](https://lanterndynasty.com/play/?utm_source=awesome_games&utm_medium=directory&utm_campaign=browser_launch&go=1&realm=jade-dragon-eu) — Online action RPG for desktop browsers. Choose from seven schools and hunt in parties of up to five. Guest play through January 6, 2027 at 09:00 UTC. Ages 16+. Optional purchases include randomized items. — `#mmorpg` `#multiplayer` `#browser-game`
 - [Little Game Hall](https://littlegamehall.com/) — Small browser games by indie makers: puzzle, arcade and board games. No download or sign-up, on phone or computer. Five languages, and every game page names its author. — `#browser-game` `#html5` `#puzzle`
 - [Magestican Studios: Games for Kids by Age](https://magesticanstudios.com/games-for-kids.html) — Free browser games for kids, sorted by age: 3 to 5, 6 to 8 and 9 to 12. No ads, no sign-up, nothing to download. Made for my own family. — `#kids` `#family` `#html5`
@@ -365,4 +366,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **205** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **206** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
