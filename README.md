@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-204-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-205-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`204` active · `150` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`205` active · `150` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -49,17 +49,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/games/feed.xml))
 
 - [Medieval Kingdom Strategy 3D](https://storeplaystudio.itch.io/medieval-kingdom-strategy-3d) — City building and strategy in a 3D medieval realm, playable in a desktop browser with a mouse. We use AI tools to make the game, including its images, music, sounds, text and code. — `2027-01-01` · `#strategy` `#city-builder` `#medieval`
+- [Rome: War of Empires](https://rome-war-of-empires.surge.sh/) — Free 3D Roman real-time strategy game in the browser. Campaign across 12 provinces, including Egypt, with 6 collectible heroes and 4 factions: Rome, Carthage, Gaul and Macedonia. — `2027-01-01` · `#browser-game` `#strategy` `#rts`
 - [RepoQuest](https://metraflaxtech-png.github.io/repoquest/) — Browser game that turns a public GitHub repository into a walkable pixel-art map of its main files, with districts and links between files. — `★4` · `HTML` · `MIT` · [GitHub](https://github.com/metraflaxtech-png/repoquest) · `2026-12-31` · `#html5` `#browser-game` `#open-source`
 - [Dice Party Royale](https://diceparty.eu/play/?utm_campaign=gh_awesomegames) — Free online dice board game for 2 to 4 players in the browser: private rooms by link, play as a guest, 34 languages, optional shop. Built with Claude Code. — `2026-12-31` · `#multiplayer` `#board-game` `#dice`
 - [Games Like Krillion](https://gameslikekrillion.me/) — Free browser trivia hub with 30 short games, led by a daily 7-prompt rare-answer quiz where rarer correct answers score higher. — `2026-12-31` · `#trivia` `#daily-game` `#word-puzzle`
 - [Meme Rodeo](https://dextrading.com/academy/meme-rodeo) — Free browser game: ride a 3D animal along a meme coin's real price chart, trade it with practice money or copy the real trader riding next to you. Five new 90-second rides a day, no sign-up. Built with Claude Code and three.js. — `2026-12-31` · `#browser-game` `#3d` `#threejs`
-- [Splitpush.io](https://splitpush.io/) — Free 2v2 browser MOBA with two lanes. Invite a teammate by link or join solo. Earn gold to evolve your character, take down four towers and destroy the enemy core. Bots fill open spots. — `2026-12-31` · `#moba` `#2v2` `#browser-game`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (65)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (28)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (24)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (21)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (66)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (28)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (24)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (21)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -124,6 +124,7 @@
 - [Nabendu Games](https://www.nabendu.org/games) — Ten 3D browser games on one site, including a castle siege, air combat, rally racing and a zombie shooter. No install or sign-up to play. — `#browser-game` `#webgl` `#threejs`
 - [Pass the Fire: Chaharshanbe Suri](https://haftseentable.com/chaharshanbe-suri) — Free browser game about the Persian fire-jumping night: write a worry, burn it, leap over the flames, then pass your fire to friends by link. Your fire changes as the chain grows. English and Persian, no sign-up. — `#html5` `#browser-game` `#nowruz`
 - [PlayFind](https://findasmallgametoplay.com/) — Curated collection of free small browser games, playable instantly with no download or sign-up, grouped by categories such as puzzles, relaxing, mouse-only and touch-friendly games. — `#browser-game` `#casual` `#puzzle`
+- [Rome: War of Empires](https://rome-war-of-empires.surge.sh/) — Free 3D Roman real-time strategy game in the browser. Campaign across 12 provinces, including Egypt, with 6 collectible heroes and 4 factions: Rome, Carthage, Gaul and Macedonia. — `#browser-game` `#strategy` `#rts`
 - [SameRound](https://sameroundgames.com/) — Curated directory of 30 instant-play browser games to play with friends across shared daily challenges, shareable score grids, and live rooms. — `#browser-game` `#daily-games` `#multiplayer`
 - [Second Crown](https://looparcade.app/play/second-crown/) — Real-time browser strategy game where players send fleets between planets against three rival empires. Hold five planets for ten seconds to win the opening mission. Includes 12 campaign chapters and quick matches. — `#browser-game` `#strategy` `#rts`
 - [Sleep Till 7](https://dldlstjq1212-spec.itch.io/sleep-till-7) — Browser survival game: dodge everyday nightmares from 11 PM to 7 AM, with a new boss every hour. Plays with one finger on phones, no install. — `#survival` `#html5` `#browser-game`
@@ -364,4 +365,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **204** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **205** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
