@@ -111,8 +111,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 203,
-  "updated_at": "2026-12-31",
+  "entry_count": 204,
+  "updated_at": "2027-01-01",
   "entries": [
     {
       "slug": "godot",
@@ -3969,6 +3969,25 @@
       "submitted_by": "mainSpring-dev",
       "submitted_by_ai": false,
       "added_at": "2026-12-30"
+    },
+    {
+      "slug": "medieval-kingdom-strategy-3d",
+      "name": "Medieval Kingdom Strategy 3D",
+      "url": "https://storeplaystudio.itch.io/medieval-kingdom-strategy-3d",
+      "description": "City building and strategy in a 3D medieval realm, playable in a desktop browser with a mouse. We use AI tools to make the game, including its images, music, sounds, text and code.",
+      "category": "ai-vibe-coded-games",
+      "tags": [
+        "strategy",
+        "city-builder",
+        "medieval",
+        "3d",
+        "godot"
+      ],
+      "affiliation": true,
+      "submitted_by": "storeplaystudio",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2027-01-01"
     },
     {
       "slug": "meme-rodeo",
