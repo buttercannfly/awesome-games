@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-207-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-208-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`207` active · `151` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`208` active · `151` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -52,14 +52,14 @@
 - [Iron Ghosts: WW2 Tactics](https://escuadron-alfa-preview.pages.dev/) — Real-time 3D World War II stealth tactics game in the browser. Lead five specialists through eight operations behind enemy lines, from Normandy in June 1944 to the Iron Bunker. — `2027-01-01` · `#browser-game` `#strategy` `#stealth`
 - [Medieval Kingdom Strategy 3D](https://storeplaystudio.itch.io/medieval-kingdom-strategy-3d) — City building and strategy in a 3D medieval realm, playable in a desktop browser with a mouse. We use AI tools to make the game, including its images, music, sounds, text and code. — `2027-01-01` · `#strategy` `#city-builder` `#medieval`
 - [Rome: War of Empires](https://rome-war-of-empires.surge.sh/) — Free 3D Roman real-time strategy game in the browser. Campaign across 12 provinces, including Egypt, with 6 collectible heroes and 4 factions: Rome, Carthage, Gaul and Macedonia. — `2027-01-01` · `#browser-game` `#strategy` `#rts`
+- [Wherele](https://wherele.com/?utm_source=buttercannfly_games) — Free daily browser audio and language-guessing game with a 5-stop World Tour across 100+ world languages and regional accents, supporting 18 UI languages with zero sign-up. — `2027-01-01` · `#daily` `#browser-game` `#languages`
 - [RepoQuest](https://metraflaxtech-png.github.io/repoquest/) — Browser game that turns a public GitHub repository into a walkable pixel-art map of its main files, with districts and links between files. — `★4` · `HTML` · `MIT` · [GitHub](https://github.com/metraflaxtech-png/repoquest) · `2026-12-31` · `#html5` `#browser-game` `#open-source`
-- [Dice Party Royale](https://diceparty.eu/play/?utm_campaign=gh_awesomegames) — Free online dice board game for 2 to 4 players in the browser: private rooms by link, play as a guest, 34 languages, optional shop. Built with Claude Code. — `2026-12-31` · `#multiplayer` `#board-game` `#dice`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (67)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (29)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (24)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (21)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (67)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (29)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (25)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (21)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -194,6 +194,7 @@
 - [SORTBOT](https://sortbot.finnstergram.com/?from=site-bcanfly) — Daily sorting puzzle: five trays of jumbled robot parts, one kind to end up in each. Every board has a proven shortest solution to match. Free, no sign-up, works on phone, tablet and laptop. — `#html5` `#daily` `#puzzle`
 - [Sundial Strait](https://lz020316.github.io/sundial-strait/#daily) — Sail every ferry route once and finish at the lighthouse. Each crossing switches day and night, changing which routes are open. A new puzzle appears at midnight UTC, with 18 practice charts available anytime. — `#logic-puzzle` `#html5` `#daily`
 - [TrioNine](https://trionine.day/) — Free daily browser word puzzle: sort nine words into three connected groups of three, with hints, explanations, unlimited practice and interactive tutorials. No download or account required. — `#html5` `#browser-game` `#word-puzzle`
+- [Wherele](https://wherele.com/?utm_source=buttercannfly_games) — Free daily browser audio and language-guessing game with a 5-stop World Tour across 100+ world languages and regional accents, supporting 18 UI languages with zero sign-up. — `#daily` `#browser-game` `#languages`
 - [WordJump](https://wordjump.fun/) — A free daily word ladder game: change one letter at a time to climb from the start word to the target word, with unlimited practice, a word ladder solver and printable worksheets. Made by the game's creator, prepared with AI assistance. — `#word-game` `#daily-puzzle` `#word-ladder`
 
 ### Open-Source Native & PC Games
@@ -367,4 +368,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **207** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **208** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_

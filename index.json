@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 207,
+  "entry_count": 208,
   "updated_at": "2027-01-01",
   "entries": [
     {
@@ -4477,6 +4477,24 @@
       "submitted_by": "Goople95",
       "submitted_by_ai": false,
       "added_at": "2026-12-30"
+    },
+    {
+      "slug": "wherele",
+      "name": "Wherele",
+      "url": "https://wherele.com/?utm_source=buttercannfly_games",
+      "description": "Free daily browser audio and language-guessing game with a 5-stop World Tour across 100+ world languages and regional accents, supporting 18 UI languages with zero sign-up.",
+      "category": "indie-puzzle-daily",
+      "tags": [
+        "daily",
+        "browser-game",
+        "languages",
+        "geography",
+        "indie"
+      ],
+      "affiliation": true,
+      "submitted_by": "Goople95",
+      "submitted_by_ai": false,
+      "added_at": "2027-01-01"
     },
     {
       "slug": "wonderlings",
