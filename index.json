@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 210,
+  "entry_count": 211,
   "updated_at": "2027-01-02",
   "entries": [
     {
@@ -3837,6 +3837,23 @@
       "submitted_by_ai": true,
       "agent": "claude-code",
       "added_at": "2026-12-31"
+    },
+    {
+      "slug": "golmat",
+      "name": "Golmat",
+      "url": "https://golmat.lol/",
+      "description": "Chess with standard rules and a football theme, made for children aged 5 to 12 who are learning. Six piece lessons, mate puzzles, a league and a cup. Free in the browser, no sign-up. English and Turkish.",
+      "category": "browser-web-games",
+      "tags": [
+        "chess",
+        "kids",
+        "educational",
+        "html5"
+      ],
+      "submitted_by": "kerembasbug",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2027-01-02"
     },
     {
       "slug": "ikar",
