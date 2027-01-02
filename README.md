@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-208-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-209-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`208` active · `151` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`209` active · `151` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -48,18 +48,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/games/feed.xml))
 
+- [MEGAGOL](https://megagol.net/en/) — Top-down arcade football in the browser. Play the computer, two players on one keyboard, or online 1v1 (beta). Seasons, cups and a daily match with 238 clubs in 14 leagues. Free, no download. English and Turkish. — `2027-01-02` · `#football` `#arcade` `#multiplayer`
 - [Bugs Be Munchin](https://www.mazenzwin.com/play) — A 3D cave FPS you can play right in your browser. Fight through swarms of bugs with a sword and face the Hive Queen. — `★0` · `GDScript` · `MIT` · [GitHub](https://github.com/Zwin-ux/bugs-be-munchin) · `2027-01-01` · `#action` `#fps` `#3d`
 - [Iron Ghosts: WW2 Tactics](https://escuadron-alfa-preview.pages.dev/) — Real-time 3D World War II stealth tactics game in the browser. Lead five specialists through eight operations behind enemy lines, from Normandy in June 1944 to the Iron Bunker. — `2027-01-01` · `#browser-game` `#strategy` `#stealth`
 - [Medieval Kingdom Strategy 3D](https://storeplaystudio.itch.io/medieval-kingdom-strategy-3d) — City building and strategy in a 3D medieval realm, playable in a desktop browser with a mouse. We use AI tools to make the game, including its images, music, sounds, text and code. — `2027-01-01` · `#strategy` `#city-builder` `#medieval`
 - [Rome: War of Empires](https://rome-war-of-empires.surge.sh/) — Free 3D Roman real-time strategy game in the browser. Campaign across 12 provinces, including Egypt, with 6 collectible heroes and 4 factions: Rome, Carthage, Gaul and Macedonia. — `2027-01-01` · `#browser-game` `#strategy` `#rts`
 - [Wherele](https://wherele.com/?utm_source=buttercannfly_games) — Free daily browser audio and language-guessing game with a 5-stop World Tour across 100+ world languages and regional accents, supporting 18 UI languages with zero sign-up. — `2027-01-01` · `#daily` `#browser-game` `#languages`
-- [RepoQuest](https://metraflaxtech-png.github.io/repoquest/) — Browser game that turns a public GitHub repository into a walkable pixel-art map of its main files, with districts and links between files. — `★4` · `HTML` · `MIT` · [GitHub](https://github.com/metraflaxtech-png/repoquest) · `2026-12-31` · `#html5` `#browser-game` `#open-source`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (67)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (29)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (25)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (21)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (67)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (29)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (25)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (22)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -223,6 +223,7 @@
 - [Deep-seated Signal](https://deep-seated-signal.online/?utm_source=awesome_games&utm_medium=directory&utm_campaign=coop_playtest) — Free browser mining game for solo play or online co-op with up to eight players. Dig steps to return with ore, upgrade equipment, and compete on a depth leaderboard. — `#browser-game` `#multiplayer` `#indie`
 - [Dice Party Royale](https://diceparty.eu/play/?utm_campaign=gh_awesomegames) — Free online dice board game for 2 to 4 players in the browser: private rooms by link, play as a guest, 34 languages, optional shop. Built with Claude Code. — `#multiplayer` `#board-game` `#dice`
 - [Dust Circuit](https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&utm_medium=referral&utm_campaign=browser) — Isometric armed racing game with rockets, mines and power boxes: a long campaign, Battle Royale, Knockout and online rooms with friends or bots. Plays in the browser with no sign-up. — `#browser-game` `#racing` `#multiplayer`
+- [MEGAGOL](https://megagol.net/en/) — Top-down arcade football in the browser. Play the computer, two players on one keyboard, or online 1v1 (beta). Seasons, cups and a daily match with 238 clubs in 14 leagues. Free, no download. English and Turkish. — `#football` `#arcade` `#multiplayer`
 - [Splitpush.io](https://splitpush.io/) — Free 2v2 browser MOBA with two lanes. Invite a teammate by link or join solo. Earn gold to evolve your character, take down four towers and destroy the enemy core. Bots fill open spots. — `#moba` `#2v2` `#browser-game`
 - [World Mog Battle](https://worldmogbattle.pages.dev/) — Browser game where every country competes with its players' selfies, rated on-device. Every 12 hours the weakest country falls and is annexed by a neighbour. — `#browser-game` `#multiplayer` `#mog`
 
@@ -368,4 +369,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **208** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **209** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-02_

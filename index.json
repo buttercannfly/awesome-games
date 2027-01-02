@@ -111,8 +111,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 208,
-  "updated_at": "2027-01-01",
+  "entry_count": 209,
+  "updated_at": "2027-01-02",
   "entries": [
     {
       "slug": "godot",
@@ -4028,6 +4028,23 @@
       "submitted_by_ai": true,
       "agent": "claude-code",
       "added_at": "2027-01-01"
+    },
+    {
+      "slug": "megagol",
+      "name": "MEGAGOL",
+      "url": "https://megagol.net/en/",
+      "description": "Top-down arcade football in the browser. Play the computer, two players on one keyboard, or online 1v1 (beta). Seasons, cups and a daily match with 238 clubs in 14 leagues. Free, no download. English and Turkish.",
+      "category": "multiplayer-io-games",
+      "tags": [
+        "football",
+        "arcade",
+        "multiplayer",
+        "html5"
+      ],
+      "submitted_by": "kerembasbug",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2027-01-02"
     },
     {
       "slug": "meme-rodeo",
